@@ -2,6 +2,470 @@ import type { BlogPost } from '@/types'
 
 export const blogPosts: BlogPost[] = ([
   {
+    slug: "new-years-eve-party-venue-den-haag",
+    title: "New Year's Eve Party Venue in Den Haag",
+    metaTitle: "New Year's Eve Party Venue in Den Haag | Chopras",
+    metaDescription: "Celebrate New Year's Eve in Den Haag at Chopras Indian Restaurant. Indian food, private party space, catering and food delivery for family and friends.",
+    h1: "New Year's Eve Party Venue in Den Haag for Family and Friends",
+    primaryKeyword: "New Year's Eve party venue Den Haag",
+    keywords: [
+      "New Year's Eve Party Venue Den Haag",
+      "New Year's Eve Catering Den Haag",
+      "New Year's Eve Food Delivery Den Haag",
+      "Oud en Nieuw",
+      "Nieuwjaar",
+      "Oudejaarsavond",
+      "New Year Celebration Den Haag"
+    ],
+
+    titleNl: "Oud en Nieuw Feestlocatie in Den Haag",
+    metaTitleNl: "Oud en Nieuw Feestlocatie in Den Haag | Chopras",
+    metaDescriptionNl: "Oud en Nieuw vieren in Den Haag bij Chopras Indian Restaurant. Indiaas eten, privé feestzaal, catering en bezorging voor familie en vrienden. Reserveer nu.",
+    h1Nl: "Oud en Nieuw Feestlocatie in Den Haag voor Familie en Vrienden",
+    primaryKeywordNl: "Oud en Nieuw feestlocatie Den Haag",
+    excerptNl: "Oud en Nieuw vieren in Den Haag bij Chopras Indian Restaurant. Indiaas eten, privé feestzaal, catering en bezorging voor familie en vrienden. Reserveer nu.",
+    language: 'en' as const,
+    publishedAt: "2026-11-28",
+    readingTime: 8,
+    author: "Arun Chopra",
+    image: "/images/blog/28nov.png",
+    excerpt: "Celebrate New Year's Eve in Den Haag at Chopras Indian Restaurant. Indian food, private party space, catering and food delivery for family and friends.",
+    faqs: [
+      {
+        question: "Where can I find a New Year's Eve party venue in Den Haag?",
+        answer: "You can consider Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag, for private celebrations and family gatherings. Contact the restaurant to check its New Year's Eve availability and event arrangements."
+      },
+      {
+        question: "Does Chopras Indian Restaurant have a private event hall?",
+        answer: "Yes. Chopras Indian Restaurant in Den Haag has a private event hall suitable for approximately 25 to 50 guests, making it an option for family parties, private dinners and special celebrations."
+      },
+      {
+        question: "Can I organise a New Year's Eve family dinner at Chopras Indian Restaurant?",
+        answer: "Yes. You can contact Chopras Indian Restaurant in Den Haag to discuss arranging a New Year's Eve family dinner, including the guest count, food preferences, menu and available event space."
+      },
+      {
+        question: "Does Chopras Indian Restaurant offer halal food for New Year parties?",
+        answer: "Yes. Chopras Indian Restaurant in Den Haag sources meat from halal-certified suppliers. The restaurant also offers vegetarian and vegan food options for New Year parties."
+      },
+      {
+        question: "Why is Chopras Indian Restaurant a good choice for New Year celebrations in Den Haag?",
+        answer: "Chopras Indian Restaurant combines a restaurant kitchen and a private party venue under one roof. Its furnished Feestzaal at Leyweg 986, Den Haag, has vibrant Indian décor and buffet arrangements, so you do not need to hire caterers, furniture and serving staff separately, as you would with an empty party hall. You can enjoy Indian food with family and friends while the team takes care of the meal."
+      }
+    ],
+    faqsNl: [
+      {
+        question: "Waar vind ik een feestlocatie voor Oud en Nieuw in Den Haag?",
+        answer: "U kunt Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag overwegen voor privévieringen en familiebijeenkomsten. Neem contact op met het restaurant om de beschikbaarheid en mogelijkheden voor oudejaarsavond te controleren."
+      },
+      {
+        question: "Heeft Chopras Indian Restaurant een privé feestzaal?",
+        answer: "Ja. Chopras Indian Restaurant in Den Haag heeft een privé feestzaal voor ongeveer 25 tot 50 gasten, geschikt voor familiefeesten, privédiners en speciale vieringen."
+      },
+      {
+        question: "Kan ik een familiediner op oudejaarsavond organiseren bij Chopras Indian Restaurant?",
+        answer: "Ja. U kunt contact opnemen met Chopras Indian Restaurant in Den Haag om een familiediner op oudejaarsavond te bespreken, inclusief het aantal gasten, voorkeuren, het menu en de beschikbare ruimte."
+      },
+      {
+        question: "Biedt Chopras Indian Restaurant halal eten voor Oud en Nieuw feesten?",
+        answer: "Ja. Chopras Indian Restaurant in Den Haag betrekt vlees van halal gecertificeerde leveranciers. Het restaurant biedt ook vegetarische en veganistische opties voor Oud en Nieuw feesten."
+      },
+      {
+        question: "Waarom is Chopras Indian Restaurant een goede keuze voor Oud en Nieuw in Den Haag?",
+        answer: "Chopras Indian Restaurant combineert een restaurantkeuken en een privé feestlocatie onder één dak. De ingerichte Feestzaal aan de Leyweg 986 in Den Haag heeft kleurrijke Indiase decoratie en buffetvoorzieningen, zodat u niet apart catering, meubilair en bedienend personeel hoeft te regelen zoals bij een lege feestzaal. U geniet van Indiaas eten met familie en vrienden terwijl het team voor de maaltijd zorgt."
+      }
+    ],
+    content: `
+<img src="/images/blog/28nov.png" alt="New Year's Eve party venue in Den Haag at Chopras Indian Restaurant" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>New Year's Eve is the perfect time to bring family and friends together, enjoy delicious food and welcome a fresh start with happy memories. Whether you are planning a family dinner, a small private party or a get-together with friends, choosing the right venue can make your celebration even more special.</p>
+
+<p>If you are searching for a New Year's Eve party venue in Den Haag, look for a place that offers a comfortable atmosphere, delicious food and enough space for everyone to enjoy the evening.</p>
+
+<p>At <a href="https://chopras.nl">Chopras Indian Restaurant</a>, you can celebrate special occasions with traditional Indian flavours, customised food arrangements and a <a href="https://chopras.nl/feestzaal-den-haag">private event space</a>. Whether you prefer a relaxed family gathering or a festive dinner with friends, Indian food can add something special to your New Year celebration.</p>
+
+<p>From festive New Year's Eve events and private dinners to traditional Dutch Oud en Nieuw gatherings, Chopras Indian Restaurant offers food and event arrangements to make your celebration enjoyable. Whether you call it New Year's Eve, Oudejaarsavond or Nieuwjaar, bringing family and friends together over delicious Indian food makes the occasion even more special.</p>
+
+<h2>Choose the Right New Year's Eve Party Venue in Den Haag</h2>
+
+<p>The venue plays an important role in creating the right atmosphere for your celebration. Before making a booking, consider the number of guests, food preferences, seating arrangements and the type of party you want to organise.</p>
+
+<p>A good New Year's Eve venue should offer:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>Comfortable seating for family and friends.</li>
+    <li>Delicious food with different menu options.</li>
+    <li>A welcoming atmosphere for all age groups.</li>
+    <li>Suitable arrangements for private gatherings.</li>
+    <li>Convenient access for your guests.</li>
+</ul>
+
+<p>Chopras Indian Restaurant offers a <a href="https://chopras.nl/feestzaal-den-haag">private event hall</a> at Leyweg 986, 2545 GW Den Haag, suitable for gatherings of approximately 25 to 50 guests. It can be considered for family celebrations, private dinners and special occasions. Tram line 2 stops at Leyweg, and paid parking is available nearby.</p>
+
+<h2>Plan a Family-Friendly New Year's Eve Celebration</h2>
+
+<p>New Year celebrations are not only about parties; they are also about spending quality time with the people who matter most.</p>
+
+<p>A family gathering can include grandparents, parents, children and friends, so choosing a comfortable place with suitable food options is important.</p>
+
+<p>Here are a few ideas to make your family celebration memorable:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>Organise a special family dinner.</li>
+    <li>Arrange a buffet with vegetarian and non-vegetarian dishes.</li>
+    <li>Plan a dessert selection for children and adults.</li>
+    <li>Enjoy conversations and photographs together.</li>
+    <li>Toast to the year ahead with your loved ones.</li>
+</ul>
+
+<p>Chopras Indian Restaurant offers a welcoming setting for <a href="https://chopras.nl/family-restaurant-den-haag">family dining</a> and private celebrations, where guests can enjoy Indian food together.</p>
+
+<h2>Celebrate New Year with Delicious Indian Food</h2>
+
+<p>Good food makes every celebration more enjoyable. If you are planning a New Year's Eve party in Den Haag, an Indian food menu can bring a wonderful mix of traditional flavours and popular favourites to your gathering.</p>
+
+<p>At Chopras Indian Restaurant, guests can explore different Indian specialities and choose dishes for their New Year dinner or private celebration.</p>
+
+<h3>Indian Starters</h3>
+<p>Veg Samosa Chaat, Dahi Puri, Masala Papad, Onion Bhaji, Chicken Soup and Veg Manchow Soup.</p>
+
+<h3>Tandoori and Grill Specialities</h3>
+<p><a href="https://chopras.nl/soya-chaap-den-haag">Malai Soya Chaap</a>, Achari Soya Chaap, Chicken Lasooni Tikka, Chicken Hariyali Tikka, Lamb Seekh Kebab and Tandoori Prawn or Fish. See the full <a href="https://chopras.nl/tandoori-den-haag">tandoori selection</a>.</p>
+
+<h3>Vegetarian Main Course</h3>
+<p>Rajma Raseela, Aloo Gobi, Bhindi Masala, Baingan Bharta, Malai Kofta and Handi Paneer.</p>
+
+<h3>Non-Vegetarian Main Course</h3>
+<p>Chicken Handi, Chicken Methi Malai, Mutton Korma, Mutton Handi, Rara Gosht and Keema Saag.</p>
+
+<h3>Indo-Chinese Specialities</h3>
+<p>Chicken Spring Roll, Chilli Chicken, Veg Spring Roll, Chilli Paneer and Veg Noodles from our <a href="https://chopras.nl/indo-chinese-restaurant-den-haag">Indo Chinese menu</a>.</p>
+
+<h3>Biryani and Rice</h3>
+<p>Prawn Biryani, Lamb Biryani, Veg Biryani, Jeera Rice and Veg Fried Rice. Read more about our <a href="https://chopras.nl/biryani-den-haag">biryani in Den Haag</a>.</p>
+
+<h3>Indian Breads</h3>
+<p>Pudina Paratha, Missi Roti, Lachha Paratha, Onion Tandoori Roti, Garlic Roti, Paneer Paratha and Cheese Naan, all baked fresh as part of our <a href="https://chopras.nl/naan-den-haag">naan and bread selection</a>.</p>
+
+<h2>Make Your New Year Celebration Sweeter with Indian Desserts</h2>
+
+<p>No festive dinner is complete without something sweet. Add a traditional Indian dessert selection to your New Year's Eve celebration and let your guests enjoy some delicious treats after dinner.</p>
+
+<h3>Indian Desserts</h3>
+<p>Moong Dal Halwa, Saffron Kheer, Kulfi Pistachio, Kulfi Malai, Kulfi Coconut, Kulfi Mango, Rasmalai and Gulab Jamun.</p>
+
+<h3>Ice Cream Options</h3>
+<p>Ice Cream Vanilla, Ice Cream Chocolate and Ice Cream Strawberry.</p>
+
+<p>These desserts are a lovely way to finish a special New Year dinner with family and friends. You can discuss suitable dessert combinations with the Chopras team when planning your event.</p>
+
+<h2>Choose Between an Indian Buffet and a Dinner Party</h2>
+
+<p>The food arrangement can make a big difference to your New Year's Eve celebration. Depending on the event style and number of guests, you can choose a buffet or a more formal dinner arrangement.</p>
+
+<h3>Indian Buffet Party</h3>
+<p>An <a href="https://chopras.nl/indian-buffet-den-haag">Indian buffet</a> is a great choice for a relaxed celebration. Guests can choose their favourite starters, curries, rice, breads and desserts. A buffet also gives everyone an opportunity to enjoy different Indian flavours.</p>
+
+<h3>Private Dinner Celebration</h3>
+<p>If you prefer a more organised gathering, a private dinner can be a suitable option. Guests can enjoy their meals while spending quality time with family and friends.</p>
+
+<p>Chopras offers buffet and plated dinner arrangements, with professional serving staff. Fresh naan is also replenished throughout the evening.</p>
+
+<h2>New Year's Eve Catering in Den Haag for Private Parties and Events</h2>
+
+<p>Planning New Year's Eve events at home, in an office or at a private venue? Good food and reliable catering can make the celebration easier and more enjoyable. Whether you are organising a family gathering, a dinner party or a corporate event, choosing the right New Year's Eve catering service is important.</p>
+
+<p>Chopras Indian Restaurant offers <a href="https://chopras.nl/catering">Indian catering</a> options for special occasions, including New Year's Eve celebrations, Oud en Nieuw gatherings and Oudejaarsavond parties. Guests can explore a variety of Indian starters, vegetarian and non-vegetarian curries, biryani, freshly prepared breads and traditional Indian desserts.</p>
+
+<p>You can discuss your preferred menu, guest count and catering arrangements with the team to plan a suitable food selection for your event.</p>
+
+<p>Whether you are hosting a small family celebration or organising a larger Nieuwjaar gathering, Indian food can bring everyone together around the dinner table. For company parties, see our <a href="https://chopras.nl/corporate-events-den-haag">corporate events</a> page.</p>
+
+<h2>New Year's Eve Food Delivery in Den Haag</h2>
+
+<p>Not everyone wants to organise a party at a restaurant or private venue. Some families prefer celebrating New Year's Eve at home with their favourite food and loved ones.</p>
+
+<p>For those planning an Oud en Nieuw celebration at home, ordering Indian food can be a convenient option. From flavourful curries and biryani to vegetarian specialities and Indian desserts, Chopras Indian Restaurant offers a variety of dishes to enjoy during your New Year's Eve celebration.</p>
+
+<p>You can explore the <a href="https://chopras.nl/menu">Chopras Indian Restaurant menu</a> and check the available <a href="https://chopras.nl/indian-takeaway-den-haag">takeaway</a> and <a href="https://chopras.nl/indian-food-delivery-den-haag">Indian food delivery</a> options for your location.</p>
+
+<p>Whether it is a family dinner, a small gathering with friends or an Oudejaarsavond party at home, enjoy Indian food without spending the evening preparing everything yourself.</p>
+
+<p>Please check the restaurant's opening hours and delivery availability for 31 December before placing your order.</p>
+
+<h2>Make Your New Year Celebration Special with a Private Event Space</h2>
+
+<p>Sometimes, celebrating away from home makes an occasion feel more special. A private event space gives families and friends an opportunity to come together without worrying about preparing food or arranging everything themselves.</p>
+
+<p>Chopras Indian Restaurant has a <a href="https://chopras.nl/feestzaal-den-haag">private event hall</a> at Leyweg 986, 2545 GW Den Haag, with capacity for approximately 25 to 50 guests.</p>
+
+<p>The hall suits:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>New Year's Eve family dinners.</li>
+    <li>Private celebrations with friends.</li>
+    <li>Small corporate gatherings.</li>
+    <li><a href="https://chopras.nl/indian-birthday-catering-den-haag">Birthday</a> and anniversary parties.</li>
+    <li>Festive dinners and special occasions.</li>
+</ul>
+
+<p>If you are planning a New Year's Eve event, <a href="https://chopras.nl/contact">contact the restaurant</a> in advance to discuss the date, guest count, menu and available arrangements.</p>
+
+<h2>Why Choose Chopras Indian Restaurant for Your New Year Celebration?</h2>
+
+<p>Choosing a venue is about more than finding a place to eat. It is about creating an enjoyable evening for everyone attending your celebration.</p>
+
+<p>Chopras Indian Restaurant brings Indian flavours, personalised catering arrangements and a private event space together for special occasions in Den Haag.</p>
+
+<p>Here are some reasons to consider Chopras for your New Year's Eve gathering:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>Private event hall for approximately 25 to 50 guests.</li>
+    <li>Traditional Indian food and freshly prepared dishes.</li>
+    <li><a href="https://chopras.nl/halal-food-den-haag">Halal-certified meat</a> from approved suppliers.</li>
+    <li><a href="https://chopras.nl/vegetarian-menu">Vegetarian</a> and <a href="https://chopras.nl/vegan-menu">vegan</a> food options.</li>
+    <li>Customised menus for private celebrations.</li>
+    <li>Buffet and plated dinner arrangements.</li>
+    <li>A 4.9-star Google rating from 1300+ reviews.</li>
+</ul>
+
+<p>Whether you are organising a family dinner or a private gathering with friends, Chopras can help you plan the food around your celebration.</p>
+
+<h2>Welcome 2027 with Great Food and Happy Memories</h2>
+
+<p>A New Year's Eve celebration becomes more meaningful when you spend it with the people you love. Good food, a welcoming atmosphere and a little festive excitement are all you need to make the evening memorable.</p>
+
+<p>If you are looking for a New Year's Eve party venue in Den Haag, consider Chopras Indian Restaurant for its Indian food, private event space and customised catering arrangements. Planning a Christmas party too? Read our guide to the <a href="https://chopras.nl/blog/best-christmas-party-venue-den-haag">best Christmas party venue in Den Haag</a>.</p>
+
+<p>Plan your celebration, bring your favourite people together and welcome 2027 with delicious Indian flavours.</p>
+
+<p>Contact Chopras Indian Restaurant to discuss your New Year's Eve party, catering and food delivery arrangements and make your celebration special.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl">https://www.chopras.nl/</a></li>
+    <li>Private Event Hall: <a href="https://chopras.nl/feestzaal-den-haag">https://www.chopras.nl/feestzaal-den-haag</a></li>
+    <li>Menu: <a href="https://chopras.nl/menu">https://www.chopras.nl/menu</a></li>
+    <li>Address: Leyweg 986, 2545 GW Den Haag, Netherlands</li>
+    <li>Phone: +31 6 30645930</li>
+</ul>
+
+<h2>Frequently Asked Questions</h2>
+
+<h3>Where can I find a New Year's Eve party venue in Den Haag?</h3>
+<p>You can consider Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag, for private celebrations and family gatherings. Contact the restaurant to check its New Year's Eve availability and event arrangements.</p>
+
+<h3>Does Chopras Indian Restaurant have a private event hall?</h3>
+<p>Yes. Chopras Indian Restaurant in Den Haag has a private event hall suitable for approximately 25 to 50 guests, making it an option for family parties, private dinners and special celebrations.</p>
+
+<h3>Can I organise a New Year's Eve family dinner at Chopras Indian Restaurant?</h3>
+<p>Yes. You can contact Chopras Indian Restaurant in Den Haag to discuss arranging a New Year's Eve family dinner, including the guest count, food preferences, menu and available event space.</p>
+
+<h3>Does Chopras Indian Restaurant offer halal food for New Year parties?</h3>
+<p>Yes. Chopras Indian Restaurant in Den Haag sources meat from halal-certified suppliers. The restaurant also offers vegetarian and vegan food options for New Year parties.</p>
+
+<h3>Why is Chopras Indian Restaurant a good choice for New Year celebrations in Den Haag?</h3>
+<p>Chopras Indian Restaurant combines a restaurant kitchen and a private party venue under one roof. Its furnished Feestzaal at Leyweg 986, Den Haag, has vibrant Indian décor and buffet arrangements, so you do not need to hire caterers, furniture and serving staff separately, as you would with an empty party hall. You can enjoy Indian food with family and friends while the team takes care of the meal.</p>
+
+<h2>Final Thoughts</h2>
+
+<p>New Year's Eve is a wonderful opportunity to celebrate together, enjoy good food and create memories that last beyond the festive season. Choosing the right venue makes the entire evening easier and more enjoyable.</p>
+
+<p>With its Indian menu, halal-certified meat, private event hall and customised catering arrangements, Chopras Indian Restaurant is worth considering when planning a New Year's Eve celebration in Den Haag.</p>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Tuesday to Sunday: 16:30 to 22:30<br/>Phone: +31 6 30645930</p>
+`,
+    contentNl: `
+<img src="/images/blog/28nov.png" alt="Oud en Nieuw feestlocatie in Den Haag bij Chopras Indian Restaurant" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>Oudejaarsavond is het perfecte moment om familie en vrienden samen te brengen, te genieten van heerlijk eten en een nieuw begin te verwelkomen met mooie herinneringen. Of u nu een familiediner, een klein privéfeest of een avond met vrienden plant, de juiste locatie maakt uw viering nog specialer.</p>
+
+<p>Zoekt u een feestlocatie voor Oud en Nieuw in Den Haag? Kies dan een plek met een prettige sfeer, heerlijk eten en genoeg ruimte zodat iedereen van de avond kan genieten.</p>
+
+<p>Bij <a href="https://chopras.nl/nl">Chopras Indian Restaurant</a> viert u speciale gelegenheden met traditionele Indiase smaken, eten op maat en een <a href="https://chopras.nl/nl/feestzaal-den-haag">privé evenementenruimte</a>. Of u nu de voorkeur geeft aan een ontspannen familiebijeenkomst of een feestelijk diner met vrienden, Indiaas eten geeft uw nieuwjaarsviering iets bijzonders.</p>
+
+<p>Van feestelijke oudejaarsavonden en privédiners tot traditionele Nederlandse Oud en Nieuw bijeenkomsten: Chopras Indian Restaurant verzorgt eten en evenementen om uw viering geslaagd te maken. Of u het nu oudejaarsavond, Oud en Nieuw of Nieuwjaar noemt, familie en vrienden samenbrengen rond heerlijk Indiaas eten maakt de gelegenheid extra bijzonder.</p>
+
+<h2>Kies de Juiste Feestlocatie voor Oud en Nieuw in Den Haag</h2>
+
+<p>De locatie speelt een belangrijke rol bij het creëren van de juiste sfeer. Denk voordat u boekt aan het aantal gasten, voorkeuren voor eten, de opstelling en het soort feest dat u wilt organiseren.</p>
+
+<p>Een goede locatie voor oudejaarsavond biedt:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>Comfortabele zitplaatsen voor familie en vrienden.</li>
+    <li>Heerlijk eten met verschillende menukeuzes.</li>
+    <li>Een gastvrije sfeer voor alle leeftijden.</li>
+    <li>Geschikte voorzieningen voor privébijeenkomsten.</li>
+    <li>Goede bereikbaarheid voor uw gasten.</li>
+</ul>
+
+<p>Chopras Indian Restaurant biedt een <a href="https://chopras.nl/nl/feestzaal-den-haag">privé feestzaal</a> aan de Leyweg 986, 2545 GW Den Haag, geschikt voor ongeveer 25 tot 50 gasten. De zaal is geschikt voor familievieringen, privédiners en speciale gelegenheden. Tramlijn 2 stopt bij halte Leyweg, en in de omgeving is betaald parkeren beschikbaar.</p>
+
+<h2>Plan een Gezinsvriendelijke Oudejaarsavond</h2>
+
+<p>Nieuwjaarsvieringen gaan niet alleen over feesten; ze gaan ook over waardevolle tijd met de mensen die het meest voor u betekenen.</p>
+
+<p>Een familiebijeenkomst kan bestaan uit grootouders, ouders, kinderen en vrienden, dus een comfortabele plek met geschikte gerechten is belangrijk.</p>
+
+<p>Enkele ideeën om uw familieviering onvergetelijk te maken:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>Organiseer een speciaal familiediner.</li>
+    <li>Regel een buffet met vegetarische en niet-vegetarische gerechten.</li>
+    <li>Plan een dessertselectie voor kinderen en volwassenen.</li>
+    <li>Geniet samen van gesprekken en foto's.</li>
+    <li>Proost met uw dierbaren op het nieuwe jaar.</li>
+</ul>
+
+<p>Chopras Indian Restaurant biedt een gastvrije omgeving voor <a href="https://chopras.nl/nl/family-restaurant-den-haag">dineren met het gezin</a> en privévieringen, waar gasten samen kunnen genieten van Indiaas eten.</p>
+
+<h2>Vier Nieuwjaar met Heerlijk Indiaas Eten</h2>
+
+<p>Goed eten maakt elke viering aangenamer. Plant u een Oud en Nieuw feest in Den Haag? Een Indiaas menu brengt een prachtige mix van traditionele smaken en populaire favorieten naar uw bijeenkomst.</p>
+
+<p>Bij Chopras Indian Restaurant ontdekt u verschillende Indiase specialiteiten en kiest u gerechten voor uw nieuwjaarsdiner of privéviering.</p>
+
+<h3>Indiase Voorgerechten</h3>
+<p>Veg Samosa Chaat, Dahi Puri, Masala Papad, Onion Bhaji, Chicken Soup en Veg Manchow Soup.</p>
+
+<h3>Tandoori en Grill Specialiteiten</h3>
+<p><a href="https://chopras.nl/nl/soya-chaap-den-haag">Malai Soya Chaap</a>, Achari Soya Chaap, Chicken Lasooni Tikka, Chicken Hariyali Tikka, Lamb Seekh Kebab en Tandoori Prawn of Fish. Bekijk de volledige <a href="https://chopras.nl/nl/tandoori-den-haag">tandoori selectie</a>.</p>
+
+<h3>Vegetarische Hoofdgerechten</h3>
+<p>Rajma Raseela, Aloo Gobi, Bhindi Masala, Baingan Bharta, Malai Kofta en Handi Paneer.</p>
+
+<h3>Niet-Vegetarische Hoofdgerechten</h3>
+<p>Chicken Handi, Chicken Methi Malai, Mutton Korma, Mutton Handi, Rara Gosht en Keema Saag.</p>
+
+<h3>Indo-Chinese Specialiteiten</h3>
+<p>Chicken Spring Roll, Chilli Chicken, Veg Spring Roll, Chilli Paneer en Veg Noodles van ons <a href="https://chopras.nl/nl/indo-chinese-restaurant-den-haag">Indo-Chinese menu</a>.</p>
+
+<h3>Biryani en Rijst</h3>
+<p>Prawn Biryani, Lamb Biryani, Veg Biryani, Jeera Rice en Veg Fried Rice. Lees meer over onze <a href="https://chopras.nl/nl/biryani-den-haag">biryani in Den Haag</a>.</p>
+
+<h3>Indiaas Brood</h3>
+<p>Pudina Paratha, Missi Roti, Lachha Paratha, Onion Tandoori Roti, Garlic Roti, Paneer Paratha en Cheese Naan, allemaal vers gebakken als onderdeel van onze <a href="https://chopras.nl/nl/naan-den-haag">naan en broodselectie</a>.</p>
+
+<h2>Maak Uw Nieuwjaarsviering Zoeter met Indiase Desserts</h2>
+
+<p>Geen feestdiner is compleet zonder iets zoets. Voeg een selectie traditionele Indiase desserts toe aan uw oudejaarsavond en laat uw gasten na het diner genieten van heerlijke lekkernijen.</p>
+
+<h3>Indiase Desserts</h3>
+<p>Moong Dal Halwa, Saffron Kheer, Kulfi Pistachio, Kulfi Malai, Kulfi Coconut, Kulfi Mango, Rasmalai en Gulab Jamun.</p>
+
+<h3>IJsopties</h3>
+<p>Ice Cream Vanilla, Ice Cream Chocolate en Ice Cream Strawberry.</p>
+
+<p>Deze desserts zijn een mooie afsluiting van een speciaal nieuwjaarsdiner met familie en vrienden. U kunt geschikte dessertcombinaties met het team van Chopras bespreken bij het plannen van uw evenement.</p>
+
+<h2>Kies Tussen een Indiaas Buffet en een Diner</h2>
+
+<p>De manier van serveren maakt een groot verschil voor uw oudejaarsavond. Afhankelijk van de stijl van het evenement en het aantal gasten kiest u voor een buffet of een formeler diner.</p>
+
+<h3>Indiaas Buffetfeest</h3>
+<p>Een <a href="https://chopras.nl/nl/indian-buffet-den-haag">Indiaas buffet</a> is een uitstekende keuze voor een ontspannen viering. Gasten kiezen hun favoriete voorgerechten, curry's, rijst, brood en desserts. Een buffet geeft ook iedereen de kans om verschillende Indiase smaken te proeven.</p>
+
+<h3>Privé Diner</h3>
+<p>Geeft u de voorkeur aan een georganiseerde bijeenkomst? Dan is een privédiner een goede keuze. Gasten genieten van hun maaltijd terwijl ze waardevolle tijd doorbrengen met familie en vrienden.</p>
+
+<p>Chopras biedt zowel buffet als geserveerd diner, met professioneel bedienend personeel. Verse naan wordt de hele avond aangevuld.</p>
+
+<h2>Oud en Nieuw Catering in Den Haag voor Privéfeesten en Evenementen</h2>
+
+<p>Organiseert u een oudejaarsfeest thuis, op kantoor of op een privélocatie? Goed eten en betrouwbare catering maken de viering makkelijker en aangenamer. Of u nu een familiebijeenkomst, een diner of een bedrijfsevenement organiseert, de juiste catering voor oudejaarsavond is belangrijk.</p>
+
+<p>Chopras Indian Restaurant biedt <a href="https://chopras.nl/nl/catering">Indiase catering</a> voor speciale gelegenheden, waaronder oudejaarsavond, Oud en Nieuw bijeenkomsten en oudejaarsfeesten. U kiest uit een variatie aan Indiase voorgerechten, vegetarische en niet-vegetarische curry's, biryani, vers bereid brood en traditionele Indiase desserts.</p>
+
+<p>U kunt uw gewenste menu, het aantal gasten en de cateringafspraken met het team bespreken om een passende selectie voor uw evenement samen te stellen.</p>
+
+<p>Of u nu een kleine familieviering of een grotere nieuwjaarsbijeenkomst organiseert, Indiaas eten brengt iedereen samen aan tafel. Voor bedrijfsfeesten kunt u onze pagina over <a href="https://chopras.nl/nl/corporate-events-den-haag">bedrijfsevenementen</a> bekijken.</p>
+
+<h2>Eten Laten Bezorgen op Oudejaarsavond in Den Haag</h2>
+
+<p>Niet iedereen wil een feest organiseren in een restaurant of op een privélocatie. Sommige families vieren oudejaarsavond liever thuis met hun favoriete eten en dierbaren.</p>
+
+<p>Viert u Oud en Nieuw thuis? Dan is Indiaas eten bestellen een handige optie. Van smaakvolle curry's en biryani tot vegetarische specialiteiten en Indiase desserts: Chopras Indian Restaurant biedt een ruime keuze aan gerechten voor uw oudejaarsavond.</p>
+
+<p>Bekijk het <a href="https://chopras.nl/nl/menu">menu van Chopras Indian Restaurant</a> en de mogelijkheden voor <a href="https://chopras.nl/nl/indian-takeaway-den-haag">afhalen</a> en <a href="https://chopras.nl/nl/indian-food-delivery-den-haag">Indiaas eten laten bezorgen</a> op uw locatie.</p>
+
+<p>Of het nu gaat om een familiediner, een kleine bijeenkomst met vrienden of een oudejaarsfeest thuis: geniet van Indiaas eten zonder de hele avond in de keuken te staan.</p>
+
+<p>Controleer vooraf de openingstijden en de bezorgmogelijkheden van het restaurant op 31 december voordat u bestelt.</p>
+
+<h2>Maak Uw Nieuwjaarsviering Bijzonder in een Privé Evenementenruimte</h2>
+
+<p>Soms voelt een viering buiten de deur extra bijzonder. In een privé evenementenruimte komen familie en vrienden samen zonder zich zorgen te maken over het eten of de organisatie.</p>
+
+<p>Chopras Indian Restaurant heeft een <a href="https://chopras.nl/nl/feestzaal-den-haag">privé feestzaal</a> aan de Leyweg 986, 2545 GW Den Haag, met plaats voor ongeveer 25 tot 50 gasten.</p>
+
+<p>De zaal is geschikt voor:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>Familiediners op oudejaarsavond.</li>
+    <li>Privévieringen met vrienden.</li>
+    <li>Kleine bedrijfsbijeenkomsten.</li>
+    <li><a href="https://chopras.nl/nl/indian-birthday-catering-den-haag">Verjaardags</a>- en jubileumfeesten.</li>
+    <li>Feestdiners en speciale gelegenheden.</li>
+</ul>
+
+<p>Plant u een evenement op oudejaarsavond? <a href="https://chopras.nl/nl/contact">Neem op tijd contact op met het restaurant</a> om de datum, het aantal gasten, het menu en de mogelijkheden te bespreken.</p>
+
+<h2>Waarom Kiezen voor Chopras Indian Restaurant voor Uw Nieuwjaarsviering?</h2>
+
+<p>Een locatie kiezen gaat om meer dan een plek om te eten. Het gaat om een geslaagde avond voor iedereen die erbij is.</p>
+
+<p>Chopras Indian Restaurant combineert Indiase smaken, catering op maat en een privé evenementenruimte voor speciale gelegenheden in Den Haag.</p>
+
+<p>Enkele redenen om voor Chopras te kiezen voor uw oudejaarsavond:</p>
+<ul class="list-disc pl-6 mb-4">
+    <li>Privé feestzaal voor ongeveer 25 tot 50 gasten.</li>
+    <li>Traditioneel Indiaas eten en vers bereide gerechten.</li>
+    <li><a href="https://chopras.nl/nl/halal-food-den-haag">Halal gecertificeerd vlees</a> van erkende leveranciers.</li>
+    <li><a href="https://chopras.nl/nl/vegetarian-menu">Vegetarische</a> en <a href="https://chopras.nl/nl/vegan-menu">veganistische</a> opties.</li>
+    <li>Menu's op maat voor privévieringen.</li>
+    <li>Buffet en geserveerd diner.</li>
+    <li>Een Google-beoordeling van 4.9 sterren op basis van 1300+ reviews.</li>
+</ul>
+
+<p>Of u nu een familiediner of een privébijeenkomst met vrienden organiseert, Chopras helpt u het eten rond uw viering te plannen.</p>
+
+<h2>Verwelkom 2027 met Heerlijk Eten en Mooie Herinneringen</h2>
+
+<p>Oudejaarsavond wordt betekenisvoller wanneer u de avond doorbrengt met de mensen van wie u houdt. Goed eten, een gastvrije sfeer en een beetje feestelijke spanning zijn alles wat u nodig heeft voor een onvergetelijke avond.</p>
+
+<p>Zoekt u een feestlocatie voor Oud en Nieuw in Den Haag? Overweeg dan Chopras Indian Restaurant voor Indiaas eten, een privé evenementenruimte en catering op maat. Plant u ook een kerstfeest? Lees dan onze gids over de <a href="https://chopras.nl/nl/blog/best-christmas-party-venue-den-haag">beste kerstfeest locatie in Den Haag</a>.</p>
+
+<p>Plan uw viering, breng uw favoriete mensen samen en verwelkom 2027 met heerlijke Indiase smaken.</p>
+
+<p>Neem contact op met Chopras Indian Restaurant om uw oudejaarsfeest, catering en bezorging te bespreken en maak uw viering bijzonder.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl/nl">https://www.chopras.nl/</a></li>
+    <li>Privé Feestzaal: <a href="https://chopras.nl/nl/feestzaal-den-haag">https://www.chopras.nl/nl/feestzaal-den-haag</a></li>
+    <li>Menu: <a href="https://chopras.nl/nl/menu">https://www.chopras.nl/nl/menu</a></li>
+    <li>Adres: Leyweg 986, 2545 GW Den Haag, Nederland</li>
+    <li>Telefoon: +31 6 30645930</li>
+</ul>
+
+<h2>Veelgestelde Vragen</h2>
+
+<h3>Waar vind ik een feestlocatie voor Oud en Nieuw in Den Haag?</h3>
+<p>U kunt Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag overwegen voor privévieringen en familiebijeenkomsten. Neem contact op met het restaurant om de beschikbaarheid en mogelijkheden voor oudejaarsavond te controleren.</p>
+
+<h3>Heeft Chopras Indian Restaurant een privé feestzaal?</h3>
+<p>Ja. Chopras Indian Restaurant in Den Haag heeft een privé feestzaal voor ongeveer 25 tot 50 gasten, geschikt voor familiefeesten, privédiners en speciale vieringen.</p>
+
+<h3>Kan ik een familiediner op oudejaarsavond organiseren bij Chopras Indian Restaurant?</h3>
+<p>Ja. U kunt contact opnemen met Chopras Indian Restaurant in Den Haag om een familiediner op oudejaarsavond te bespreken, inclusief het aantal gasten, voorkeuren, het menu en de beschikbare ruimte.</p>
+
+<h3>Biedt Chopras Indian Restaurant halal eten voor Oud en Nieuw feesten?</h3>
+<p>Ja. Chopras Indian Restaurant in Den Haag betrekt vlees van halal gecertificeerde leveranciers. Het restaurant biedt ook vegetarische en veganistische opties voor Oud en Nieuw feesten.</p>
+
+<h3>Waarom is Chopras Indian Restaurant een goede keuze voor Oud en Nieuw in Den Haag?</h3>
+<p>Chopras Indian Restaurant combineert een restaurantkeuken en een privé feestlocatie onder één dak. De ingerichte Feestzaal aan de Leyweg 986 in Den Haag heeft kleurrijke Indiase decoratie en buffetvoorzieningen, zodat u niet apart catering, meubilair en bedienend personeel hoeft te regelen zoals bij een lege feestzaal. U geniet van Indiaas eten met familie en vrienden terwijl het team voor de maaltijd zorgt.</p>
+
+<h2>Tot Slot</h2>
+
+<p>Oudejaarsavond is een prachtige gelegenheid om samen te vieren, te genieten van goed eten en herinneringen te maken die langer duren dan de feestdagen. De juiste locatie maakt de hele avond makkelijker en aangenamer.</p>
+
+<p>Met een Indiaas menu, halal gecertificeerd vlees, een privé feestzaal en catering op maat is Chopras Indian Restaurant een goede keuze bij het plannen van uw oudejaarsavond in Den Haag.</p>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Dinsdag tot en met zondag: 16:30 tot 22:30<br/>Telefoon: +31 6 30645930</p>
+`
+  },
+  {
     slug: "indian-buffet-weddings-family-celebrations-den-haag",
     title: "Indian Buffet for Weddings & Family Celebrations in Den Haag",
     metaTitle: "Indian Buffet for Weddings & Family Celebrations in Den Haag",
