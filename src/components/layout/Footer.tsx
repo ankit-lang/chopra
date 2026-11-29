@@ -175,7 +175,7 @@ export default function Footer({ locale }: { locale: Locale }) {
             >
               <div className="flex text-amber-300 text-lg tracking-widest leading-none mb-2">★★★★★</div>
               <span className="text-base font-bold tracking-wide text-white group-hover:text-amber-200 transition-colors">Google Reviews</span>
-              <span className="text-xs text-white/70 mt-1">4.9 Rating &middot; Based on 1300+ Reviews</span>
+              <span className="text-xs text-white/70 mt-1">4.9 Rating &middot; Based on 1400+ Reviews</span>
               <span className="text-[11px] text-white/40 group-hover:text-white uppercase tracking-wider mt-3 transition-colors">View Verified Reviews →</span>
             </a>
 
