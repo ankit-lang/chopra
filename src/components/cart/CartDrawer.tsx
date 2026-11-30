@@ -3,10 +3,10 @@
 import { useState, useEffect } from 'react'
 import Image from 'next/image'
 import { useRouter } from 'next/navigation'
-import { X, ShoppingBag, Trash2, Minus, Plus, Banknote, Clock } from 'lucide-react'
+import { X, ShoppingBag, Trash2, Minus, Plus, Banknote, Clock, Store, Truck, ChevronRight, Info } from 'lucide-react'
 import { useCartStore } from '@/store/cartStore'
 import type { Locale } from '@/lib/useTranslations'
-import { checkOpeningStatus, type OpeningStatus } from '@/lib/openingHours'
+import { checkOpeningStatus, getAvailableDeliveryTimes, type OpeningStatus } from '@/lib/openingHours'
 
 function formatPrice(price: number): string {
   return price % 1 === 0 ? `€${price}` : `€${price.toFixed(2)}`
@@ -29,17 +29,21 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
     return () => clearInterval(timer)
   }, [])
 
-  function handleCheckout() {
+  // Delivery runs in a shorter window than pickup, so it can be closed while pickup is still open
+  const deliveryClosed = openingStatus.isClosed || getAvailableDeliveryTimes().length === 0
+
+  function handleCheckout(type: 'pickup' | 'delivery') {
     if (openingStatus.isClosed) return
+    if (type === 'delivery' && deliveryClosed) return
     closeCart()
-    router.push(`${base}/checkout`)
+    router.push(`${base}/checkout?type=${type}`)
   }
 
   return (
     <>
       {/* Overlay */}
       <div
-        className={`fixed inset-0 z-50 bg-black/50 transition-opacity duration-300 ${
+        className={`fixed inset-0 z-[10000] bg-black/50 transition-opacity duration-300 ${
           isOpen ? 'opacity-100' : 'opacity-0 pointer-events-none'
         }`}
         onClick={closeCart}
@@ -48,7 +52,7 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
 
       {/* Drawer */}
       <div
-        className={`fixed right-0 top-0 h-full w-full md:w-[420px] z-50 bg-white shadow-2xl flex flex-col transition-transform duration-300 ease-in-out ${
+        className={`fixed right-0 top-0 h-full w-full md:w-[420px] z-[10000] bg-white shadow-2xl flex flex-col transition-transform duration-300 ease-in-out ${
           isOpen ? 'translate-x-0' : 'translate-x-full'
         }`}
         role="dialog"
@@ -74,7 +78,7 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
           </div>
           <div className="px-6 py-2 bg-[#06068a] border-t border-white/10">
             <p className="text-white/80 text-xs">
-              {locale === 'nl' ? 'Afhalen op Leyweg 986, Den Haag' : 'Pickup from Leyweg 986, Den Haag'}
+              {locale === 'nl' ? 'Afhalen of bezorgen vanuit Leyweg 986, Den Haag' : 'Pickup or delivery from Leyweg 986, Den Haag'}
             </p>
           </div>
         </div>
@@ -106,70 +110,73 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
             items.map((item) => (
               <div
                 key={item.id}
-                className="flex items-start gap-4 p-4 bg-[#F7F8FC] rounded-2xl border border-gray-100 relative"
+                className="flex gap-4 rounded-2xl border border-gray-100 bg-white p-3 shadow-sm"
               >
                 {/* Image */}
-                <div className="w-16 h-16 rounded-xl overflow-hidden flex-shrink-0">
+                <div className="h-20 w-20 flex-shrink-0 overflow-hidden rounded-xl bg-[#F7F8FC]">
                   {item.image ? (
                     <Image
                       src={item.image}
                       alt={item.name}
-                      width={64}
-                      height={64}
-                      className="object-cover w-full h-full"
+                      width={80}
+                      height={80}
+                      className="h-full w-full object-cover"
                     />
                   ) : (
-                    <div
-                      className="w-full h-full flex items-center justify-center text-white font-vibes text-lg bg-[#06068a]"
-                    >
+                    <div className="flex h-full w-full items-center justify-center bg-[#06068a] font-vibes text-xl text-white">
                       {item.name.charAt(0)}
                     </div>
                   )}
                 </div>
 
-                {/* Info */}
-                <div className="flex-1 min-w-0">
-                  <p className="font-vibes text-base text-[#1A1A1A] leading-tight truncate">
-                    {item.name}
-                  </p>
-                  <p className="text-[#1A1A1A]/40 text-xs capitalize mt-0.5">{item.category}</p>
-                  <p className="text-[#06068a] text-sm font-semibold mt-1">{formatPrice(item.price)}</p>
-                </div>
-
-                {/* Quantity controls */}
-                <div className="flex flex-col items-end gap-1 flex-shrink-0">
-                  <div className="flex items-center gap-1">
+                {/* Details */}
+                <div className="flex min-w-0 flex-1 flex-col justify-between py-0.5">
+                  {/* Top row: name + remove */}
+                  <div className="flex items-start justify-between gap-2">
+                    <div className="min-w-0">
+                      <p className="line-clamp-2 font-vibes text-base leading-snug text-[#1A1A1A]">
+                        {item.name}
+                      </p>
+                      <p className="mt-0.5 text-xs capitalize text-[#1A1A1A]/45">
+                        {item.category} · {formatPrice(item.price)} {locale === 'nl' ? 'per stuk' : 'each'}
+                      </p>
+                    </div>
                     <button
-                      onClick={() => updateQuantity(item.id, item.quantity - 1)}
-                      aria-label="Decrease quantity"
-                      className="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center hover:border-white hover:text-white text-sm transition-colors"
+                      onClick={() => removeItem(item.id)}
+                      aria-label={`Remove ${item.name}`}
+                      title={locale === 'nl' ? 'Verwijderen' : 'Remove'}
+                      className="-mr-1 -mt-1 flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full text-[#1A1A1A]/35 transition-colors hover:bg-red-50 hover:text-red-600"
                     >
-                      <Minus className="w-3 h-3" />
-                    </button>
-                    <span className="w-8 text-center font-semibold text-[#1A1A1A] text-sm">
-                      {item.quantity}
-                    </span>
-                    <button
-                      onClick={() => updateQuantity(item.id, item.quantity + 1)}
-                      aria-label="Increase quantity"
-                      className="w-7 h-7 rounded-full border border-gray-200 flex items-center justify-center hover:border-white hover:text-white text-sm transition-colors"
-                    >
-                      <Plus className="w-3 h-3" />
+                      <Trash2 className="h-4 w-4" />
                     </button>
                   </div>
-                  <p className="text-[#1A1A1A]/60 text-xs">
-                    {formatPrice(item.price * item.quantity)}
-                  </p>
-                </div>
 
-                {/* Delete */}
-                <button
-                  onClick={() => removeItem(item.id)}
-                  aria-label={`Remove ${item.name}`}
-                  className="absolute top-3 right-3 text-[#1A1A1A]/30 hover:text-red-500 transition-colors"
-                >
-                  <Trash2 className="w-4 h-4" />
-                </button>
+                  {/* Bottom row: stepper + line total */}
+                  <div className="mt-3 flex items-center justify-between">
+                    <div className="inline-flex items-center rounded-full border border-gray-200 bg-[#F7F8FC]">
+                      <button
+                        onClick={() => updateQuantity(item.id, item.quantity - 1)}
+                        aria-label="Decrease quantity"
+                        className="flex h-8 w-8 items-center justify-center rounded-full text-[#1A1A1A]/70 transition-colors hover:bg-white hover:text-[#06068a]"
+                      >
+                        <Minus className="h-3.5 w-3.5" />
+                      </button>
+                      <span className="w-7 text-center text-sm font-semibold tabular-nums text-[#1A1A1A]">
+                        {item.quantity}
+                      </span>
+                      <button
+                        onClick={() => updateQuantity(item.id, item.quantity + 1)}
+                        aria-label="Increase quantity"
+                        className="flex h-8 w-8 items-center justify-center rounded-full text-[#1A1A1A]/70 transition-colors hover:bg-white hover:text-[#06068a]"
+                      >
+                        <Plus className="h-3.5 w-3.5" />
+                      </button>
+                    </div>
+                    <p className="text-base font-semibold tabular-nums text-[#06068a]">
+                      {formatPrice(item.price * item.quantity)}
+                    </p>
+                  </div>
+                </div>
               </div>
             ))
           )}
@@ -179,28 +186,35 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
         {items.length > 0 && (
           <div className="border-t border-gray-100 px-6 py-5 space-y-4 bg-white">
             {/* Summary */}
-            <div className="space-y-2">
-              <div className="flex justify-between text-sm text-[#1A1A1A]/60">
-                <span>{locale === 'nl' ? 'Subtotaal' : 'Subtotal'}</span>
-                <span>{formatPrice(totalPrice)}</span>
+            <div className="flex items-end justify-between">
+              <div>
+                <p className="font-vibes text-xl text-[#1A1A1A] leading-none">
+                  {locale === 'nl' ? 'Subtotaal' : 'Subtotal'}
+                </p>
+                <p className="mt-1.5 text-xs text-[#1A1A1A]/45">
+                  {locale === 'nl' ? 'Eventuele bezorgkosten worden bij het afrekenen berekend' : 'Delivery fee, if any, is added at checkout'}
+                </p>
               </div>
-              <div className="flex justify-between text-sm text-[#1A1A1A]/60">
-                <span>{locale === 'nl' ? 'Afhalen' : 'Pickup'}</span>
-                <span>{locale === 'nl' ? 'Gratis' : 'Free'}</span>
-              </div>
-              <div className="flex justify-between font-vibes text-xl text-[#1A1A1A] pt-2 border-t border-gray-100">
-                <span>{locale === 'nl' ? 'Totaal' : 'Total'}</span>
-                <span className="text-[#06068a] font-bold">{formatPrice(totalPrice)}</span>
-              </div>
-            </div>
-
-            {/* Cash badge */}
-            <div className="flex items-center gap-2 bg-[#06068a]/10 border border-[#06068a]/20 rounded-xl px-4 py-3">
-              <Banknote className="text-[#06068a] w-4 h-4 flex-shrink-0" />
-              <p className="text-[#1A1A1A]/70 text-sm">
-                {locale === 'nl' ? 'Betaling: Betalen bij afhalen' : 'Payment: Payment on Pickup'}
+              <p className="font-vibes text-2xl font-bold leading-none tabular-nums text-[#06068a]">
+                {formatPrice(totalPrice)}
               </p>
             </div>
+
+            {/* Order info */}
+            <ul className="space-y-2 rounded-xl bg-[#F7F8FC] px-4 py-3 text-xs text-[#1A1A1A]/65">
+              <li className="flex items-start gap-2.5">
+                <Banknote className="mt-px h-4 w-4 flex-shrink-0 text-[#06068a]" />
+                <span>{locale === 'nl' ? 'Betalen bij afhalen of bij bezorging.' : 'Pay when you collect or when your order is delivered.'}</span>
+              </li>
+              <li className="flex items-start gap-2.5">
+                <Info className="mt-px h-4 w-4 flex-shrink-0 text-amber-600" />
+                <span>
+                  {locale === 'nl'
+                    ? 'Veganistisch of glutenvrij nodig? Vermeld het in de bestelnotities. Gerechten worden niet standaard zo bereid.'
+                    : 'Need vegan or gluten-free? Add it in the order notes. Dishes are not prepared this way by default.'}
+                </span>
+              </li>
+            </ul>
 
             {/* Ordering Closed Banner */}
             {openingStatus.isClosed && (
@@ -210,31 +224,67 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
               </div>
             )}
 
-            {/* Dietary Notice */}
-            <div className="bg-amber-50 border border-amber-200 rounded-xl p-3 text-amber-950 text-xs flex items-start gap-2">
-              <span className="text-amber-600 font-bold flex-shrink-0">⚠️</span>
-              <p>
-                {locale === 'nl'
-                  ? 'Vermeld bij bestelling of uw gerechten veganistisch of glutenvrij moeten zijn (gerechten worden niet standaard vegan/glutenvrij bereid).'
-                  : 'Please mention in order notes if you need dishes vegan or gluten-free (dishes are not prepared vegan/gluten-free by default).'}
-              </p>
-            </div>
+            {/* Checkout buttons: pickup or delivery */}
+            {openingStatus.isClosed ? (
+              <button
+                disabled
+                className="w-full inline-flex items-center justify-center gap-2 rounded-full border-2 border-white btn-gradient px-6 py-3 text-white font-medium uppercase tracking-wide min-h-[48px] opacity-60 cursor-not-allowed"
+              >
+                {locale === 'nl' ? 'BESTELLEN GESLOTEN' : 'ORDERING CLOSED'}
+              </button>
+            ) : (
+              <div className="space-y-3">
+                <p className="text-xs font-semibold uppercase tracking-widest text-[#1A1A1A]/50">
+                  {locale === 'nl' ? 'Hoe wilt u bestellen?' : 'How would you like your order?'}
+                </p>
 
-            {/* Checkout button */}
-            <button
-              onClick={handleCheckout}
-              disabled={openingStatus.isClosed}
-              className="w-full inline-flex items-center justify-center gap-2 rounded-full border-2 border-white btn-gradient px-6 py-3 text-white font-medium uppercase tracking-wide transition-all duration-200 ease-out hover:btn-gradient hover:text-white active:scale-[0.98] min-h-[48px] disabled:opacity-60 disabled:cursor-not-allowed"
-            >
-              {openingStatus.isClosed
-                ? (locale === 'nl' ? 'BESTELLEN GESLOTEN' : 'ORDERING CLOSED')
-                : (locale === 'nl' ? 'GA NAAR AFREKENEN' : 'PROCEED TO CHECKOUT')}
-            </button>
+                {/* Pickup */}
+                <button
+                  onClick={() => handleCheckout('pickup')}
+                  className="group w-full flex items-center gap-4 rounded-2xl btn-gradient px-5 py-4 text-left text-white shadow-lg shadow-[#06068a]/20 transition-all duration-200 ease-out hover:shadow-xl hover:shadow-[#06068a]/30 active:scale-[0.98]"
+                >
+                  <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-white/15">
+                    <Store className="h-5 w-5" />
+                  </span>
+                  <span className="flex-1 min-w-0">
+                    <span className="block font-semibold text-base leading-tight">
+                      {locale === 'nl' ? 'Afhalen' : 'Pickup'}
+                    </span>
+                    <span className="block text-xs text-white/75 mt-1">
+                      {locale === 'nl' ? 'Leyweg 986, Den Haag · Gratis' : 'Leyweg 986, Den Haag · Free'}
+                    </span>
+                  </span>
+                  <ChevronRight className="h-5 w-5 flex-shrink-0 text-white/80 transition-transform duration-200 group-hover:translate-x-1" />
+                </button>
+
+                {/* Delivery */}
+                <button
+                  onClick={() => handleCheckout('delivery')}
+                  disabled={deliveryClosed}
+                  className="group w-full flex items-center gap-4 rounded-2xl border-2 border-[#06068a]/20 bg-white px-5 py-4 text-left text-[#06068a] transition-all duration-200 ease-out hover:border-[#06068a] hover:bg-[#06068a]/5 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-[#06068a]/20 disabled:hover:bg-white"
+                >
+                  <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-[#06068a]/10">
+                    <Truck className="h-5 w-5" />
+                  </span>
+                  <span className="flex-1 min-w-0">
+                    <span className="block font-semibold text-base leading-tight">
+                      {locale === 'nl' ? 'Bezorgen' : 'Delivery'}
+                    </span>
+                    <span className="block text-xs text-[#1A1A1A]/55 mt-1">
+                      {deliveryClosed
+                        ? (locale === 'nl' ? 'Vandaag niet meer beschikbaar · 18:00 tot 21:00' : 'No longer available today · 18:00 to 21:00')
+                        : (locale === 'nl' ? 'Bezorgd aan huis · 18:00 tot 21:00 · €5' : 'To your door · 18:00 to 21:00 · €5')}
+                    </span>
+                  </span>
+                  <ChevronRight className="h-5 w-5 flex-shrink-0 text-[#06068a]/60 transition-transform duration-200 group-hover:translate-x-1" />
+                </button>
+              </div>
+            )}
 
             {/* Continue browsing */}
             <button
               onClick={closeCart}
-              className="w-full border border-gray-200 text-[#1A1A1A]/60 py-3 text-sm hover:border-[#06068a] hover:text-[#06068a] transition-all rounded-xl"
+              className="w-full py-2 text-sm font-medium text-[#1A1A1A]/55 underline-offset-4 transition-colors hover:text-[#06068a] hover:underline"
             >
               {locale === 'nl' ? 'Verder Winkelen' : 'Continue Browsing'}
             </button>

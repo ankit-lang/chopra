@@ -36,6 +36,12 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState('')
 
+  // Preselect order type from the cart drawer button (?type=pickup or ?type=delivery)
+  useEffect(() => {
+    const type = new URLSearchParams(window.location.search).get('type')
+    if (type === 'delivery' || type === 'pickup') setOrderType(type)
+  }, [])
+
   useEffect(() => {
     function updateStatus() {
       const status = checkOpeningStatus()
