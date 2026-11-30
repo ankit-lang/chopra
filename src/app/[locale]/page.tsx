@@ -5,6 +5,7 @@ import type { Metadata } from 'next'
 import JsonLd from '@/components/seo/JsonLd'
 import HeroSection from '@/components/sections/HeroSection'
 import MarqueeBanner from '@/components/sections/MarqueeBanner'
+import PromoBanner from '@/components/sections/PromoBanner'
 import TrustBar from '@/components/sections/TrustBar'
 import FeaturedDishes from '@/components/sections/FeaturedDishes'
 import StorySection from '@/components/sections/StorySection'
@@ -118,6 +119,9 @@ export default function LocaleHomePage({ params }: Props) {
 
       {/* 1a  -  Marquee ticker */}
       <MarqueeBanner locale={locale} />
+
+      {/* Promo banner slot 1 */}
+      <PromoBanner placement="home-top" locale={locale} />
 
       {/* 1b  -  A True Taste of India */}
       <section className="relative bg-white py-16 md:py-24 px-5 md:px-12 overflow-hidden border-l-[8px] border-[#1A1A1A]">
@@ -485,6 +489,9 @@ export default function LocaleHomePage({ params }: Props) {
 
       {/* 6.5 - Menu Overview Section */}
       {/* <MenuOverviewSection locale={locale} /> */}
+
+      {/* Promo banner slot 2 */}
+      <PromoBanner placement="home-catering" locale={locale} />
 
       {/* 7  -  Catering Banner */}
       <CateringBanner locale={locale} />

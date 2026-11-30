@@ -3,6 +3,7 @@ import Link from 'next/link'
 import { MapPin, Phone, Clock, Bus } from 'lucide-react'
 import JsonLd from '@/components/seo/JsonLd'
 import FaqAccordion from '@/components/sections/FaqAccordion'
+import PromoBanner from '@/components/sections/PromoBanner'
 import { RESTAURANT } from '@/lib/constants'
 import { getLocalizedUrl } from '@/lib/utils'
 import { getRestaurantSchema, getBreadcrumbSchema, getContactPageSchema, getFaqPageSchema } from '@/lib/schema'
@@ -239,6 +240,9 @@ export default function LocaleContactPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Promo banner (below forms and info bar, never above the reservation form) */}
+      <PromoBanner placement="contact" locale={locale} />
 
       {/* SECTION 3  -  PLAN YOUR VISIT PROSE */}
       <section className="bg-[#FFFAF5] py-20 px-6 md:px-16">

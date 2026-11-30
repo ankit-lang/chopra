@@ -1389,6 +1389,6 @@ Tone Notes: Address the lack of authentic Indian food in Westland directly. The 
 Schema Type: LocalBusiness + FAQPage
 Word Count: 700 to 1000
 CTA Goal: Visit Chopras at Leyweg 986 Den Haag
-Available Proof: 4.9 stars 1300+ reviews, 143 dishes, halal certified, Leyweg 986, 20 minutes from Westland, TheFork 8.6, Tripadvisor Excellent
+Available Proof: 4.9 stars 1400+ reviews, 143 dishes, halal certified, Leyweg 986, 20 minutes from Westland, TheFork 8.6, Tripadvisor Excellent
 Do Not Include: competitor names, claims about Westland restaurants, unverifiable travel times
 ```

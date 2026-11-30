@@ -6,6 +6,8 @@ import MenuPageClient from '@/components/sections/MenuPageClient'
 import MenuLegend from '@/components/sections/MenuLegend'
 import MenuHeroSection from '@/components/sections/MenuHeroSection'
 import MarqueeBanner from '@/components/sections/MarqueeBanner'
+import OrderOptionsBar from '@/components/sections/OrderOptionsBar'
+import PromoBanner from '@/components/sections/PromoBanner'
 import FaqAccordion from '@/components/sections/FaqAccordion'
 import { menuCategories, menuItems } from '@/lib/menu-data'
 import { getTranslations, type Locale } from '@/lib/useTranslations'
@@ -179,8 +181,14 @@ export default function LocaleMenuPage({ params }: Props) {
       {/* Marquee Banner */}
       <MarqueeBanner items={menuMarqueeItems} />
 
+      {/* DELIVERY & PICKUP OPTIONS */}
+      <OrderOptionsBar locale={locale} />
+
       {/* DIETARY & SPICE GUIDE LEGEND */}
       <MenuLegend locale={locale} />
+
+      {/* Promo banner above the menu */}
+      <PromoBanner placement="menu" locale={locale} />
 
       {/* INTERACTIVE MENU */}
       <MenuPageClient />

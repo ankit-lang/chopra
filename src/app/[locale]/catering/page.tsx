@@ -10,6 +10,7 @@ import { getLocalizedUrl } from '@/lib/utils'
 import { getCateringServiceSchema, getBreadcrumbSchema, getFaqPageSchema } from '@/lib/schema'
 import CateringForm from '@/components/catering/CateringForm'
 import FaqAccordion from '@/components/sections/FaqAccordion'
+import PromoBanner from '@/components/sections/PromoBanner'
 import { cateringPageFaqs, cateringPageFaqsNl } from '@/lib/faq-data'
 import { getTranslations, type Locale } from '@/lib/useTranslations'
 
@@ -255,6 +256,9 @@ export default function LocaleCateringPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {/* Promo banner below the intro */}
+      <PromoBanner placement="catering" locale={locale} />
 
       {/* EVENT TYPES — dark navy */}
       <section

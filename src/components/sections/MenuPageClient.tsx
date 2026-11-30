@@ -227,7 +227,7 @@ export default function MenuPageClient({ categories, items }: MenuPageClientProp
   }, [activeCategory])
 
   return (
-    <div className="bg-[#F7F8FC]">
+    <div id="menu-items" className="bg-[#F7F8FC] scroll-mt-28">
       {/* Sticky category navigation */}
       <nav
         ref={navRef}
