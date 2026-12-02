@@ -14,7 +14,9 @@ function formatPrice(price: number): string {
 
 export default function CartDrawer({ locale }: { locale: Locale }) {
   const router = useRouter()
-  const { items, isOpen, closeCart, removeItem, updateQuantity, getTotalPrice } = useCartStore()
+  const { items, isOpen, closeCart, removeItem, updateQuantity, getTotalPrice, orderMode, setOrderMode } = useCartStore()
+  const showPickup = orderMode !== 'delivery'
+  const showDelivery = orderMode !== 'pickup'
 
   const totalPrice = getTotalPrice()
   const base = locale === 'nl' ? '/nl' : ''
@@ -35,6 +37,7 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
   function handleCheckout(type: 'pickup' | 'delivery') {
     if (openingStatus.isClosed) return
     if (type === 'delivery' && deliveryClosed) return
+    setOrderMode(type)
     closeCart()
     router.push(`${base}/checkout?type=${type}`)
   }
@@ -235,10 +238,13 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
             ) : (
               <div className="space-y-3">
                 <p className="text-xs font-semibold uppercase tracking-widest text-[#1A1A1A]/50">
-                  {locale === 'nl' ? 'Hoe wilt u bestellen?' : 'How would you like your order?'}
+                  {orderMode
+                    ? (locale === 'nl' ? 'Uw bestelling' : 'Your order')
+                    : (locale === 'nl' ? 'Hoe wilt u bestellen?' : 'How would you like your order?')}
                 </p>
 
                 {/* Pickup */}
+                {showPickup && (
                 <button
                   onClick={() => handleCheckout('pickup')}
                   className="group w-full flex items-center gap-4 rounded-2xl btn-gradient px-5 py-4 text-left text-white shadow-lg shadow-[#06068a]/20 transition-all duration-200 ease-out hover:shadow-xl hover:shadow-[#06068a]/30 active:scale-[0.98]"
@@ -256,28 +262,53 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
                   </span>
                   <ChevronRight className="h-5 w-5 flex-shrink-0 text-white/80 transition-transform duration-200 group-hover:translate-x-1" />
                 </button>
+                )}
 
                 {/* Delivery */}
+                {showDelivery && (
                 <button
                   onClick={() => handleCheckout('delivery')}
                   disabled={deliveryClosed}
-                  className="group w-full flex items-center gap-4 rounded-2xl border-2 border-[#06068a]/20 bg-white px-5 py-4 text-left text-[#06068a] transition-all duration-200 ease-out hover:border-[#06068a] hover:bg-[#06068a]/5 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:border-[#06068a]/20 disabled:hover:bg-white"
+                  className={`group w-full flex items-center gap-4 rounded-2xl px-5 py-4 text-left transition-all duration-200 ease-out active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50 ${
+                    orderMode === 'delivery'
+                      ? 'btn-gradient text-white shadow-lg shadow-[#06068a]/20 hover:shadow-xl hover:shadow-[#06068a]/30'
+                      : 'border-2 border-[#06068a]/20 bg-white text-[#06068a] hover:border-[#06068a] hover:bg-[#06068a]/5 disabled:hover:border-[#06068a]/20 disabled:hover:bg-white'
+                  }`}
                 >
-                  <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-[#06068a]/10">
+                  <span className={`flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full ${orderMode === 'delivery' ? 'bg-white/15' : 'bg-[#06068a]/10'}`}>
                     <Truck className="h-5 w-5" />
                   </span>
                   <span className="flex-1 min-w-0">
                     <span className="block font-semibold text-base leading-tight">
                       {locale === 'nl' ? 'Bezorgen' : 'Delivery'}
                     </span>
-                    <span className="block text-xs text-[#1A1A1A]/55 mt-1">
+                    <span className={`block text-xs mt-1 ${orderMode === 'delivery' ? 'text-white/75' : 'text-[#1A1A1A]/55'}`}>
                       {deliveryClosed
                         ? (locale === 'nl' ? 'Vandaag niet meer beschikbaar · 18:00 tot 21:00' : 'No longer available today · 18:00 to 21:00')
                         : (locale === 'nl' ? 'Bezorgd aan huis · 18:00 tot 21:00 · €5' : 'To your door · 18:00 to 21:00 · €5')}
                     </span>
                   </span>
-                  <ChevronRight className="h-5 w-5 flex-shrink-0 text-[#06068a]/60 transition-transform duration-200 group-hover:translate-x-1" />
+                  <ChevronRight className={`h-5 w-5 flex-shrink-0 transition-transform duration-200 group-hover:translate-x-1 ${orderMode === 'delivery' ? 'text-white/80' : 'text-[#06068a]/60'}`} />
                 </button>
+                )}
+
+                {/* Switch order type */}
+                {orderMode && (
+                  <p className="text-center text-xs text-[#1A1A1A]/50">
+                    {orderMode === 'delivery'
+                      ? (locale === 'nl' ? 'Liever zelf ophalen? ' : 'Prefer to collect it yourself? ')
+                      : (locale === 'nl' ? 'Liever laten bezorgen? ' : 'Prefer delivery instead? ')}
+                    <button
+                      type="button"
+                      onClick={() => setOrderMode(orderMode === 'delivery' ? 'pickup' : 'delivery')}
+                      className="font-semibold text-[#06068a] underline-offset-4 hover:underline"
+                    >
+                      {orderMode === 'delivery'
+                        ? (locale === 'nl' ? 'Kies afhalen' : 'Switch to pickup')
+                        : (locale === 'nl' ? 'Kies bezorgen' : 'Switch to delivery')}
+                    </button>
+                  </p>
+                )}
               </div>
             )}
 

@@ -13,9 +13,14 @@ export interface CartItem {
   isVeg?: boolean
 }
 
+export type OrderMode = 'pickup' | 'delivery'
+
 interface CartStore {
   items: CartItem[]
   isOpen: boolean
+  // Chosen via the header "Order Online" dropdown; null means not chosen yet (cart shows both options)
+  orderMode: OrderMode | null
+  setOrderMode: (mode: OrderMode | null) => void
   addItem: (item: Omit<CartItem, 'quantity'>) => void
   removeItem: (id: string) => void
   updateQuantity: (id: string, quantity: number) => void
@@ -31,6 +36,8 @@ export const useCartStore = create<CartStore>()(
     (set, get) => ({
       items: [],
       isOpen: false,
+      orderMode: null,
+      setOrderMode: (mode) => set({ orderMode: mode }),
 
       addItem: (item) => {
         const existing = get().items.find((i) => i.id === item.id)

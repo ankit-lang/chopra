@@ -89,7 +89,7 @@ export default function LocaleCateringPage({ params }: Props) {
   const capacityStats = [
     { number: '25-50', label: isNl ? 'Gasten' : 'Guests' },
     { number: '4.9', label: isNl ? 'Google Sterren' : 'Google Stars' },
-    { number: '1300+', label: isNl ? 'Beoordelingen' : 'Reviews' },
+    { number: '1400+', label: isNl ? 'Beoordelingen' : 'Reviews' },
   ]
 
   return (

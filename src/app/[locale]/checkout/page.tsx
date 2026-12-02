@@ -15,7 +15,7 @@ function formatPrice(price: number): string {
 export default function CheckoutPage({ params }: { params: { locale: Locale } }) {
   const { locale } = params
   const router = useRouter()
-  const { items, clearCart, getTotalPrice } = useCartStore()
+  const { items, clearCart, getTotalPrice, orderMode, setOrderMode } = useCartStore()
   const cartTotal = getTotalPrice()
   const base = locale === 'nl' ? '/nl' : ''
 
@@ -36,11 +36,18 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
   const [isLoading, setIsLoading] = useState(false)
   const [error, setError] = useState('')
 
-  // Preselect order type from the cart drawer button (?type=pickup or ?type=delivery)
+  // Preselect order type: ?type= from the cart drawer first, otherwise the mode chosen in the header "Order Online" dropdown
   useEffect(() => {
     const type = new URLSearchParams(window.location.search).get('type')
     if (type === 'delivery' || type === 'pickup') setOrderType(type)
+    else if (orderMode) setOrderType(orderMode)
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [])
+
+  function chooseOrderType(type: 'pickup' | 'delivery') {
+    setOrderType(type)
+    setOrderMode(type)
+  }
 
   useEffect(() => {
     function updateStatus() {
@@ -232,14 +239,14 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
               <div className="flex bg-gray-100 rounded-xl p-1 mb-6">
                 <button
                   type="button"
-                  onClick={() => setOrderType('pickup')}
+                  onClick={() => chooseOrderType('pickup')}
                   className={`flex-1 py-2 text-sm font-semibold rounded-lg transition-colors ${orderType === 'pickup' ? 'bg-white shadow-sm text-[#06068a]' : 'text-gray-500 hover:text-gray-700'}`}
                 >
                   {locale === 'nl' ? 'Afhalen' : 'Pickup'}
                 </button>
                 <button
                   type="button"
-                  onClick={() => setOrderType('delivery')}
+                  onClick={() => chooseOrderType('delivery')}
                   className={`flex-1 py-2 text-sm font-semibold rounded-lg transition-colors ${orderType === 'delivery' ? 'bg-white shadow-sm text-[#06068a]' : 'text-gray-500 hover:text-gray-700'}`}
                 >
                   {locale === 'nl' ? 'Bezorgen' : 'Delivery'}

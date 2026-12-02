@@ -4,11 +4,12 @@ import React, { useState, useEffect, useRef, Fragment } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { usePathname } from 'next/navigation'
-import { Menu, X, ChevronDown, ShoppingBag, ShoppingCart } from 'lucide-react'
+import { Menu, X, ChevronDown, ShoppingCart } from 'lucide-react'
 import { RESTAURANT } from '@/lib/constants'
 import { cn } from '@/lib/utils'
 import { getTranslations, type Locale } from '@/lib/useTranslations'
 import { useCartStore } from '@/store/cartStore'
+import OrderOnlineDropdown, { OrderOnlineMobile } from './OrderOnlineDropdown'
 
 function LanguageSwitcher({ locale }: { locale: Locale }) {
   const pathname = usePathname()
@@ -299,14 +300,8 @@ export default function Header({ locale }: { locale: Locale }) {
               <LanguageSwitcher locale={locale} />
             </div>
 
-            {/* Order Online  -  desktop */}
-            <Link
-              href={`${base}/menu`}
-              className="hidden xl:flex items-center gap-1.5 bg-white/10 border border-white/20 text-white px-3 py-1.5 rounded-xl text-xs xl:text-sm font-medium hover:bg-white/15 transition-all duration-200 whitespace-nowrap"
-            >
-              <ShoppingBag className="w-3.5 h-3.5 text-white/70" />
-              Order Online
-            </Link>
+            {/* Order Online  -  desktop dropdown (Delivery / Pickup) */}
+            <OrderOnlineDropdown locale={locale} />
 
             {/* Cart  -  desktop */}
             <button
@@ -483,13 +478,7 @@ export default function Header({ locale }: { locale: Locale }) {
 
         {/* Panel footer CTAs */}
         <div className="border-t border-white/10 px-4 py-5 space-y-3 flex-shrink-0">
-          <Link
-            href={`${base}/menu`}
-            onClick={() => setMobileOpen(false)}
-            className="block w-full border border-white/20 text-white py-3 rounded-xl text-sm font-medium text-center hover:bg-white/[0.08] transition-all duration-150"
-          >
-            Order Online
-          </Link>
+          <OrderOnlineMobile locale={locale} onDone={() => setMobileOpen(false)} />
           <Link
             href={`${base}/contact`}
             onClick={() => setMobileOpen(false)}
