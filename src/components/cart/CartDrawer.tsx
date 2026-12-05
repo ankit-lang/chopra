@@ -285,7 +285,7 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
                     <span className={`block text-xs mt-1 ${orderMode === 'delivery' ? 'text-white/75' : 'text-[#1A1A1A]/55'}`}>
                       {deliveryClosed
                         ? (locale === 'nl' ? 'Vandaag niet meer beschikbaar · 18:00 tot 21:00' : 'No longer available today · 18:00 to 21:00')
-                        : (locale === 'nl' ? 'Bezorgd aan huis · 18:00 tot 21:00 · €5' : 'To your door · 18:00 to 21:00 · €5')}
+                        : (locale === 'nl' ? '18:00 tot 21:00 · €5 · min. bestelling €70' : '18:00 to 21:00 · €5 · min. order €70')}
                     </span>
                   </span>
                   <ChevronRight className={`h-5 w-5 flex-shrink-0 transition-transform duration-200 group-hover:translate-x-1 ${orderMode === 'delivery' ? 'text-white/80' : 'text-[#06068a]/60'}`} />

@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
+import { createPortal } from 'react-dom'
 import { useRouter } from 'next/navigation'
 import { ShoppingBag, ChevronDown, Truck, Store, Check } from 'lucide-react'
 import { useCartStore, type OrderMode } from '@/store/cartStore'
@@ -16,12 +17,14 @@ function useOptions(locale: Locale) {
       Icon: Truck,
       title: isNl ? 'Bezorgen' : 'Delivery',
       sub: `${ORDERING.delivery.from} ${to} ${ORDERING.delivery.until} · €${ORDERING.delivery.fee}`,
+      note: isNl ? `Minimale bestelling €${ORDERING.delivery.minimumOrder}` : `Minimum order €${ORDERING.delivery.minimumOrder}`,
     },
     {
       mode: 'pickup' as OrderMode,
       Icon: Store,
       title: isNl ? 'Afhalen' : 'Pickup',
       sub: `${ORDERING.pickup.from} ${to} ${ORDERING.pickup.until} · ${isNl ? 'Gratis' : 'Free'}`,
+      note: '',
     },
   ]
 }
@@ -33,12 +36,32 @@ export default function OrderOnlineDropdown({ locale }: { locale: Locale }) {
   const { orderMode, setOrderMode } = useCartStore()
   const [open, setOpen] = useState(false)
   const ref = useRef<HTMLDivElement>(null)
+  const menuRef = useRef<HTMLDivElement>(null)
+  const [pos, setPos] = useState<{ top: number; right: number } | null>(null)
   const options = useOptions(locale)
+
+  // The header uses btn-gradient (hover:opacity-90), which would make an in-header menu see-through.
+  // The menu is therefore portaled to <body> and positioned under the button.
+  useEffect(() => {
+    if (!open) return
+    function place() {
+      const r = ref.current?.getBoundingClientRect()
+      if (r) setPos({ top: r.bottom + 8, right: window.innerWidth - r.right })
+    }
+    place()
+    window.addEventListener('resize', place)
+    window.addEventListener('scroll', place, { passive: true })
+    return () => {
+      window.removeEventListener('resize', place)
+      window.removeEventListener('scroll', place)
+    }
+  }, [open])
 
   useEffect(() => {
     if (!open) return
     function onClick(e: MouseEvent) {
-      if (ref.current && !ref.current.contains(e.target as Node)) setOpen(false)
+      const t = e.target as Node
+      if (!ref.current?.contains(t) && !menuRef.current?.contains(t)) setOpen(false)
     }
     function onKey(e: KeyboardEvent) {
       if (e.key === 'Escape') setOpen(false)
@@ -71,15 +94,17 @@ export default function OrderOnlineDropdown({ locale }: { locale: Locale }) {
         <ChevronDown className={`w-3.5 h-3.5 text-white/70 transition-transform duration-200 ${open ? 'rotate-180' : ''}`} />
       </button>
 
-      {open && (
+      {open && pos && createPortal(
         <div
+          ref={menuRef}
           role="menu"
-          className="absolute right-0 top-full z-50 mt-2 w-72 overflow-hidden rounded-2xl border border-gray-100 bg-white p-2 shadow-2xl shadow-[#06068a]/20"
+          style={{ top: pos.top, right: pos.right }}
+          className="fixed z-[10001] w-72 overflow-hidden rounded-2xl border border-gray-200 bg-white p-2 shadow-2xl shadow-[#06068a]/25"
         >
-          <p className="px-3 pb-1 pt-2 text-[10px] font-semibold uppercase tracking-[0.2em] text-[#1A1A1A]/45">
+          <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#1A1A1A]/75">
             {locale === 'nl' ? 'Hoe wilt u bestellen?' : 'How would you like to order?'}
           </p>
-          {options.map(({ mode, Icon, title, sub }) => {
+          {options.map(({ mode, Icon, title, sub, note }) => {
             const active = orderMode === mode
             return (
               <button
@@ -96,13 +121,15 @@ export default function OrderOnlineDropdown({ locale }: { locale: Locale }) {
                 </span>
                 <span className="min-w-0 flex-1">
                   <span className="block text-sm font-semibold text-[#06068a]">{title}</span>
-                  <span className="block text-xs text-[#1A1A1A]/50">{sub}</span>
+                  <span className="block text-xs font-medium text-[#1A1A1A]/80">{sub}</span>
+                  {note && <span className="mt-0.5 block text-xs font-semibold text-[#06068a]">{note}</span>}
                 </span>
                 {active && <Check className="h-4 w-4 flex-shrink-0 text-[#06068a]" />}
               </button>
             )
           })}
-        </div>
+        </div>,
+        document.body
       )}
     </div>
   )

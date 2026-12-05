@@ -3,6 +3,7 @@
 export const ORDERING = {
   delivery: {
     fee: 5,
+    minimumOrder: 70,
     from: '18:00',
     until: '21:00',
     daysEn: 'Tuesday to Sunday',
