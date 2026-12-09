@@ -22,6 +22,15 @@ const config: Config = {
         vibes: ['var(--font-great-vibes)', 'cursive'],
         body: ['var(--font-playfair)', 'var(--font-source-serif)', 'Georgia', 'serif'],
       },
+      keyframes: {
+        twinkle: {
+          '0%, 100%': { opacity: '1', filter: 'brightness(1.15)' },
+          '50%': { opacity: '0.35', filter: 'brightness(0.7)' },
+        },
+      },
+      animation: {
+        twinkle: 'twinkle 1.8s ease-in-out infinite',
+      },
     },
   },
   plugins: [require('@tailwindcss/typography')],

@@ -7,6 +7,7 @@ import MenuLegend from '@/components/sections/MenuLegend'
 import MenuHeroSection from '@/components/sections/MenuHeroSection'
 import MarqueeBanner from '@/components/sections/MarqueeBanner'
 import OrderOptionsBar from '@/components/sections/OrderOptionsBar'
+import FestiveBookingBar from '@/components/sections/FestiveBookingBar'
 import PromoBanner from '@/components/sections/PromoBanner'
 import FaqAccordion from '@/components/sections/FaqAccordion'
 import { menuCategories, menuItems } from '@/lib/menu-data'
@@ -183,6 +184,9 @@ export default function LocaleMenuPage({ params }: Props) {
 
       {/* DELIVERY & PICKUP OPTIONS */}
       <OrderOptionsBar locale={locale} />
+
+      {/* FESTIVE BOOKINGS (Christmas / New Year) with holiday lights */}
+      <FestiveBookingBar locale={locale} />
 
       {/* DIETARY & SPICE GUIDE LEGEND */}
       <MenuLegend locale={locale} />
