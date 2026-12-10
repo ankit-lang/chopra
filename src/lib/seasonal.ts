@@ -14,4 +14,9 @@ export const FESTIVE_BOOKING = {
   secondaryCtaEn: 'Book the feestzaal',
   secondaryCtaNl: 'Boek de feestzaal',
   secondarySlug: 'feestzaal-den-haag',
+  // Santa ride strip under the homepage ticker
+  rideTextEn: 'Christmas and New Year bookings available',
+  rideTextNl: 'Reserveren voor Kerst en Oud en Nieuw is mogelijk',
+  rideShortEn: 'Festive bookings open',
+  rideShortNl: 'Feestdagen reserveren',
 } as const

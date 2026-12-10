@@ -6,6 +6,7 @@ import JsonLd from '@/components/seo/JsonLd'
 import HeroSection from '@/components/sections/HeroSection'
 import MarqueeBanner from '@/components/sections/MarqueeBanner'
 import PromoBanner from '@/components/sections/PromoBanner'
+import SantaRideBar from '@/components/sections/SantaRideBar'
 import TrustBar from '@/components/sections/TrustBar'
 import FeaturedDishes from '@/components/sections/FeaturedDishes'
 import StorySection from '@/components/sections/StorySection'
@@ -119,6 +120,9 @@ export default function LocaleHomePage({ params }: Props) {
 
       {/* 1a  -  Marquee ticker */}
       <MarqueeBanner locale={locale} />
+
+      {/* 1a2  -  Seasonal Santa ride (toggle in src/lib/seasonal.ts) */}
+      <SantaRideBar locale={locale} />
 
       {/* Promo banner slot 1 */}
       <PromoBanner placement="home-top" locale={locale} />

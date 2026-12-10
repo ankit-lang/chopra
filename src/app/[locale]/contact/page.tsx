@@ -4,6 +4,7 @@ import { MapPin, Phone, Clock, Bus } from 'lucide-react'
 import JsonLd from '@/components/seo/JsonLd'
 import FaqAccordion from '@/components/sections/FaqAccordion'
 import PromoBanner from '@/components/sections/PromoBanner'
+import SantaRideBar from '@/components/sections/SantaRideBar'
 import { RESTAURANT } from '@/lib/constants'
 import { getLocalizedUrl } from '@/lib/utils'
 import { getRestaurantSchema, getBreadcrumbSchema, getContactPageSchema, getFaqPageSchema } from '@/lib/schema'
@@ -121,9 +122,16 @@ export default function LocaleContactPage({ params }: Props) {
       <JsonLd data={getContactPageSchema(locale)} />
       <JsonLd data={getFaqPageSchema(isNl ? faqsNl : faqsEn)} />
 
+      {/* Seasonal Santa ride (toggle in src/lib/seasonal.ts) */}
+      {/* pt-4 clears the fixed header, which overlaps the top of main by about 13px */}
+      <div className="bg-[#F7F8FC] pt-4">
+        <SantaRideBar locale={locale} href="#contact-forms" />
+      </div>
+
       {/* SECTION 1  -  DUAL FORM SPLIT */}
       <section
-        className="py-10 md:py-14"
+        id="contact-forms"
+        className="scroll-mt-28 py-10 md:py-14"
         style={{ background: 'linear-gradient(135deg, #06068a 0%, #0000B3 100%)' }}
       >
         <div className="max-w-7xl mx-auto px-6">

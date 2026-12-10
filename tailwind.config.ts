@@ -27,9 +27,31 @@ const config: Config = {
           '0%, 100%': { opacity: '1', filter: 'brightness(1.15)' },
           '50%': { opacity: '0.35', filter: 'brightness(0.7)' },
         },
+        // Rider goes edge to edge: left and translateX together fit any width
+        // Starts at the right edge, rides left, turns around and rides back
+        'santa-ride': {
+          '0%, 100%': { left: '100%', transform: 'translateX(-100%)' },
+          '50%': { left: '0%', transform: 'translateX(0)' },
+        },
+        'santa-face-right': {
+          '0%, 49.9%': { opacity: '0' },
+          '50%, 100%': { opacity: '1' },
+        },
+        'santa-face-left': {
+          '0%, 49.9%': { opacity: '1' },
+          '50%, 100%': { opacity: '0' },
+        },
+        'santa-bob': {
+          '0%, 100%': { transform: 'translateY(0) rotate(0deg)' },
+          '50%': { transform: 'translateY(-3px) rotate(-1.5deg)' },
+        },
       },
       animation: {
         twinkle: 'twinkle 1.8s ease-in-out infinite',
+        'santa-ride': 'santa-ride 24s ease-in-out infinite',
+        'santa-face-right': 'santa-face-right 24s linear infinite',
+        'santa-face-left': 'santa-face-left 24s linear infinite',
+        'santa-bob': 'santa-bob 0.7s ease-in-out infinite',
       },
     },
   },
