@@ -24,7 +24,7 @@ export const blogPosts: BlogPost[] = ([
     primaryKeywordNl: "Indiase bruiloft catering Den Haag",
     excerptNl: "Indiase bruiloft catering in Den Haag kiezen? Chopras Indian Restaurant deelt menu ideeën voor Nikah, Walima en Mehndi, volledig halal. Lees de gids.",
     language: 'en' as const,
-    publishedAt: "2026-12-10",
+    publishedAt: "2026-12-05",
     readingTime: 8,
     author: "Arun Chopra",
     image: "/images/blog/10dec.jpg",
