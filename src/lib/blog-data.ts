@@ -2,6 +2,286 @@ import type { BlogPost } from '@/types'
 
 export const blogPosts: BlogPost[] = ([
   {
+    slug: "christmas-dinner-near-den-haag-centraal",
+    title: "Where to Enjoy a Special Christmas Dinner Near Den Haag Centraal",
+    metaTitle: "Christmas Dinner Near Den Haag Centraal | Chopras Indian Restaurant",
+    metaDescription: "Christmas dinner near Den Haag Centraal at Chopras Indian Restaurant. Halal Indian food with vegan and gluten-free options, 15 minutes by tram. Book now.",
+    h1: "Where to Enjoy a Special Christmas Dinner Near Den Haag Centraal?",
+    primaryKeyword: "Christmas dinner near Den Haag Centraal",
+    keywords: [
+      "Christmas dinner near Den Haag Centraal",
+      "Kerstdiner Den Haag Centraal",
+      "Kerst eten Den Haag",
+      "Indiaas restaurant Den Haag",
+      "Indian restaurant near Den Haag Centraal"
+    ],
+
+    titleNl: "Waar Geniet u van een Bijzonder Kerstdiner bij Den Haag Centraal",
+    metaTitleNl: "Kerstdiner bij Den Haag Centraal | Chopras Indian Restaurant",
+    metaDescriptionNl: "Kerstdiner bij Den Haag Centraal bij Chopras Indian Restaurant. Halal Indiaas eten, veganistisch en glutenvrij, 15 minuten met de tram. Reserveer nu.",
+    h1Nl: "Waar Geniet u van een Bijzonder Kerstdiner bij Den Haag Centraal?",
+    primaryKeywordNl: "Kerstdiner Den Haag Centraal",
+    excerptNl: "Kerstdiner bij Den Haag Centraal bij Chopras Indian Restaurant. Halal Indiaas eten, veganistisch en glutenvrij, 15 minuten met de tram. Reserveer nu.",
+    language: 'en' as const,
+    publishedAt: "2026-12-11",
+    readingTime: 8,
+    author: "Arun Chopra",
+    image: "/images/blog/11dec.jpg",
+    excerpt: "Christmas dinner near Den Haag Centraal at Chopras Indian Restaurant. Halal Indian food with vegan and gluten-free options, 15 minutes by tram. Book now.",
+    faqs: [
+      {
+        question: "Can I book a private Christmas dinner at Chopras Indian Restaurant?",
+        answer: "Yes. Chopras Indian Restaurant at Leyweg 986, Den Haag has a private event hall for 25 to 50 guests, suitable for family Christmas dinners, private festive gatherings and corporate celebrations. Contact the team to check availability for your date."
+      },
+      {
+        question: "Does Chopras Indian Restaurant offer halal Christmas food?",
+        answer: "Yes. Chopras Indian Restaurant sources all meat from halal-certified suppliers, and its catering is halal certified as standard. No alcohol is served or permitted on the premises."
+      },
+      {
+        question: "Are vegetarian, vegan and gluten-free options available?",
+        answer: "Yes. The Chopras Indian Restaurant menu includes vegetarian, vegan and gluten-free choices, such as paneer dishes, lentil curries, chickpea dishes and vegetable specialities. A separate gluten-free menu is available, and guests with allergies should speak to the team before ordering."
+      },
+      {
+        question: "Can I arrange a corporate Christmas dinner in Den Haag?",
+        answer: "Yes. Contact Chopras Indian Restaurant to discuss corporate Christmas dinners, office celebrations and team gatherings in the private hall for 25 to 50 guests, or Indian catering delivered to your office."
+      },
+      {
+        question: "How do I get from Den Haag Centraal to Chopras Indian Restaurant?",
+        answer: "Take tram line 2 from Den Haag Centraal to the Leyweg stop. The trip takes about 15 minutes, and Chopras Indian Restaurant at Leyweg 986 is a short walk from the stop. Paid parking is available nearby for guests who drive."
+      }
+    ],
+    faqsNl: [
+      {
+        question: "Kan ik een privé kerstdiner boeken bij Chopras Indian Restaurant?",
+        answer: "Ja. Chopras Indian Restaurant aan de Leyweg 986 in Den Haag heeft een privé feestzaal voor 25 tot 50 gasten, geschikt voor familiekerstdiners, besloten feestjes en bedrijfsvieringen. Neem contact op met het team om de beschikbaarheid voor uw datum te controleren."
+      },
+      {
+        question: "Serveert Chopras Indian Restaurant halal kerstgerechten?",
+        answer: "Ja. Chopras Indian Restaurant betrekt al het vlees van halal gecertificeerde leveranciers, en de catering is standaard halal gecertificeerd. Er wordt geen alcohol geschonken en alcohol is niet toegestaan in het restaurant."
+      },
+      {
+        question: "Zijn er vegetarische, veganistische en glutenvrije opties?",
+        answer: "Ja. Het menu van Chopras Indian Restaurant bevat vegetarische, veganistische en glutenvrije keuzes, zoals paneergerechten, linzencurry's, kikkererwtengerechten en groentespecialiteiten. Er is een aparte glutenvrije kaart, en gasten met allergieën overleggen het beste vooraf met het team."
+      },
+      {
+        question: "Kan ik een zakelijk kerstdiner organiseren in Den Haag?",
+        answer: "Ja. Neem contact op met Chopras Indian Restaurant om een zakelijk kerstdiner, kantoorfeest of teamuitje te bespreken in de feestzaal voor 25 tot 50 gasten, of Indiase catering op uw kantoor."
+      },
+      {
+        question: "Hoe kom ik van Den Haag Centraal naar Chopras Indian Restaurant?",
+        answer: "Neem tramlijn 2 vanaf Den Haag Centraal naar halte Leyweg. De rit duurt ongeveer 15 minuten, en Chopras Indian Restaurant aan de Leyweg 986 ligt op loopafstand van de halte. Voor gasten met de auto is er betaald parkeren in de buurt."
+      }
+    ],
+    content: `
+<img src="/images/blog/11dec.jpg" alt="Christmas dinner near Den Haag Centraal at Chopras Indian Restaurant with festive decorations and set tables" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>Christmas is a wonderful time to enjoy good food, celebrate together and spend time with family, friends and colleagues. If you are looking for a place to enjoy Christmas dinner in Den Haag, <a href="https://chopras.nl">Chopras Indian Restaurant</a> offers a welcoming setting for many kinds of festive occasions. Whether you are planning a romantic Christmas dinner, a family gathering, an evening with friends or an office Christmas party with Secret Santa, the right restaurant makes the celebration more memorable.</p>
+
+<p>If you are searching for a special Christmas dinner near Den Haag Centraal, Chopras Indian Restaurant offers an alternative to traditional Christmas dining with authentic Indian cuisine, <a href="https://chopras.nl/halal-menu">halal-certified food</a>, vegetarian options, vegan choices and gluten-free dishes. Located at Leyweg 986, 2545 GW Den Haag, the restaurant is about 15 minutes by tram from Den Haag Centraal, which makes it easy to reach from the city centre. Read more about our <a href="https://chopras.nl/indian-restaurant-near-den-haag-centraal">Indian restaurant near Den Haag Centraal</a>.</p>
+
+<p>From traditional curries and <a href="https://chopras.nl/tandoori-den-haag">tandoori specialities</a> to <a href="https://chopras.nl/biryani-den-haag">biryani</a>, freshly baked <a href="https://chopras.nl/naan-den-haag">naan</a>, Indian desserts and traditional drinks, guests can enjoy a festive meal with a different flavour this Christmas.</p>
+
+<h2>Why Choose Chopras Indian Restaurant for Christmas Dinner?</h2>
+
+<p>Not everyone wants the same Christmas meal every year. Sometimes a festive dinner with aromatic spices, freshly prepared curries, grilled specialities and Indian desserts is exactly what makes the celebration different.</p>
+
+<p>At Chopras Indian Restaurant, guests can enjoy:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Authentic North Indian cuisine</li>
+    <li>Freshly prepared Indian dishes</li>
+    <li>Halal-certified meat</li>
+    <li>Vegetarian and vegan options</li>
+    <li>Gluten-free choices</li>
+    <li>Specialities from the tandoor clay oven</li>
+    <li>Indian street food and chaat</li>
+    <li>Biryani and freshly baked breads</li>
+    <li>A welcoming setting for family dining</li>
+</ul>
+
+<h2>Enjoy a Special Christmas Feast with Authentic Indian Food</h2>
+
+<p>A memorable Christmas dinner deserves a menu with plenty of flavour and variety. The <a href="https://chopras.nl/menu">Chopras Indian Restaurant menu</a> covers Indian starters, tandoori dishes, traditional curries, biryani, Indian breads, desserts and traditional Indian drinks. Popular choices for a festive dinner include:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Indian starters:</strong> Veg Samosa Chaat, Pani Puri, Dahi Puri, Aloo Tikki, Papdi Chaat, Mixed Chaat, Plain Papad, Masala Papad, Onion Bhaji and Samosa (vegetarian, chicken or lamb).</li>
+    <li><strong>Tandoori specialities:</strong> Chicken Tikka, Tandoori Chicken, Paneer Tikka, Lamb Seekh Kebab, Chicken Seekh Kebab, Chopras Non Veg Platter, Malai Soya Chaap and Achari Soya Chaap.</li>
+    <li><strong>Main courses:</strong> <a href="https://chopras.nl/butter-chicken-den-haag">Butter Chicken</a>, Chicken Tikka Masala, Mutton Rogan Josh, <a href="https://chopras.nl/dal-makhani-den-haag">Dal Makhani</a> and Paneer Butter Masala.</li>
+    <li><strong>Rice and biryani:</strong> Chicken Biryani, Lamb Biryani and Veg Biryani.</li>
+    <li><strong>Indian breads:</strong> Garlic Naan, Butter Naan, Plain Naan, Missi Roti, Aloo Paratha and other freshly baked breads.</li>
+    <li><strong>Indian desserts:</strong> Gulab Jamun, Rasmalai, Saffron Kheer, Moong Dal Halwa and Kulfi.</li>
+    <li><strong>Indian drinks:</strong> Mango Lassi, Sweet Lassi, Salted Lassi, Masala Tea, Jal Jeera, Masala Soda, Masala Coke and Shikanji.</li>
+</ul>
+
+<p>Whether you prefer creamy curries, smoky tandoori flavours or traditional <a href="https://chopras.nl/chaat-den-haag">Indian street food</a>, Chopras Indian Restaurant offers plenty of choices for a festive Christmas meal.</p>
+
+<h2>Halal, Vegetarian, Vegan and Gluten-Free Christmas Dining</h2>
+
+<p>Christmas gatherings often include guests with different dietary preferences, and a varied menu makes it easier for everyone to enjoy the occasion. Chopras Indian Restaurant offers halal-certified meat dishes alongside vegetarian, vegan and gluten-free choices.</p>
+
+<p>Vegetarian guests can choose Dal Makhani, Rajma Raseela, Bhindi Masala, Paneer Butter Masala, Palak Paneer, Chana Masala and Veg Biryani. Vegan diners can ask about suitable dishes such as Aloo Gobi, Chana Masala and Baingan Bharta from the <a href="https://chopras.nl/vegan-menu">vegan menu</a>, while guests who need gluten-free food can consult the dedicated <a href="https://chopras.nl/gluten-free-menu">gluten-free menu</a>.</p>
+
+<p>Guests with allergies or strict dietary requirements should discuss ingredients, preparation methods and possible cross-contact with the restaurant team before ordering.</p>
+
+<h2>Private Christmas Party Venue in Den Haag for 25 to 50 Guests</h2>
+
+<p>Planning a Christmas celebration for a larger group? Chopras Indian Restaurant has a <a href="https://chopras.nl/feestzaal-den-haag">private event hall</a> at Leyweg 986, 2545 GW Den Haag for 25 to 50 guests. The hall suits family Christmas parties, Christmas dinners with friends, <a href="https://chopras.nl/corporate-events-den-haag">corporate Christmas celebrations</a>, office team gatherings and end-of-year business dinners.</p>
+
+<p>The private space combines Indian-inspired décor, warm lighting and a welcoming atmosphere. Guests can discuss the menu, seating and event requirements directly with the Chopras Indian Restaurant team. For businesses searching for a corporate Christmas party venue in Den Haag, or families looking for a private Christmas dinner in The Hague, the hall is an alternative to a conventional event venue. See our guide to the <a href="https://chopras.nl/blog/best-christmas-party-venue-den-haag">best Christmas party venue in Den Haag</a> for more ideas.</p>
+
+<h2>Christmas Catering in Den Haag for Home and Office Parties</h2>
+
+<p>Not everyone wants to celebrate Christmas in a restaurant. Some families prefer hosting dinner at home, while companies organise Christmas gatherings at the office. Chopras Indian Restaurant also provides <a href="https://chopras.nl/catering">Indian catering</a> for private and corporate Christmas celebrations.</p>
+
+<p>The catering menu can include Indian starters, tandoori specialities, traditional curries, biryani, vegetarian dishes and desserts. The team discusses guest numbers, food preferences and service arrangements for your event.</p>
+
+<p>Chopras Indian Restaurant caters in Den Haag and nearby areas such as Scheveningen, Rijswijk, Delft, Voorburg, Leidschendam, Zoetermeer and Westland. Enquiries from elsewhere in the Netherlands are welcome too, with availability depending on the event location, guest count and logistics. For people searching for Christmas catering in Den Haag, an Indian Christmas buffet in The Hague or halal catering in Den Haag, the team prepares customised food arrangements for each event.</p>
+
+<h2>Christmas Dining Around Den Haag Centrum</h2>
+
+<p>Visitors spending Christmas in the city can combine dinner with some of the most popular sights in The Hague. Den Haag Centrum offers shopping streets, cafés and cultural venues, and you can explore the historic Binnenhof, Mauritshuis, Hofvijver, Plein and Spuiplein before travelling to Leyweg for dinner.</p>
+
+<p>From Den Haag Centraal, tram line 2 takes you to the Leyweg stop, a short walk from the restaurant. Paid parking is available nearby for guests who drive.</p>
+
+<p>The Leyweg location is also close for residents of Leyenburg, Loosduinen, Houtwijk, Bouwlust en Vrederust, Rustenburg en Oostbroek, Transvaalkwartier, Regentessekwartier and nearby Wateringen. Guests from Rijswijk, Delft, Voorburg, Leidschendam and Zoetermeer can also enquire about Christmas dining and catering. For more festive ideas, read <a href="https://chopras.nl/blog/where-to-celebrate-christmas-in-den-haag">where to celebrate Christmas in Den Haag</a>.</p>
+
+<h2>Frequently Asked Questions About Christmas Dinner Near Den Haag Centraal</h2>
+
+<h3>Can I book a private Christmas dinner at Chopras Indian Restaurant?</h3>
+<p>Yes. Chopras Indian Restaurant at Leyweg 986, Den Haag has a private event hall for 25 to 50 guests, suitable for family Christmas dinners, private festive gatherings and corporate celebrations. Contact the team to check availability for your date.</p>
+
+<h3>Does Chopras Indian Restaurant offer halal Christmas food?</h3>
+<p>Yes. Chopras Indian Restaurant sources all meat from halal-certified suppliers, and its catering is halal certified as standard. No alcohol is served or permitted on the premises.</p>
+
+<h3>Are vegetarian, vegan and gluten-free options available?</h3>
+<p>Yes. The Chopras Indian Restaurant menu includes vegetarian, vegan and gluten-free choices, such as paneer dishes, lentil curries, chickpea dishes and vegetable specialities. A separate gluten-free menu is available, and guests with allergies should speak to the team before ordering.</p>
+
+<h3>Can I arrange a corporate Christmas dinner in Den Haag?</h3>
+<p>Yes. Contact Chopras Indian Restaurant to discuss corporate Christmas dinners, office celebrations and team gatherings in the private hall for 25 to 50 guests, or Indian catering delivered to your office.</p>
+
+<h3>How do I get from Den Haag Centraal to Chopras Indian Restaurant?</h3>
+<p>Take tram line 2 from Den Haag Centraal to the Leyweg stop. The trip takes about 15 minutes, and Chopras Indian Restaurant at Leyweg 986 is a short walk from the stop. Paid parking is available nearby for guests who drive.</p>
+
+<h2>Make Your Christmas Dinner Special at Chopras Indian Restaurant</h2>
+
+<p>Christmas is about more than a festive meal. It is a chance to reconnect with family, spend time with friends and create memories over good food. If you are searching for a special Christmas dinner near Den Haag Centraal, Chopras Indian Restaurant offers authentic Indian cuisine, halal-certified food, vegetarian and vegan options, gluten-free choices and warm hospitality.</p>
+
+<p>Whether you are planning a family Christmas dinner, a gathering with friends, a corporate celebration or a private Christmas party for 25 to 50 guests, the restaurant has options for every kind of celebration. <a href="https://chopras.nl/contact">Contact Chopras Indian Restaurant</a> to discuss table reservations, Christmas opening hours and private event availability.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl">https://www.chopras.nl/</a></li>
+    <li>Call: +31 6 30645930</li>
+    <li>Address: Leyweg 986, 2545 GW Den Haag, Netherlands</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Tuesday to Sunday: 16:30 to 22:30<br/>Phone: +31 6 30645930</p>
+`,
+    contentNl: `
+<img src="/images/blog/11dec.jpg" alt="Kerstdiner bij Den Haag Centraal in Chopras Indian Restaurant met feestelijke versiering en gedekte tafels" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>Kerst is een mooie tijd om samen lekker te eten, het feest te vieren en tijd door te brengen met familie, vrienden en collega's. Zoekt u een plek voor een kerstdiner in Den Haag? <a href="https://chopras.nl/nl">Chopras Indian Restaurant</a> biedt een gastvrije omgeving voor allerlei feestelijke gelegenheden. Of u nu een romantisch kerstdiner, een familiebijeenkomst, een avond met vrienden of een kerstborrel op kantoor met Secret Santa plant, het juiste restaurant maakt het feest nog mooier.</p>
+
+<p>Zoekt u een bijzonder kerstdiner bij Den Haag Centraal? Chopras Indian Restaurant is een alternatief voor het traditionele kerstdiner, met authentieke Indiase keuken, <a href="https://chopras.nl/nl/halal-menu">halal gecertificeerd eten</a>, vegetarische opties, veganistische keuzes en glutenvrije gerechten. Het restaurant ligt aan de Leyweg 986, 2545 GW Den Haag, op ongeveer 15 minuten met de tram van Den Haag Centraal, en is dus makkelijk bereikbaar vanuit het centrum. Lees meer over ons <a href="https://chopras.nl/nl/indian-restaurant-near-den-haag-centraal">Indiase restaurant bij Den Haag Centraal</a>.</p>
+
+<p>Van traditionele curry's en <a href="https://chopras.nl/nl/tandoori-den-haag">tandoori specialiteiten</a> tot <a href="https://chopras.nl/nl/biryani-den-haag">biryani</a>, vers gebakken <a href="https://chopras.nl/nl/naan-den-haag">naan</a>, Indiase desserts en traditionele dranken: deze kerst geniet u van een feestmaal met een andere smaak.</p>
+
+<h2>Waarom Kerstdiner bij Chopras Indian Restaurant?</h2>
+
+<p>Niet iedereen wil elk jaar hetzelfde kerstmenu. Soms maakt juist een feestelijk diner met aromatische specerijen, vers bereide curry's, gegrilde specialiteiten en Indiase desserts het verschil.</p>
+
+<p>Bij Chopras Indian Restaurant kunt u genieten van:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Authentieke Noord-Indiase keuken</li>
+    <li>Vers bereide Indiase gerechten</li>
+    <li>Halal gecertificeerd vlees</li>
+    <li>Vegetarische en veganistische opties</li>
+    <li>Glutenvrije keuzes</li>
+    <li>Specialiteiten uit de tandoor kleioven</li>
+    <li>Indiaas streetfood en chaat</li>
+    <li>Biryani en vers gebakken brood</li>
+    <li>Een gastvrije omgeving voor het hele gezin</li>
+</ul>
+
+<h2>Een Bijzonder Kerstmaal met Authentiek Indiaas Eten</h2>
+
+<p>Een gedenkwaardig kerstdiner verdient een menu met veel smaak en variatie. Het <a href="https://chopras.nl/nl/menu">menu van Chopras Indian Restaurant</a> omvat Indiase voorgerechten, tandoori gerechten, traditionele curry's, biryani, Indiaas brood, desserts en traditionele Indiase dranken. Populaire keuzes voor een feestelijk diner zijn:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Indiase voorgerechten:</strong> Veg Samosa Chaat, Pani Puri, Dahi Puri, Aloo Tikki, Papdi Chaat, Mixed Chaat, Plain Papad, Masala Papad, Onion Bhaji en Samosa (vegetarisch, kip of lam).</li>
+    <li><strong>Tandoori specialiteiten:</strong> Chicken Tikka, Tandoori Chicken, Paneer Tikka, Lamb Seekh Kebab, Chicken Seekh Kebab, Chopras Non Veg Platter, Malai Soya Chaap en Achari Soya Chaap.</li>
+    <li><strong>Hoofdgerechten:</strong> <a href="https://chopras.nl/nl/butter-chicken-den-haag">Butter Chicken</a>, Chicken Tikka Masala, Mutton Rogan Josh, <a href="https://chopras.nl/nl/dal-makhani-den-haag">Dal Makhani</a> en Paneer Butter Masala.</li>
+    <li><strong>Rijst en biryani:</strong> Chicken Biryani, Lamb Biryani en Veg Biryani.</li>
+    <li><strong>Indiaas brood:</strong> Garlic Naan, Butter Naan, Plain Naan, Missi Roti, Aloo Paratha en ander vers gebakken brood.</li>
+    <li><strong>Indiase desserts:</strong> Gulab Jamun, Rasmalai, Saffron Kheer, Moong Dal Halwa en Kulfi.</li>
+    <li><strong>Indiase dranken:</strong> Mango Lassi, Sweet Lassi, Salted Lassi, Masala Tea, Jal Jeera, Masala Soda, Masala Coke en Shikanji.</li>
+</ul>
+
+<p>Of u nu houdt van romige curry's, rokerige tandoori smaken of traditioneel <a href="https://chopras.nl/nl/chaat-den-haag">Indiaas streetfood</a>, bij Chopras Indian Restaurant vindt u volop keuze voor een feestelijk kerstmaal.</p>
+
+<h2>Halal, Vegetarisch, Veganistisch en Glutenvrij Kerstdiner</h2>
+
+<p>Aan een kersttafel zitten vaak gasten met verschillende eetwensen, en een gevarieerd menu zorgt ervoor dat iedereen kan genieten. Chopras Indian Restaurant serveert halal gecertificeerde vleesgerechten naast vegetarische, veganistische en glutenvrije keuzes.</p>
+
+<p>Vegetarische gasten kiezen uit Dal Makhani, Rajma Raseela, Bhindi Masala, Paneer Butter Masala, Palak Paneer, Chana Masala en Veg Biryani. Veganisten kunnen vragen naar geschikte gerechten zoals Aloo Gobi, Chana Masala en Baingan Bharta van het <a href="https://chopras.nl/nl/vegan-menu">veganistische menu</a>, en gasten die glutenvrij eten, raadplegen de aparte <a href="https://chopras.nl/nl/gluten-free-menu">glutenvrije kaart</a>.</p>
+
+<p>Gasten met allergieën of strikte dieetwensen bespreken ingrediënten, bereiding en mogelijke kruisbesmetting het beste vooraf met het team.</p>
+
+<h2>Besloten Kerstfeest in Den Haag voor 25 tot 50 Gasten</h2>
+
+<p>Plant u een kerstviering voor een grotere groep? Chopras Indian Restaurant heeft een <a href="https://chopras.nl/nl/feestzaal-den-haag">privé feestzaal</a> aan de Leyweg 986, 2545 GW Den Haag voor 25 tot 50 gasten. De zaal is geschikt voor familiekerstfeesten, kerstdiners met vrienden, <a href="https://chopras.nl/nl/corporate-events-den-haag">zakelijke kerstvieringen</a>, teamuitjes en eindejaarsdiners.</p>
+
+<p>De ruimte combineert Indiaas geïnspireerde inrichting, warme verlichting en een gastvrije sfeer. U bespreekt het menu, de tafelindeling en uw wensen rechtstreeks met het team van Chopras Indian Restaurant. Voor bedrijven die een locatie voor een zakelijk kerstfeest in Den Haag zoeken, of families die een besloten kerstdiner willen, is de zaal een alternatief voor een gewone evenementenlocatie. Lees ook onze gids over de <a href="https://chopras.nl/nl/blog/best-christmas-party-venue-den-haag">beste kerstfeestlocatie in Den Haag</a>.</p>
+
+<h2>Kerstcatering in Den Haag voor Thuis en op Kantoor</h2>
+
+<p>Niet iedereen viert kerst in een restaurant. Sommige families ontvangen liever thuis, en bedrijven organiseren hun kerstborrel vaak op kantoor. Chopras Indian Restaurant verzorgt ook <a href="https://chopras.nl/nl/catering">Indiase catering</a> voor privé en zakelijke kerstvieringen.</p>
+
+<p>Het cateringmenu kan bestaan uit Indiase voorgerechten, tandoori specialiteiten, traditionele curry's, biryani, vegetarische gerechten en desserts. Het team bespreekt met u het aantal gasten, uw voorkeuren en de afspraken rond de bediening.</p>
+
+<p>Chopras Indian Restaurant verzorgt catering in Den Haag en omgeving, zoals Scheveningen, Rijswijk, Delft, Voorburg, Leidschendam, Zoetermeer en het Westland. Aanvragen uit de rest van Nederland zijn ook welkom; de mogelijkheden hangen af van de locatie, het aantal gasten en de logistiek. Zoekt u kerstcatering in Den Haag, een Indiaas kerstbuffet of halal catering in Den Haag, dan stelt het team voor elk feest een passend aanbod samen.</p>
+
+<h2>Kerst in en rond het Centrum van Den Haag</h2>
+
+<p>Wie de kerstdagen in de stad doorbrengt, kan het diner combineren met bekende plekken in Den Haag. Het centrum biedt winkelstraten, cafés en culturele locaties, en u kunt het historische Binnenhof, het Mauritshuis, de Hofvijver, het Plein en het Spuiplein bezoeken voordat u naar de Leyweg reist voor het diner.</p>
+
+<p>Vanaf Den Haag Centraal brengt tramlijn 2 u naar halte Leyweg, op loopafstand van het restaurant. Voor gasten met de auto is er betaald parkeren in de buurt.</p>
+
+<p>De Leyweg ligt ook dichtbij voor bewoners van Leyenburg, Loosduinen, Houtwijk, Bouwlust en Vrederust, Rustenburg en Oostbroek, het Transvaalkwartier, het Regentessekwartier en Wateringen. Gasten uit Rijswijk, Delft, Voorburg, Leidschendam en Zoetermeer kunnen ook informeren naar een kerstdiner of catering. Meer ideeën vindt u in <a href="https://chopras.nl/nl/blog/where-to-celebrate-christmas-in-den-haag">waar u kerst viert in Den Haag</a>.</p>
+
+<h2>Veelgestelde Vragen over een Kerstdiner bij Den Haag Centraal</h2>
+
+<h3>Kan ik een privé kerstdiner boeken bij Chopras Indian Restaurant?</h3>
+<p>Ja. Chopras Indian Restaurant aan de Leyweg 986 in Den Haag heeft een privé feestzaal voor 25 tot 50 gasten, geschikt voor familiekerstdiners, besloten feestjes en bedrijfsvieringen. Neem contact op met het team om de beschikbaarheid voor uw datum te controleren.</p>
+
+<h3>Serveert Chopras Indian Restaurant halal kerstgerechten?</h3>
+<p>Ja. Chopras Indian Restaurant betrekt al het vlees van halal gecertificeerde leveranciers, en de catering is standaard halal gecertificeerd. Er wordt geen alcohol geschonken en alcohol is niet toegestaan in het restaurant.</p>
+
+<h3>Zijn er vegetarische, veganistische en glutenvrije opties?</h3>
+<p>Ja. Het menu van Chopras Indian Restaurant bevat vegetarische, veganistische en glutenvrije keuzes, zoals paneergerechten, linzencurry's, kikkererwtengerechten en groentespecialiteiten. Er is een aparte glutenvrije kaart, en gasten met allergieën overleggen het beste vooraf met het team.</p>
+
+<h3>Kan ik een zakelijk kerstdiner organiseren in Den Haag?</h3>
+<p>Ja. Neem contact op met Chopras Indian Restaurant om een zakelijk kerstdiner, kantoorfeest of teamuitje te bespreken in de feestzaal voor 25 tot 50 gasten, of Indiase catering op uw kantoor.</p>
+
+<h3>Hoe kom ik van Den Haag Centraal naar Chopras Indian Restaurant?</h3>
+<p>Neem tramlijn 2 vanaf Den Haag Centraal naar halte Leyweg. De rit duurt ongeveer 15 minuten, en Chopras Indian Restaurant aan de Leyweg 986 ligt op loopafstand van de halte. Voor gasten met de auto is er betaald parkeren in de buurt.</p>
+
+<h2>Maak uw Kerstdiner Bijzonder bij Chopras Indian Restaurant</h2>
+
+<p>Kerst draait om meer dan een feestmaal. Het is een moment om familie te zien, tijd door te brengen met vrienden en herinneringen te maken rond goed eten. Zoekt u een bijzonder kerstdiner bij Den Haag Centraal? Chopras Indian Restaurant biedt authentieke Indiase keuken, halal gecertificeerd eten, vegetarische en veganistische opties, glutenvrije keuzes en warme gastvrijheid.</p>
+
+<p>Of u nu een familiekerstdiner, een avond met vrienden, een zakelijke viering of een besloten kerstfeest voor 25 tot 50 gasten plant, het restaurant heeft voor elke viering een passende keuze. <a href="https://chopras.nl/nl/contact">Neem contact op met Chopras Indian Restaurant</a> voor tafelreserveringen, openingstijden tijdens de kerstdagen en de beschikbaarheid van de feestzaal.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl/nl">https://www.chopras.nl/</a></li>
+    <li>Telefoon: +31 6 30645930</li>
+    <li>Adres: Leyweg 986, 2545 GW Den Haag, Nederland</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Dinsdag tot en met zondag: 16:30 tot 22:30<br/>Telefoon: +31 6 30645930</p>
+`
+  },
+  {
     slug: "how-to-choose-indian-wedding-catering-den-haag",
     title: "How to Choose the Best Indian Wedding Catering in Den Haag",
     metaTitle: "How to Choose Indian Wedding Catering in Den Haag | Chopras Indian Restaurant",
