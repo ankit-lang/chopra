@@ -1,22 +1,61 @@
 'use client'
 
-import { useState, useEffect } from 'react'
+import { useState, useEffect, useRef } from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
-import { Phone, ShoppingBag } from 'lucide-react'
+import { Phone, ShoppingBag, ChevronLeft, ChevronRight } from 'lucide-react'
 import { getTranslations, type Locale } from '@/lib/useTranslations'
 import { RESTAURANT } from '@/lib/constants'
+import { HERO_SLIDES, type HeroVideo } from '@/lib/hero-videos'
 
 export default function HeroSection({ locale = 'en' }: { locale?: Locale }) {
   const tr = getTranslations(locale)
   const base = locale === 'nl' ? '/nl' : ''
+  const isNl = locale === 'nl'
+
+  // Hero carousel: manual only (arrows, dots, swipe) so the current video keeps looping
+  const [slide, setSlide] = useState(0)
+  const count = HERO_SLIDES.length
+  const go = (step: number) => setSlide((s) => (s + step + count) % count)
+  const touchX = useRef<number | null>(null)
 
   return (
     <>
-      <div className="relative min-h-[115vh] md:min-h-[1100px] overflow-hidden flex flex-col">
+      <div
+        className="relative min-h-[115vh] md:min-h-[1100px] overflow-hidden flex flex-col"
+        onTouchStart={(e) => { touchX.current = e.touches[0].clientX }}
+        onTouchEnd={(e) => {
+          if (touchX.current === null || count < 2) return
+          const dx = e.changedTouches[0].clientX - touchX.current
+          touchX.current = null
+          if (Math.abs(dx) > 50) go(dx < 0 ? 1 : -1)
+        }}
+      >
 
         {/* Video Background */}
-        <HeroVideoBackground />
+        <HeroVideoBackground active={slide} />
+
+        {/* Carousel arrows (desktop; mobile uses swipe and dots) */}
+        {count > 1 && (
+          <>
+            <button
+              type="button"
+              onClick={() => go(-1)}
+              aria-label={isNl ? 'Vorige banner' : 'Previous banner'}
+              className="absolute left-4 lg:left-8 top-1/2 z-20 hidden md:inline-flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/40 bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#06068a]"
+            >
+              <ChevronLeft size={22} />
+            </button>
+            <button
+              type="button"
+              onClick={() => go(1)}
+              aria-label={isNl ? 'Volgende banner' : 'Next banner'}
+              className="absolute right-4 lg:right-8 top-1/2 z-20 hidden md:inline-flex h-12 w-12 -translate-y-1/2 items-center justify-center rounded-full border border-white/40 bg-black/30 text-white backdrop-blur-sm transition-colors hover:bg-white hover:text-[#06068a]"
+            >
+              <ChevronRight size={22} />
+            </button>
+          </>
+        )}
 
         {/* Bright video overlay */}
         <div className="absolute inset-0 bg-black/15" />
@@ -142,6 +181,24 @@ export default function HeroSection({ locale = 'en' }: { locale?: Locale }) {
           </div>
         </div>
 
+        {/* Carousel dots */}
+        {count > 1 && (
+          <div className="relative z-20 flex justify-center gap-1 pb-3">
+            {HERO_SLIDES.map((_, i) => (
+              <button
+                key={i}
+                type="button"
+                onClick={() => setSlide(i)}
+                aria-label={isNl ? `Banner ${i + 1} tonen` : `Show banner ${i + 1}`}
+                aria-current={i === slide}
+                className="p-2"
+              >
+                <span className={`block h-2.5 rounded-full transition-all duration-300 ${i === slide ? 'w-8 bg-white' : 'w-2.5 bg-white/50 hover:bg-white/80'}`} />
+              </button>
+            ))}
+          </div>
+        )}
+
         {/* ── Stats Banner ── */}
         <div className="relative z-20 w-full bg-black/55 backdrop-blur-md border-t border-white/15 shadow-[0_-8px_40px_rgba(0,0,0,0.5)] mt-auto">
           <div className="max-w-5xl mx-auto flex items-stretch divide-x divide-white/10">
@@ -199,62 +256,72 @@ export default function HeroSection({ locale = 'en' }: { locale?: Locale }) {
   )
 }
 
-function HeroVideoBackground() {
-  const [mounted, setMounted] = useState(false)
+function HeroVideoBackground({ active }: { active: number }) {
+  // Screen size is known only after mount, so videos never render on the server
+  const [isDesktop, setIsDesktop] = useState<boolean | null>(null)
 
   useEffect(() => {
-    setMounted(true)
+    setIsDesktop(window.matchMedia('(min-width: 768px)').matches)
   }, [])
 
   return (
     <div className="absolute inset-0 w-full h-full bg-[#0a0a1a] overflow-hidden">
-      {/* Mobile Poster Image for Instant LCP */}
-      <div className="md:hidden absolute inset-0 w-full h-full">
-        <Image
-          src="https://res.cloudinary.com/demy9se9a/video/upload/f_auto,q_auto,w_640,c_limit,so_0/v1785953647/homemobban_plpiio.jpg"
-          alt="Chopras Indian Restaurant Den Haag"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover brightness-110"
-        />
-      </div>
+      {HERO_SLIDES.map((s, i) => (
+        <div
+          key={s.desktop.video}
+          aria-hidden={i !== active}
+          className={`absolute inset-0 transition-opacity duration-700 ${i === active ? 'opacity-100' : 'opacity-0'}`}
+        >
+          {/* Poster images (slide 1 is the instant-load LCP image); only the active slide streams video */}
+          <div className="md:hidden absolute inset-0 w-full h-full">
+            <HeroFrame media={s.mobile} priority={i === 0} playing={isDesktop === false && i === active} />
+          </div>
+          <div className="hidden md:block absolute inset-0 w-full h-full">
+            <HeroFrame media={s.desktop} priority={i === 0} playing={isDesktop === true && i === active} />
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
 
-      {/* Desktop Poster Image for Instant LCP */}
-      <div className="hidden md:block absolute inset-0 w-full h-full">
-        <Image
-          src="https://res.cloudinary.com/demy9se9a/video/upload/f_auto,q_auto,w_1280,c_limit,so_0/v1784922887/homevideo_znd8qq.jpg"
-          alt="Chopras Indian Restaurant Den Haag"
-          fill
-          priority
-          sizes="100vw"
-          className="object-cover brightness-110"
-        />
-      </div>
+/** One video with its poster. 'contain' shows the whole video sharp over a blurred copy of its first frame. */
+function HeroFrame({ media, priority, playing }: { media: HeroVideo; priority: boolean; playing: boolean }) {
+  const fit = media.fit === 'contain' ? 'object-contain' : 'object-cover'
 
-      {/* Lazy-loaded Video streams after hydration (responsive source selection + preload="none") */}
-      {mounted && (
+  return (
+    <>
+      {media.fit === 'contain' && (
+        <Image
+          src={media.poster}
+          alt="Chopras Indian Restaurant Den Haag"
+          aria-hidden="true"
+          fill
+          priority={priority}
+          sizes="100vw"
+          className="object-cover scale-125 blur-2xl brightness-90 saturate-150"
+        />
+      )}
+      <Image
+        src={media.poster}
+        alt="Chopras Indian Restaurant Den Haag"
+        fill
+        priority={priority}
+        sizes="100vw"
+        className={`${fit} brightness-110`}
+      />
+      {playing && (
         <video
+          src={media.video}
+          poster={media.poster}
           autoPlay
           loop
           muted
           playsInline
           preload="none"
-          poster="https://res.cloudinary.com/demy9se9a/video/upload/f_auto,q_auto,w_1280,c_limit,so_0/v1784922887/homevideo_znd8qq.jpg"
-          className="absolute inset-0 w-full h-full object-cover brightness-110"
-        >
-          <source
-            src="https://res.cloudinary.com/demy9se9a/video/upload/f_auto,q_auto,w_640,c_limit/v1785953647/homemobban_plpiio.mp4"
-            type="video/mp4"
-            media="(max-width: 767px)"
-          />
-          <source
-            src="https://res.cloudinary.com/demy9se9a/video/upload/f_auto,q_auto,w_1280,c_limit/v1784922887/homevideo_znd8qq.mp4"
-            type="video/mp4"
-            media="(min-width: 768px)"
-          />
-        </video>
+          className={`absolute inset-0 w-full h-full ${fit} brightness-110`}
+        />
       )}
-    </div>
+    </>
   )
 }
