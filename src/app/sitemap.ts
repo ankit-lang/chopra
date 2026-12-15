@@ -73,6 +73,7 @@ const staticPages: SitemapPage[] = [
   { slug: 'best-indian-food-delivery-den-haag', lastMod: '2026-12-09', priority: 0.8, changeFreq: 'weekly' },
   { slug: 'how-to-choose-indian-wedding-catering-den-haag', lastMod: '2026-12-10', priority: 0.8, changeFreq: 'weekly' },
   { slug: 'christmas-dinner-near-den-haag-centraal', lastMod: '2026-12-11', priority: 0.8, changeFreq: 'weekly' },
+  { slug: 'new-years-eve-celebration-den-haag', lastMod: '2026-12-14', priority: 0.8, changeFreq: 'weekly' },
 
 
   // Location pages
