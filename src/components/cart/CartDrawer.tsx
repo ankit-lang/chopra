@@ -6,7 +6,8 @@ import { useRouter } from 'next/navigation'
 import { X, ShoppingBag, Trash2, Minus, Plus, Banknote, Clock, Store, Truck, ChevronRight, Info } from 'lucide-react'
 import { useCartStore } from '@/store/cartStore'
 import type { Locale } from '@/lib/useTranslations'
-import { checkOpeningStatus, getAvailableDeliveryTimes, type OpeningStatus } from '@/lib/openingHours'
+import { checkOpeningStatus, getAvailableDeliveryTimes, getAvailablePickupTimes, type OpeningStatus } from '@/lib/openingHours'
+import { ORDERING } from '@/lib/ordering'
 
 function formatPrice(price: number): string {
   return price % 1 === 0 ? `€${price}` : `€${price.toFixed(2)}`
@@ -33,10 +34,14 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
 
   // Delivery runs in a shorter window than pickup, so it can be closed while pickup is still open
   const deliveryClosed = openingStatus.isClosed || getAvailableDeliveryTimes().length === 0
+  // With the 45-minute lead time, late orders can have no pickup slot left before the 22:00 last pickup
+  const pickupClosed = openingStatus.isClosed || getAvailablePickupTimes().length === 0
+  const readyIn = ORDERING.readyInMinutes
 
   function handleCheckout(type: 'pickup' | 'delivery') {
     if (openingStatus.isClosed) return
     if (type === 'delivery' && deliveryClosed) return
+    if (type === 'pickup' && pickupClosed) return
     setOrderMode(type)
     closeCart()
     router.push(`${base}/checkout?type=${type}`)
@@ -247,7 +252,8 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
                 {showPickup && (
                 <button
                   onClick={() => handleCheckout('pickup')}
-                  className="group w-full flex items-center gap-4 rounded-2xl btn-gradient px-5 py-4 text-left text-white shadow-lg shadow-[#06068a]/20 transition-all duration-200 ease-out hover:shadow-xl hover:shadow-[#06068a]/30 active:scale-[0.98]"
+                  disabled={pickupClosed}
+                  className="group w-full flex items-center gap-4 rounded-2xl btn-gradient px-5 py-4 text-left text-white shadow-lg shadow-[#06068a]/20 transition-all duration-200 ease-out hover:shadow-xl hover:shadow-[#06068a]/30 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-50"
                 >
                   <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-full bg-white/15">
                     <Store className="h-5 w-5" />
@@ -257,8 +263,16 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
                       {locale === 'nl' ? 'Afhalen' : 'Pickup'}
                     </span>
                     <span className="block text-xs text-white/75 mt-1">
-                      {locale === 'nl' ? 'Leyweg 986, Den Haag · Gratis' : 'Leyweg 986, Den Haag · Free'}
+                      {pickupClosed
+                        ? (locale === 'nl' ? 'Vandaag niet meer beschikbaar · laatste ophaaltijd 22:00' : 'No longer available today · last pickup 22:00')
+                        : (locale === 'nl' ? 'Leyweg 986, Den Haag · Gratis' : 'Leyweg 986, Den Haag · Free')}
                     </span>
+                    {!pickupClosed && (
+                      <span className="mt-1 flex items-center gap-1 text-xs font-semibold text-white">
+                        <Clock className="h-3.5 w-3.5" />
+                        {locale === 'nl' ? `Klaar in ongeveer ${readyIn} minuten` : `Ready in about ${readyIn} minutes`}
+                      </span>
+                    )}
                   </span>
                   <ChevronRight className="h-5 w-5 flex-shrink-0 text-white/80 transition-transform duration-200 group-hover:translate-x-1" />
                 </button>
@@ -287,6 +301,12 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
                         ? (locale === 'nl' ? 'Vandaag niet meer beschikbaar · 18:00 tot 21:00' : 'No longer available today · 18:00 to 21:00')
                         : (locale === 'nl' ? '18:00 tot 21:00 · €5 · min. bestelling €70' : '18:00 to 21:00 · €5 · min. order €70')}
                     </span>
+                    {!deliveryClosed && (
+                      <span className={`mt-1 flex items-center gap-1 text-xs font-semibold ${orderMode === 'delivery' ? 'text-white' : 'text-[#06068a]'}`}>
+                        <Clock className="h-3.5 w-3.5" />
+                        {locale === 'nl' ? `Bezorgd in ongeveer ${readyIn} minuten` : `Delivered in about ${readyIn} minutes`}
+                      </span>
+                    )}
                   </span>
                   <ChevronRight className={`h-5 w-5 flex-shrink-0 transition-transform duration-200 group-hover:translate-x-1 ${orderMode === 'delivery' ? 'text-white/80' : 'text-[#06068a]/60'}`} />
                 </button>

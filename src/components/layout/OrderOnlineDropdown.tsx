@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
 import { useRouter } from 'next/navigation'
-import { ShoppingBag, ChevronDown, Truck, Store, Check } from 'lucide-react'
+import { ShoppingBag, ChevronDown, Truck, Store, Check, Clock } from 'lucide-react'
 import { useCartStore, type OrderMode } from '@/store/cartStore'
 import { ORDERING } from '@/lib/ordering'
 import type { Locale } from '@/lib/useTranslations'
@@ -18,6 +18,7 @@ function useOptions(locale: Locale) {
       title: isNl ? 'Bezorgen' : 'Delivery',
       sub: `${ORDERING.delivery.from} ${to} ${ORDERING.delivery.until} · €${ORDERING.delivery.fee}`,
       note: isNl ? `Minimale bestelling €${ORDERING.delivery.minimumOrder}` : `Minimum order €${ORDERING.delivery.minimumOrder}`,
+      eta: isNl ? `Bezorgd in ongeveer ${ORDERING.readyInMinutes} min` : `Delivered in about ${ORDERING.readyInMinutes} min`,
     },
     {
       mode: 'pickup' as OrderMode,
@@ -25,6 +26,7 @@ function useOptions(locale: Locale) {
       title: isNl ? 'Afhalen' : 'Pickup',
       sub: `${ORDERING.pickup.from} ${to} ${ORDERING.pickup.until} · ${isNl ? 'Gratis' : 'Free'}`,
       note: '',
+      eta: isNl ? `Klaar in ongeveer ${ORDERING.readyInMinutes} min` : `Ready in about ${ORDERING.readyInMinutes} min`,
     },
   ]
 }
@@ -104,7 +106,7 @@ export default function OrderOnlineDropdown({ locale }: { locale: Locale }) {
           <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#1A1A1A]/75">
             {locale === 'nl' ? 'Hoe wilt u bestellen?' : 'How would you like to order?'}
           </p>
-          {options.map(({ mode, Icon, title, sub, note }) => {
+          {options.map(({ mode, Icon, title, sub, note, eta }) => {
             const active = orderMode === mode
             return (
               <button
@@ -122,6 +124,10 @@ export default function OrderOnlineDropdown({ locale }: { locale: Locale }) {
                 <span className="min-w-0 flex-1">
                   <span className="block text-sm font-semibold text-[#06068a]">{title}</span>
                   <span className="block text-xs font-medium text-[#1A1A1A]/80">{sub}</span>
+                  <span className="mt-0.5 flex items-center gap-1 text-xs font-semibold text-[#06068a]">
+                    <Clock className="h-3 w-3" />
+                    {eta}
+                  </span>
                   {note && <span className="mt-0.5 block text-xs font-semibold text-[#06068a]">{note}</span>}
                 </span>
                 {active && <Check className="h-4 w-4 flex-shrink-0 text-[#06068a]" />}

@@ -5,6 +5,7 @@ import Image from 'next/image'
 import { useRouter } from 'next/navigation'
 import { MapPin, Banknote, ShieldCheck, Check, Clock } from 'lucide-react'
 import { useCartStore } from '@/store/cartStore'
+import { ORDERING } from '@/lib/ordering'
 import type { Locale } from '@/lib/useTranslations'
 import { checkOpeningStatus, getAvailablePickupTimes, getAvailableDeliveryTimes, ALL_PICKUP_TIMES, ALL_DELIVERY_TIMES, type OpeningStatus } from '@/lib/openingHours'
 
@@ -379,6 +380,15 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
                     </option>
                   ))}
                 </select>
+                <p className="text-xs font-semibold text-[#06068a] mt-1">
+                  {orderType === 'delivery'
+                    ? (locale === 'nl'
+                      ? `Bezorging duurt ongeveer ${ORDERING.readyInMinutes} minuten, dus de vroegste bezorgtijd ligt ${ORDERING.readyInMinutes} minuten na nu.`
+                      : `Delivery takes about ${ORDERING.readyInMinutes} minutes, so the earliest delivery time is ${ORDERING.readyInMinutes} minutes from now.`)
+                    : (locale === 'nl'
+                      ? `Uw bestelling is klaar in ongeveer ${ORDERING.readyInMinutes} minuten, dus de vroegste ophaaltijd ligt ${ORDERING.readyInMinutes} minuten na nu.`
+                      : `Your order is ready in about ${ORDERING.readyInMinutes} minutes, so the earliest pickup time is ${ORDERING.readyInMinutes} minutes from now.`)}
+                </p>
                 <p className="text-xs text-[#1A1A1A]/40 mt-1">
                   {orderType === 'delivery'
                     ? (locale === 'nl'
@@ -471,9 +481,13 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
                   </p>
                   <p className="text-[#1A1A1A]/70 text-sm mt-1">Leyweg 986, 2545 GW Den Haag</p>
                   <p className="text-[#1A1A1A]/50 text-xs mt-1">
-                    {locale === 'nl'
-                      ? 'Verwachte bereidingstijd: 30 tot 45 minuten na bestelling'
-                      : 'Estimated ready time: 30 to 45 minutes after order'}
+                    {orderType === 'delivery'
+                      ? (locale === 'nl'
+                        ? `Bezorgtijd: ongeveer ${ORDERING.readyInMinutes} minuten na uw bestelling`
+                        : `Delivery time: about ${ORDERING.readyInMinutes} minutes after you order`)
+                      : (locale === 'nl'
+                        ? `Klaar om op te halen: ongeveer ${ORDERING.readyInMinutes} minuten na uw bestelling`
+                        : `Ready for pickup: about ${ORDERING.readyInMinutes} minutes after you order`)}
                   </p>
                   <p className="text-[#1A1A1A]/50 text-xs">
                     {locale === 'nl'

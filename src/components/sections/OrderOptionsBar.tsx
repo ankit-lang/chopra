@@ -8,6 +8,7 @@ export default function OrderOptionsBar({ locale }: { locale: Locale }) {
   const base = isNl ? '/nl' : ''
   const { delivery, pickup } = ORDERING
   const to = isNl ? 'tot' : 'to'
+  const mins = ORDERING.readyInMinutes
 
   return (
     <section
@@ -28,8 +29,8 @@ export default function OrderOptionsBar({ locale }: { locale: Locale }) {
             <span aria-hidden="true" className="hidden text-[#1A1A1A]/80 md:inline"> · </span>
             <span className="block text-[13px] leading-snug text-[#1A1A1A]/80 md:inline md:text-sm">
               {isNl
-                ? `Wij bezorgen vanaf €${delivery.minimumOrder} met €${delivery.fee} bezorgkosten · ${delivery.from} tot ${delivery.until}`
-                : `We deliver on orders of €${delivery.minimumOrder} or more, with a €${delivery.fee} delivery charge · ${delivery.from} to ${delivery.until}`}
+                ? `Wij bezorgen vanaf €${delivery.minimumOrder} met €${delivery.fee} bezorgkosten · ${delivery.from} tot ${delivery.until} · ongeveer ${mins} min`
+                : `We deliver on orders of €${delivery.minimumOrder} or more, with a €${delivery.fee} delivery charge · ${delivery.from} to ${delivery.until} · about ${mins} min`}
             </span>
           </span>
         </Link>
@@ -48,7 +49,7 @@ export default function OrderOptionsBar({ locale }: { locale: Locale }) {
             </strong>
             <span aria-hidden="true" className="hidden text-[#1A1A1A]/80 md:inline"> · </span>
             <span className="block text-[13px] leading-snug text-[#1A1A1A]/80 md:inline md:text-sm">
-              {pickup.from} {to} {pickup.until} · Leyweg 986
+              {isNl ? `Klaar in ongeveer ${mins} min` : `Ready in about ${mins} min`} · {pickup.from} {to} {pickup.until} · Leyweg 986
             </span>
           </span>
         </Link>

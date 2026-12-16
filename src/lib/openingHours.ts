@@ -1,3 +1,5 @@
+import { ORDERING } from '@/lib/ordering'
+
 export interface OpeningStatus {
   isClosed: boolean
   reason?: 'monday' | 'before_opening' | 'after_cutoff'
@@ -163,11 +165,11 @@ export function getAvailablePickupTimes(date: Date = new Date()): string[] {
 
   const { totalMinutes } = getAmsterdamTime(date)
   
-  // Require pickup time to be at least 15 minutes after current order time
+  // Earliest slot is ORDERING.readyInMinutes (45) after the current order time
   return ALL_PICKUP_TIMES.filter((timeStr) => {
     const [h, m] = timeStr.split(':').map(Number)
     const slotMinutes = h * 60 + m
-    return slotMinutes >= totalMinutes + 15
+    return slotMinutes >= totalMinutes + ORDERING.readyInMinutes
   })
 }
 
@@ -184,10 +186,10 @@ export function getAvailableDeliveryTimes(date: Date = new Date()): string[] {
 
   const { totalMinutes } = getAmsterdamTime(date)
   
-  // Require pickup time to be at least 15 minutes after current order time
+  // Earliest slot is ORDERING.readyInMinutes (45) after the current order time
   return ALL_DELIVERY_TIMES.filter((timeStr) => {
     const [h, m] = timeStr.split(':').map(Number)
     const slotMinutes = h * 60 + m
-    return slotMinutes >= totalMinutes + 15
+    return slotMinutes >= totalMinutes + ORDERING.readyInMinutes
   })
 }
