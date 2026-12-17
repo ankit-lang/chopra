@@ -2,6 +2,348 @@ import type { BlogPost } from '@/types'
 
 export const blogPosts: BlogPost[] = ([
   {
+    slug: "corporate-party-venues-den-haag",
+    title: "Venues for Corporate Parties and Dinner in Den Haag: Find the Right Place for Your Business Event",
+    metaTitle: "Corporate Party Venues in Den Haag | Chopras Indian Restaurant",
+    metaDescription: "Corporate party venues in Den Haag: Chopras Indian Restaurant offers a private hall for 25 to 50 guests with halal Indian food and catering. Get a quote.",
+    h1: "Venues for Corporate Parties and Dinner in Den Haag: Find the Right Place for Your Business Event",
+    primaryKeyword: "Corporate party venues Den Haag",
+    keywords: [
+      "Corporate party venues in Den Haag",
+      "Best restaurant for corporate dinner in Den Haag",
+      "Private dining Den Haag",
+      "Corporate dinner Den Haag",
+      "Company party venue Den Haag"
+    ],
+
+    titleNl: "Locaties voor Bedrijfsfeesten en Zakelijke Diners in Den Haag: Vind de Juiste Plek voor uw Bedrijfsevent",
+    metaTitleNl: "Locatie Bedrijfsfeest Den Haag | Chopras Indian Restaurant",
+    metaDescriptionNl: "Locatie voor een bedrijfsfeest in Den Haag? Chopras Indian Restaurant biedt een privé zaal voor 25 tot 50 gasten met halal Indiaas eten. Vraag een offerte.",
+    h1Nl: "Locaties voor Bedrijfsfeesten en Zakelijke Diners in Den Haag: Vind de Juiste Plek voor uw Bedrijfsevent",
+    primaryKeywordNl: "Locatie bedrijfsfeest Den Haag",
+    excerptNl: "Locatie voor een bedrijfsfeest in Den Haag? Chopras Indian Restaurant biedt een privé zaal voor 25 tot 50 gasten met halal Indiaas eten. Vraag een offerte.",
+    language: 'en' as const,
+    publishedAt: "2026-12-17",
+    readingTime: 7,
+    author: "Arun Chopra",
+    image: "/images/blog/17dec.jpg",
+    excerpt: "Corporate party venues in Den Haag: Chopras Indian Restaurant offers a private hall for 25 to 50 guests with halal Indian food and catering. Get a quote.",
+    faqs: [
+      {
+        question: "Where can I find venues for corporate parties in Den Haag?",
+        answer: "Businesses in Den Haag can choose between restaurants with private rooms, event halls and function spaces. Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag has a private event hall for corporate celebrations and group dinners of 25 to 50 guests, with Indian food from its own kitchen."
+      },
+      {
+        question: "Can I book Chopras Indian Restaurant for a corporate dinner?",
+        answer: "Yes. Companies can book the private event hall at Chopras Indian Restaurant for corporate dinners, team celebrations and business gatherings. The menu and the layout, seated or standing, are agreed with the team in advance."
+      },
+      {
+        question: "How many guests can the Chopras private event hall accommodate?",
+        answer: "The private event hall at Chopras Indian Restaurant in Den Haag accommodates 25 to 50 guests. For larger company events at another venue, contact the team about outside catering."
+      },
+      {
+        question: "Does Chopras Indian Restaurant provide corporate catering in Den Haag?",
+        answer: "Yes. Chopras Indian Restaurant provides catering for corporate dinners, team events and business gatherings in Den Haag and nearby areas such as Rijswijk, Delft and Voorburg, with professional staff for setup, service and clearing."
+      },
+      {
+        question: "Can I arrange a buffet for a corporate dinner?",
+        answer: "Yes. Chopras Indian Restaurant arranges Indian buffets for corporate dinners, with starters, curries, biryani, breads, desserts and non-alcoholic drinks chosen to suit your guests and event."
+      }
+    ],
+    faqsNl: [
+      {
+        question: "Waar vind ik een locatie voor een bedrijfsfeest in Den Haag?",
+        answer: "Bedrijven in Den Haag kunnen kiezen uit restaurants met een privé ruimte, feestzalen en evenementenlocaties. Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag heeft een privé feestzaal voor bedrijfsfeesten en groepsdiners van 25 tot 50 gasten, met Indiaas eten uit de eigen keuken."
+      },
+      {
+        question: "Kan ik Chopras Indian Restaurant boeken voor een zakelijk diner?",
+        answer: "Ja. Bedrijven kunnen de privé feestzaal van Chopras Indian Restaurant boeken voor zakelijke diners, teamfeesten en bedrijfsbijeenkomsten. Het menu en de opstelling, zittend of staand, spreekt u vooraf af met het team."
+      },
+      {
+        question: "Hoeveel gasten passen er in de feestzaal van Chopras?",
+        answer: "De privé feestzaal van Chopras Indian Restaurant in Den Haag biedt plaats aan 25 tot 50 gasten. Voor grotere bedrijfsevenementen op een andere locatie kunt u contact opnemen over catering op locatie."
+      },
+      {
+        question: "Verzorgt Chopras Indian Restaurant zakelijke catering in Den Haag?",
+        answer: "Ja. Chopras Indian Restaurant verzorgt catering voor zakelijke diners, teamevenementen en bedrijfsbijeenkomsten in Den Haag en omgeving, zoals Rijswijk, Delft en Voorburg, met professioneel personeel voor opbouw, bediening en afbouw."
+      },
+      {
+        question: "Kan ik een buffet regelen voor een zakelijk diner?",
+        answer: "Ja. Chopras Indian Restaurant verzorgt Indiase buffetten voor zakelijke diners, met voorgerechten, curry's, biryani, brood, desserts en alcoholvrije dranken, afgestemd op uw gasten en uw evenement."
+      }
+    ],
+    content: `
+<img src="/images/blog/17dec.jpg" alt="Corporate party venue in Den Haag at Chopras Indian Restaurant with lamb, veg and chicken biryani" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>Planning a corporate party, business dinner or team celebration? The venue is one of the biggest decisions behind a successful company event. A comfortable setting, good food and well-organised service help colleagues, clients and business partners enjoy the occasion.</p>
+
+<p>Whether you are arranging an annual company dinner, a team celebration, a networking evening or a client gathering, Den Haag has many venues for corporate parties and dinners. For companies that want a private event space with Indian food, <a href="https://chopras.nl">Chopras Indian Restaurant</a> offers a <a href="https://chopras.nl/feestzaal-den-haag">private event hall</a> at Leyweg 986, 2545 GW Den Haag. It combines a dedicated room with freshly prepared Indian cuisine, so one team handles both the venue and the food for your <a href="https://chopras.nl/corporate-events-den-haag">corporate event in Den Haag</a>.</p>
+
+<h2>What to Look for in a Corporate Party Venue in Den Haag</h2>
+
+<p>Before choosing a venue, think about the purpose of your event and what you want your guests to take away from it. A formal business dinner needs a different setup from a relaxed company party. Check these points first:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Capacity:</strong> a room that comfortably fits your employees, clients and invited guests.</li>
+    <li><strong>Food and catering:</strong> in-house catering, a buffet or a menu built for your group.</li>
+    <li><strong>A private setting:</strong> a dedicated space makes speeches, presentations and conversations easier.</li>
+    <li><strong>Flexible layout:</strong> a seated dinner, a buffet or a standing reception.</li>
+    <li><strong>Service:</strong> staff who set up, serve and clear, so your team can enjoy the evening.</li>
+    <li><strong>Location:</strong> public transport, parking and access for every guest.</li>
+</ul>
+
+<p>Settling these details early helps you pick a venue that suits both your business goals and your guests.</p>
+
+<h2>Private Corporate Event Hall at Chopras Indian Restaurant</h2>
+
+<p>If you are searching for a private venue for corporate parties in Den Haag, the event hall at Chopras Indian Restaurant seats 25 to 50 guests. The room has Indian-inspired décor, warm lighting and artwork, and the layout can be set up for a seated dinner, a standing reception or a mix of both.</p>
+
+<p>Companies book the hall for:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Corporate parties and annual company celebrations</li>
+    <li>Business dinners and client evenings</li>
+    <li>Team celebrations and staff appreciation events</li>
+    <li>Networking evenings and private group dinners</li>
+    <li>Year-end and festive company celebrations</li>
+</ul>
+
+<p>Instead of booking a separate event space and a caterer, you agree the room, menu and service with the Chopras Indian Restaurant team. Dutch-speaking colleagues can read more on our <a href="https://chopras.nl/nl/evenementenruimte-den-haag">evenementenruimte in Den Haag</a> page.</p>
+
+<h2>Corporate Dinner in Den Haag with Fresh Indian Food</h2>
+
+<p>Food plays an important role in any company celebration. A well-planned dinner gives employees and business guests a chance to connect in a relaxed setting.</p>
+
+<p>Chopras Indian Restaurant serves Indian cuisine cooked by its own chefs using traditional methods. Whole spices come directly from India and are ground fresh every morning, and <a href="https://chopras.nl/tandoori-den-haag">tandoori dishes</a> are cooked in a traditional clay oven. Popular choices for a corporate dinner include:</p>
+
+<p><a href="https://chopras.nl/butter-chicken-den-haag">Butter Chicken</a>, Chicken Curry, <a href="https://chopras.nl/mutton-rogan-josh-den-haag">Mutton Rogan Josh</a>, Chicken Biryani, Lamb Biryani, Veg Biryani, <a href="https://chopras.nl/dal-makhani-den-haag">Dal Makhani</a>, Paneer Butter Masala, Chicken Tikka, Tandoori Chicken, Paneer Tikka, Garlic Naan, Butter Naan, Gulab Jamun and Rasmalai.</p>
+
+<p>The menu is agreed according to the type of event, the number of guests and their food preferences. For many groups, <a href="https://chopras.nl/biryani-den-haag">dum biryani</a> is the centrepiece of the table.</p>
+
+<h2>Corporate Catering for Different Food Preferences</h2>
+
+<p>A company event often brings together guests with different dietary needs, and a well-chosen selection makes the dinner easier for everyone. Chopras Indian Restaurant offers:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Halal food:</strong> every meat dish comes from <a href="https://chopras.nl/halal-menu">halal-certified suppliers</a>, and no alcohol is served or permitted on the premises.</li>
+    <li><strong>Vegetarian dishes:</strong> paneer dishes, dal, vegetable curries, rice and Indian starters.</li>
+    <li><strong>Vegan options:</strong> plant-based dishes from the <a href="https://chopras.nl/vegan-menu">vegan menu</a>, agreed when you plan the menu.</li>
+    <li><strong>Gluten-free options:</strong> dishes from the <a href="https://chopras.nl/gluten-free-menu">gluten-free menu</a> for guests who avoid gluten.</li>
+    <li><strong>Buffet:</strong> an <a href="https://chopras.nl/indian-buffet-den-haag">Indian buffet</a> with starters, main courses, rice, breads and desserts.</li>
+</ul>
+
+<p>Share all allergies and dietary requirements with the team before you confirm the menu, and check ingredients and cross-contact arrangements directly with the restaurant.</p>
+
+<h2>Corporate Catering at Your Own Venue</h2>
+
+<p>Not every company wants to host its event at a restaurant. Some prefer their own office, a conference space or another private venue. Chopras Indian Restaurant also provides <a href="https://chopras.nl/catering">catering in Den Haag</a> and nearby areas such as Scheveningen, Rijswijk, Delft, Voorburg, Leidschendam, Zoetermeer and Westland. Enquiries from elsewhere in the Netherlands are welcome too, with availability depending on the location, guest count and logistics.</p>
+
+<p>Catering can include professional staff for setup, food service and clearing. Share your event location, guest count, menu choices and service needs, and the team prepares a proposal. For corporate gatherings larger than the private hall, off-site catering is the natural choice.</p>
+
+<h2>Why Choose a Restaurant Venue for a Company Dinner?</h2>
+
+<p>A restaurant with its own event space makes corporate planning simpler, because you agree the room, menu and service with one team instead of coordinating several suppliers. At Chopras Indian Restaurant, companies get:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>A private event hall for 25 to 50 guests</li>
+    <li>Seated dinners, standing receptions and mixed layouts</li>
+    <li>Freshly prepared Indian food</li>
+    <li>Halal-certified meat dishes</li>
+    <li>Vegetarian, vegan and gluten-free choices</li>
+    <li>Professional staff for setup, service and clearing</li>
+    <li>Outside catering for events at other venues</li>
+</ul>
+
+<p>For team celebrations, client dinners and company gatherings, that combination offers something different from the usual business dinner.</p>
+
+<h2>Location and Planning Your Corporate Event in Den Haag</h2>
+
+<p>Chopras Indian Restaurant is at Leyweg 986, 2545 GW Den Haag, in the Leyenburg neighbourhood. The Leyweg tram stop is a short walk away, and tram line 2 connects it with <a href="https://chopras.nl/indian-restaurant-near-den-haag-centraal">Den Haag Centraal</a> in about 15 minutes. Paid parking is available in the surrounding area. Companies from the city centre, Scheveningen, Rijswijk, Voorburg, Leidschendam, Nootdorp and Delft can reach the restaurant easily.</p>
+
+<p>Have these details ready when you contact the restaurant:</p>
+
+<ol class="list-decimal pl-6 mb-4">
+    <li>Event date and preferred time</li>
+    <li>Expected number of employees and guests</li>
+    <li>Type of event, such as a corporate dinner, team party or networking evening</li>
+    <li>Preferred menu and dietary requirements</li>
+    <li>Venue and service arrangements</li>
+    <li>Any special setup or presentation needs</li>
+</ol>
+
+<p>For events of 25 to 40 guests, contact Chopras Indian Restaurant at least 2 to 3 weeks ahead. Weekends, public holidays and larger events with customised menus need more planning time.</p>
+
+<h2>Frequently Asked Questions About Corporate Party Venues in Den Haag</h2>
+
+<h3>Where can I find venues for corporate parties in Den Haag?</h3>
+<p>Businesses in Den Haag can choose between restaurants with private rooms, event halls and function spaces. Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag has a private event hall for corporate celebrations and group dinners of 25 to 50 guests, with Indian food from its own kitchen.</p>
+
+<h3>Can I book Chopras Indian Restaurant for a corporate dinner?</h3>
+<p>Yes. Companies can book the private event hall at Chopras Indian Restaurant for corporate dinners, team celebrations and business gatherings. The menu and the layout, seated or standing, are agreed with the team in advance.</p>
+
+<h3>How many guests can the Chopras private event hall accommodate?</h3>
+<p>The private event hall at Chopras Indian Restaurant in Den Haag accommodates 25 to 50 guests. For larger company events at another venue, contact the team about outside catering.</p>
+
+<h3>Does Chopras Indian Restaurant provide corporate catering in Den Haag?</h3>
+<p>Yes. Chopras Indian Restaurant provides catering for corporate dinners, team events and business gatherings in Den Haag and nearby areas such as Rijswijk, Delft and Voorburg, with professional staff for setup, service and clearing.</p>
+
+<h3>Can I arrange a buffet for a corporate dinner?</h3>
+<p>Yes. Chopras Indian Restaurant arranges Indian buffets for corporate dinners, with starters, curries, biryani, breads, desserts and non-alcoholic drinks chosen to suit your guests and event.</p>
+
+<h2>Plan Your Next Corporate Party or Dinner with Chopras Indian Restaurant</h2>
+
+<p>A successful company event brings people together, sparks conversation and creates good memories outside the usual working day. The right venue, food and service make the evening more enjoyable for everyone.</p>
+
+<p>If you are searching for venues for corporate parties and dinner in Den Haag, Chopras Indian Restaurant offers a private event hall for 25 to 50 guests, freshly prepared Indian food and <a href="https://chopras.nl/catering">corporate catering</a> at your own location. <a href="https://chopras.nl/contact">Contact Chopras Indian Restaurant</a> to discuss your company event, guest count and menu.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl">https://www.chopras.nl/</a></li>
+    <li>Corporate catering: <a href="https://chopras.nl/catering">https://www.chopras.nl/catering</a></li>
+    <li>Private event hall: <a href="https://chopras.nl/feestzaal-den-haag">https://www.chopras.nl/feestzaal-den-haag</a></li>
+    <li>Call: +31 6 30645930</li>
+    <li>Email: info@chopras.nl</li>
+    <li>Address: Leyweg 986, 2545 GW Den Haag, Netherlands</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Tuesday to Sunday: 16:30 to 22:30<br/>Phone: +31 6 30645930</p>
+`,
+    contentNl: `
+<img src="/images/blog/17dec.jpg" alt="Locatie voor een bedrijfsfeest in Den Haag bij Chopras Indian Restaurant met lams-, vega- en kipbiryani" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>Plant u een bedrijfsfeest, zakelijk diner of teamfeest? De locatie is een van de belangrijkste keuzes voor een geslaagd bedrijfsevenement. Een prettige omgeving, lekker eten en een goed georganiseerde bediening zorgen ervoor dat collega's, klanten en zakenpartners van de avond genieten.</p>
+
+<p>Of u nu een jaarlijks bedrijfsdiner, een teamfeest, een netwerkavond of een klantenavond organiseert, Den Haag heeft veel locaties voor bedrijfsfeesten en zakelijke diners. Voor bedrijven die een privé ruimte met Indiaas eten zoeken, biedt <a href="https://chopras.nl/nl">Chopras Indian Restaurant</a> een <a href="https://chopras.nl/nl/feestzaal-den-haag">privé feestzaal</a> aan de Leyweg 986, 2545 GW Den Haag. De zaal en het eten worden door één team verzorgd, wat het organiseren van uw <a href="https://chopras.nl/nl/corporate-events-den-haag">bedrijfsevenement in Den Haag</a> een stuk eenvoudiger maakt.</p>
+
+<h2>Waar let u op bij een Locatie voor een Bedrijfsfeest in Den Haag?</h2>
+
+<p>Denk voordat u een locatie kiest na over het doel van het evenement en wat uw gasten eraan moeten overhouden. Een formeel zakelijk diner vraagt om een andere opzet dan een ontspannen bedrijfsfeest. Controleer eerst deze punten:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Capaciteit:</strong> een ruimte waarin uw medewerkers, klanten en genodigden comfortabel passen.</li>
+    <li><strong>Eten en catering:</strong> catering in huis, een buffet of een menu op maat voor uw groep.</li>
+    <li><strong>Een besloten omgeving:</strong> een eigen ruimte maakt speeches, presentaties en gesprekken makkelijker.</li>
+    <li><strong>Flexibele opstelling:</strong> een zittend diner, een buffet of een staande receptie.</li>
+    <li><strong>Bediening:</strong> personeel dat opbouwt, serveert en afruimt, zodat uw team zelf kan genieten.</li>
+    <li><strong>Bereikbaarheid:</strong> openbaar vervoer, parkeren en toegankelijkheid voor alle gasten.</li>
+</ul>
+
+<p>Wie deze punten op tijd regelt, kiest een locatie die past bij zowel de zakelijke doelen als de gasten.</p>
+
+<h2>Privé Feestzaal voor Bedrijven bij Chopras Indian Restaurant</h2>
+
+<p>Zoekt u een besloten locatie voor een bedrijfsfeest in Den Haag? De feestzaal van Chopras Indian Restaurant biedt plaats aan 25 tot 50 gasten. De ruimte heeft een Indiaas geïnspireerde inrichting, warme verlichting en kunstwerken aan de muur, en kan worden ingericht voor een zittend diner, een staande receptie of een combinatie van beide.</p>
+
+<p>Bedrijven boeken de zaal voor:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Bedrijfsfeesten en jaarlijkse vieringen</li>
+    <li>Zakelijke diners en klantenavonden</li>
+    <li>Teamfeesten en bedankavonden voor personeel</li>
+    <li>Netwerkavonden en besloten groepsdiners</li>
+    <li>Eindejaars- en feestdagenvieringen</li>
+</ul>
+
+<p>In plaats van een aparte zaal en een cateraar te boeken, spreekt u de ruimte, het menu en de bediening af met het team van Chopras Indian Restaurant. Meer informatie vindt u ook op onze pagina over de <a href="https://chopras.nl/nl/evenementenruimte-den-haag">evenementenruimte in Den Haag</a>.</p>
+
+<h2>Zakelijk Diner in Den Haag met Vers Indiaas Eten</h2>
+
+<p>Eten speelt een grote rol bij elk bedrijfsfeest. Een goed verzorgd diner geeft medewerkers en zakelijke gasten de kans om in een ontspannen sfeer contact te maken.</p>
+
+<p>Chopras Indian Restaurant serveert Indiase gerechten die door de eigen koks volgens traditionele methoden worden bereid. Hele specerijen komen rechtstreeks uit India en worden elke ochtend vers gemalen, en <a href="https://chopras.nl/nl/tandoori-den-haag">tandoori gerechten</a> worden bereid in een traditionele kleioven. Populaire keuzes voor een zakelijk diner zijn:</p>
+
+<p><a href="https://chopras.nl/nl/butter-chicken-den-haag">Butter Chicken</a>, Chicken Curry, <a href="https://chopras.nl/nl/mutton-rogan-josh-den-haag">Mutton Rogan Josh</a>, Chicken Biryani, Lamb Biryani, Veg Biryani, <a href="https://chopras.nl/nl/dal-makhani-den-haag">Dal Makhani</a>, Paneer Butter Masala, Chicken Tikka, Tandoori Chicken, Paneer Tikka, Garlic Naan, Butter Naan, Gulab Jamun en Rasmalai.</p>
+
+<p>Het menu wordt afgestemd op het soort evenement, het aantal gasten en hun voorkeuren. Voor veel groepen is <a href="https://chopras.nl/nl/biryani-den-haag">dum biryani</a> het middelpunt van de tafel.</p>
+
+<h2>Zakelijke Catering voor Verschillende Eetwensen</h2>
+
+<p>Bij een bedrijfsevenement zitten vaak gasten met verschillende dieetwensen aan tafel, en een goed gekozen aanbod maakt het voor iedereen makkelijker. Chopras Indian Restaurant biedt:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Halal eten:</strong> al het vlees komt van <a href="https://chopras.nl/nl/halal-menu">halal gecertificeerde leveranciers</a>, en er wordt geen alcohol geschonken of toegestaan in het restaurant.</li>
+    <li><strong>Vegetarische gerechten:</strong> paneergerechten, dal, groentecurry's, rijst en Indiase voorgerechten.</li>
+    <li><strong>Veganistische opties:</strong> plantaardige gerechten van het <a href="https://chopras.nl/nl/vegan-menu">veganistische menu</a>, af te spreken bij het samenstellen van het menu.</li>
+    <li><strong>Glutenvrije opties:</strong> gerechten van de <a href="https://chopras.nl/nl/gluten-free-menu">glutenvrije kaart</a> voor gasten die gluten vermijden.</li>
+    <li><strong>Buffet:</strong> een <a href="https://chopras.nl/nl/indian-buffet-den-haag">Indiaas buffet</a> met voorgerechten, hoofdgerechten, rijst, brood en desserts.</li>
+</ul>
+
+<p>Geef alle allergieën en dieetwensen door voordat u het menu bevestigt, en controleer ingrediënten en kruisbesmetting rechtstreeks met het restaurant.</p>
+
+<h2>Zakelijke Catering op uw Eigen Locatie</h2>
+
+<p>Niet elk bedrijf wil zijn evenement in een restaurant houden. Sommige bedrijven kiezen liever voor het eigen kantoor, een vergaderlocatie of een andere besloten ruimte. Chopras Indian Restaurant verzorgt ook <a href="https://chopras.nl/nl/catering">catering in Den Haag</a> en omgeving, zoals Scheveningen, Rijswijk, Delft, Voorburg, Leidschendam, Zoetermeer en het Westland. Aanvragen uit de rest van Nederland zijn ook welkom; de mogelijkheden hangen af van de locatie, het aantal gasten en de logistiek.</p>
+
+<p>De catering kan inclusief professioneel personeel voor opbouw, bediening en afbouw. Geef uw locatie, het aantal gasten, uw menukeuze en de gewenste bediening door, en het team stelt een voorstel op. Voor bedrijfsevenementen die groter zijn dan de feestzaal is catering op locatie de logische keuze.</p>
+
+<h2>Waarom een Restaurant als Locatie voor een Bedrijfsdiner?</h2>
+
+<p>Een restaurant met een eigen evenementenruimte maakt de organisatie eenvoudiger, omdat u de ruimte, het menu en de bediening met één team regelt in plaats van met meerdere leveranciers. Bij Chopras Indian Restaurant krijgen bedrijven:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Een privé feestzaal voor 25 tot 50 gasten</li>
+    <li>Zittende diners, staande recepties en gemengde opstellingen</li>
+    <li>Vers bereid Indiaas eten</li>
+    <li>Halal gecertificeerde vleesgerechten</li>
+    <li>Vegetarische, veganistische en glutenvrije keuzes</li>
+    <li>Professioneel personeel voor opbouw, bediening en afbouw</li>
+    <li>Catering op locatie voor evenementen elders</li>
+</ul>
+
+<p>Voor teamfeesten, klantendiners en bedrijfsbijeenkomsten is dat een welkome afwisseling van het gebruikelijke zakelijke diner.</p>
+
+<h2>Locatie en Planning van uw Bedrijfsevenement in Den Haag</h2>
+
+<p>Chopras Indian Restaurant ligt aan de Leyweg 986, 2545 GW Den Haag, in de wijk Leyenburg. Tramhalte Leyweg ligt op loopafstand, en tramlijn 2 rijdt in ongeveer 15 minuten naar <a href="https://chopras.nl/nl/indian-restaurant-near-den-haag-centraal">Den Haag Centraal</a>. In de omgeving is betaald parkeren mogelijk. Bedrijven uit het centrum, Scheveningen, Rijswijk, Voorburg, Leidschendam, Nootdorp en Delft bereiken het restaurant eenvoudig.</p>
+
+<p>Houd deze gegevens bij de hand wanneer u contact opneemt:</p>
+
+<ol class="list-decimal pl-6 mb-4">
+    <li>Datum en gewenste tijd van het evenement</li>
+    <li>Verwacht aantal medewerkers en gasten</li>
+    <li>Soort evenement, zoals een zakelijk diner, teamfeest of netwerkavond</li>
+    <li>Gewenst menu en dieetwensen</li>
+    <li>Locatie en gewenste bediening</li>
+    <li>Bijzondere wensen voor opstelling of presentatie</li>
+</ol>
+
+<p>Neem voor evenementen van 25 tot 40 gasten ten minste 2 tot 3 weken van tevoren contact op met Chopras Indian Restaurant. Weekenden, feestdagen en grotere evenementen met een menu op maat vragen meer voorbereidingstijd.</p>
+
+<h2>Veelgestelde Vragen over Locaties voor Bedrijfsfeesten in Den Haag</h2>
+
+<h3>Waar vind ik een locatie voor een bedrijfsfeest in Den Haag?</h3>
+<p>Bedrijven in Den Haag kunnen kiezen uit restaurants met een privé ruimte, feestzalen en evenementenlocaties. Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag heeft een privé feestzaal voor bedrijfsfeesten en groepsdiners van 25 tot 50 gasten, met Indiaas eten uit de eigen keuken.</p>
+
+<h3>Kan ik Chopras Indian Restaurant boeken voor een zakelijk diner?</h3>
+<p>Ja. Bedrijven kunnen de privé feestzaal van Chopras Indian Restaurant boeken voor zakelijke diners, teamfeesten en bedrijfsbijeenkomsten. Het menu en de opstelling, zittend of staand, spreekt u vooraf af met het team.</p>
+
+<h3>Hoeveel gasten passen er in de feestzaal van Chopras?</h3>
+<p>De privé feestzaal van Chopras Indian Restaurant in Den Haag biedt plaats aan 25 tot 50 gasten. Voor grotere bedrijfsevenementen op een andere locatie kunt u contact opnemen over catering op locatie.</p>
+
+<h3>Verzorgt Chopras Indian Restaurant zakelijke catering in Den Haag?</h3>
+<p>Ja. Chopras Indian Restaurant verzorgt catering voor zakelijke diners, teamevenementen en bedrijfsbijeenkomsten in Den Haag en omgeving, zoals Rijswijk, Delft en Voorburg, met professioneel personeel voor opbouw, bediening en afbouw.</p>
+
+<h3>Kan ik een buffet regelen voor een zakelijk diner?</h3>
+<p>Ja. Chopras Indian Restaurant verzorgt Indiase buffetten voor zakelijke diners, met voorgerechten, curry's, biryani, brood, desserts en alcoholvrije dranken, afgestemd op uw gasten en uw evenement.</p>
+
+<h2>Plan uw Volgende Bedrijfsfeest of Zakelijk Diner bij Chopras Indian Restaurant</h2>
+
+<p>Een geslaagd bedrijfsevenement brengt mensen samen, zet gesprekken op gang en zorgt voor mooie herinneringen buiten de gewone werkdag. De juiste locatie, het juiste eten en goede bediening maken de avond voor iedereen aangenamer.</p>
+
+<p>Zoekt u een locatie voor een bedrijfsfeest of zakelijk diner in Den Haag? Chopras Indian Restaurant biedt een privé feestzaal voor 25 tot 50 gasten, vers bereid Indiaas eten en <a href="https://chopras.nl/nl/catering">zakelijke catering</a> op uw eigen locatie. <a href="https://chopras.nl/nl/contact">Neem contact op met Chopras Indian Restaurant</a> om uw evenement, het aantal gasten en het menu te bespreken.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl/nl">https://www.chopras.nl/</a></li>
+    <li>Zakelijke catering: <a href="https://chopras.nl/nl/catering">https://www.chopras.nl/nl/catering</a></li>
+    <li>Privé feestzaal: <a href="https://chopras.nl/nl/feestzaal-den-haag">https://www.chopras.nl/nl/feestzaal-den-haag</a></li>
+    <li>Telefoon: +31 6 30645930</li>
+    <li>E-mail: info@chopras.nl</li>
+    <li>Adres: Leyweg 986, 2545 GW Den Haag, Nederland</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Dinsdag tot en met zondag: 16:30 tot 22:30<br/>Telefoon: +31 6 30645930</p>
+`
+  },
+  {
     slug: "new-years-eve-celebration-den-haag",
     title: "New Year's Eve Celebration in Den Haag: Welcome 2027 with Great Food",
     metaTitle: "New Year's Eve Celebration in Den Haag | Chopras Indian Restaurant",

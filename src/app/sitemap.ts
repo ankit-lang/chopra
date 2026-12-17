@@ -74,6 +74,7 @@ const staticPages: SitemapPage[] = [
   { slug: 'how-to-choose-indian-wedding-catering-den-haag', lastMod: '2026-12-10', priority: 0.8, changeFreq: 'weekly' },
   { slug: 'christmas-dinner-near-den-haag-centraal', lastMod: '2026-12-11', priority: 0.8, changeFreq: 'weekly' },
   { slug: 'new-years-eve-celebration-den-haag', lastMod: '2026-12-14', priority: 0.8, changeFreq: 'weekly' },
+  { slug: 'corporate-party-venues-den-haag', lastMod: '2026-12-17', priority: 0.8, changeFreq: 'weekly' },
 
 
   // Location pages
