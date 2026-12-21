@@ -75,6 +75,7 @@ const staticPages: SitemapPage[] = [
   { slug: 'christmas-dinner-near-den-haag-centraal', lastMod: '2026-12-11', priority: 0.8, changeFreq: 'weekly' },
   { slug: 'new-years-eve-celebration-den-haag', lastMod: '2026-12-14', priority: 0.8, changeFreq: 'weekly' },
   { slug: 'corporate-party-venues-den-haag', lastMod: '2026-12-17', priority: 0.8, changeFreq: 'weekly' },
+  { slug: 'indian-corporate-catering-netherlands', lastMod: '2026-12-21', priority: 0.8, changeFreq: 'weekly' },
 
 
   // Location pages

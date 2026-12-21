@@ -2,6 +2,328 @@ import type { BlogPost } from '@/types'
 
 export const blogPosts: BlogPost[] = ([
   {
+    slug: "indian-corporate-catering-netherlands",
+    title: "Indian Catering for Office Meetings and Corporate Events in the Netherlands",
+    metaTitle: "Indian Corporate Catering Netherlands | Chopras Indian Restaurant",
+    metaDescription: "Indian corporate catering in the Netherlands by Chopras Indian Restaurant, Den Haag. Halal and vegetarian buffets for company events. Get a quote.",
+    h1: "Indian Catering for Office Meetings and Corporate Events in the Netherlands",
+    primaryKeyword: "Indian corporate catering Netherlands",
+    keywords: [
+      "Indian corporate catering Netherlands",
+      "Corporate event catering Netherlands",
+      "Indian catering Netherlands",
+      "Indian buffet catering Den Haag",
+      "Halal Indian catering Den Haag"
+    ],
+
+    titleNl: "Indiase Catering voor Vergaderingen en Bedrijfsevenementen in Nederland",
+    metaTitleNl: "Indiase Bedrijfscatering Nederland | Chopras Indian Restaurant",
+    metaDescriptionNl: "Indiase bedrijfscatering in Nederland door Chopras Indian Restaurant, Den Haag. Halal en vegetarische buffetten voor bedrijfsevents. Vraag een offerte.",
+    h1Nl: "Indiase Catering voor Vergaderingen en Bedrijfsevenementen in Nederland",
+    primaryKeywordNl: "Indiase bedrijfscatering Nederland",
+    excerptNl: "Indiase bedrijfscatering in Nederland door Chopras Indian Restaurant, Den Haag. Halal en vegetarische buffetten voor bedrijfsevents. Vraag een offerte.",
+    language: 'en' as const,
+    publishedAt: "2026-12-21",
+    readingTime: 7,
+    author: "Arun Chopra",
+    image: "/images/blog/21dec.jpg",
+    excerpt: "Indian corporate catering in the Netherlands by Chopras Indian Restaurant, Den Haag. Halal and vegetarian buffets for company events. Get a quote.",
+    faqs: [
+      {
+        question: "What is the best food to serve at an office meeting in the Netherlands?",
+        answer: "An Indian buffet with biryani, paneer dishes, chicken curries, dal, rice and naan works well for office meetings, because it covers vegetarian, vegan, gluten-free and halal guests in one spread. Chopras Indian Restaurant in Den Haag caters for meetings, team events and corporate gatherings."
+      },
+      {
+        question: "How much food should I order for corporate catering?",
+        answer: "The quantity depends on the number of guests, the length of the event and the menu. Share your guest count and food preferences with Chopras Indian Restaurant, and the team advises on quantities for starters, main courses, rice, breads and desserts."
+      },
+      {
+        question: "Can Indian catering be arranged for a company event in another Dutch city?",
+        answer: "Chopras Indian Restaurant caters in Den Haag and nearby areas such as Rijswijk, Delft, Voorburg and Leidschendam. Catering elsewhere in the Netherlands can be arranged depending on the order size, event location and requirements, so contact the team with your details."
+      },
+      {
+        question: "How far in advance should I book corporate catering?",
+        answer: "For corporate events of 25 to 40 guests, contact Chopras Indian Restaurant at least 2 to 3 weeks ahead. Larger events, customised menus and dates around weekends and public holidays need more planning time."
+      },
+      {
+        question: "How can I arrange vegetarian and halal food for a mixed corporate group?",
+        answer: "Chopras Indian Restaurant offers halal-certified meat dishes alongside vegetarian, vegan and gluten-free options, so one buffet can serve a mixed group. Share all dietary requirements and allergies when you plan the menu."
+      }
+    ],
+    faqsNl: [
+      {
+        question: "Wat is het beste eten voor een vergadering op kantoor in Nederland?",
+        answer: "Een Indiaas buffet met biryani, paneergerechten, kipcurry's, dal, rijst en naan werkt goed bij vergaderingen, omdat het vegetarische, veganistische, glutenvrije en halal gasten in één aanbod bedient. Chopras Indian Restaurant in Den Haag verzorgt catering voor vergaderingen, teamevenementen en bedrijfsbijeenkomsten."
+      },
+      {
+        question: "Hoeveel eten moet ik bestellen voor bedrijfscatering?",
+        answer: "De hoeveelheid hangt af van het aantal gasten, de duur van het evenement en het menu. Geef het aantal gasten en uw voorkeuren door aan Chopras Indian Restaurant, en het team adviseert over de hoeveelheden voorgerechten, hoofdgerechten, rijst, brood en desserts."
+      },
+      {
+        question: "Kan Indiase catering ook in een andere Nederlandse stad worden geregeld?",
+        answer: "Chopras Indian Restaurant verzorgt catering in Den Haag en omgeving, zoals Rijswijk, Delft, Voorburg en Leidschendam. Catering elders in Nederland is mogelijk afhankelijk van de omvang van de bestelling, de locatie en de wensen. Neem contact op met het team met uw gegevens."
+      },
+      {
+        question: "Hoe ver van tevoren moet ik bedrijfscatering boeken?",
+        answer: "Neem voor bedrijfsevenementen van 25 tot 40 gasten ten minste 2 tot 3 weken van tevoren contact op met Chopras Indian Restaurant. Grotere evenementen, menu's op maat en data rond weekenden en feestdagen vragen meer voorbereidingstijd."
+      },
+      {
+        question: "Hoe regel ik vegetarisch en halal eten voor een gemengde groep?",
+        answer: "Chopras Indian Restaurant biedt halal gecertificeerde vleesgerechten naast vegetarische, veganistische en glutenvrije opties, zodat één buffet een gemengde groep kan bedienen. Geef alle dieetwensen en allergieën door bij het samenstellen van het menu."
+      }
+    ],
+    content: `
+<img src="/images/blog/21dec.jpg" alt="Indian corporate catering in the Netherlands by Chopras Indian Restaurant with a buffet for a company dinner" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>A successful business meeting is about more than presentations and discussions. Good food creates a comfortable atmosphere, keeps people energised and makes clients feel welcome. Whether you are organising an office meeting, a team gathering, a client evening or a business celebration, the right caterer makes the occasion more enjoyable.</p>
+
+<p>Indian food suits corporate catering well, because it offers a wide range of flavours, vegetarian and non-vegetarian dishes, and choices for different dietary needs. <a href="https://chopras.nl">Chopras Indian Restaurant</a> in Den Haag provides <a href="https://chopras.nl/catering">Indian catering</a> for businesses that want to serve good food at professional gatherings in the Netherlands.</p>
+
+<h2>Why Choose Indian Catering for Office Meetings?</h2>
+
+<p>Office meetings and company events often bring together people with different food preferences, and Indian cuisine makes it easier to plan one menu that works for everyone:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Variety:</strong> Indian starters, curries, rice, breads and desserts in one spread.</li>
+    <li><strong>Vegetarian choices:</strong> paneer, dal and vegetable dishes.</li>
+    <li><strong>Vegan options:</strong> plant-based dishes from the <a href="https://chopras.nl/vegan-menu">vegan menu</a>, arranged to your requirements.</li>
+    <li><strong>Halal food:</strong> <a href="https://chopras.nl/halal-menu">halal-certified dishes</a> for guests who eat halal.</li>
+    <li><strong>Gluten-free options:</strong> dishes from the <a href="https://chopras.nl/gluten-free-menu">gluten-free menu</a>, agreed when you plan the catering.</li>
+    <li><strong>Suits many events:</strong> meetings, office parties, conferences and team celebrations.</li>
+</ul>
+
+<p>A well-planned Indian buffet lets colleagues and guests try different flavours while spending time together.</p>
+
+<h2>Indian Corporate Catering by Chopras Indian Restaurant</h2>
+
+<p>If you are searching for Indian catering for office meetings and corporate events in the Netherlands, Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag caters for many kinds of business occasions:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Office meetings and board meetings</li>
+    <li>Corporate dinners and networking events</li>
+    <li>Employee appreciation evenings</li>
+    <li>Company anniversaries and celebrations</li>
+    <li>Team-building events</li>
+    <li>Conferences and professional gatherings</li>
+    <li>Client meetings and business receptions</li>
+    <li>Festive office celebrations</li>
+</ul>
+
+<p>Whether you need a simple selection of dishes or a complete <a href="https://chopras.nl/indian-buffet-den-haag">Indian buffet</a>, the team helps you choose dishes that suit your event. Read more about <a href="https://chopras.nl/corporate-events-den-haag">corporate events in Den Haag</a>.</p>
+
+<h2>Popular Indian Dishes for Corporate Catering</h2>
+
+<p>The Chopras Indian Restaurant menu covers traditional starters, tandoori specialities, curries, biryani and freshly baked breads, so there is something for every taste.</p>
+
+<h3>Indian Starters</h3>
+<p>Veg Samosa Chaat, Dahi Puri, Masala Papad, Onion Bhaji, Chicken Soup and Veg Manchow Soup.</p>
+
+<h3>Tandoori and Grill Specialities</h3>
+<p>Malai Soya Chaap, Achari Soya Chaap, Chicken Lasooni Tikka, Chicken Hariyali Tikka, Lamb Seekh Kebab and Tandoori Prawn or Fish. Explore the complete <a href="https://chopras.nl/tandoori-den-haag">tandoori selection</a>.</p>
+
+<h3>Vegetarian Main Courses</h3>
+<p>Rajma Raseela, Aloo Gobi, Bhindi Masala, Baingan Bharta, Malai Kofta and Handi Paneer.</p>
+
+<h3>Non-Vegetarian Main Courses</h3>
+<p>Chicken Handi, Chicken Methi Malai, Mutton Korma, Mutton Handi, Rara Gosht and Keema Saag.</p>
+
+<h3>Indo-Chinese Specialities</h3>
+<p>Chicken Spring Roll, Chilli Chicken, Veg Spring Roll, Chilli Paneer and Veg Noodles from the <a href="https://chopras.nl/indo-chinese-restaurant-den-haag">Indo-Chinese menu</a>.</p>
+
+<h3>Biryani and Rice</h3>
+<p>Prawn Biryani, Lamb Biryani, Veg Biryani, Jeera Rice and Veg Fried Rice. Discover more about our <a href="https://chopras.nl/biryani-den-haag">biryani in Den Haag</a>.</p>
+
+<h3>Indian Breads</h3>
+<p>Pudina Paratha, Missi Roti, Lachha Paratha, Onion Tandoori Roti, Garlic Roti, Paneer Paratha and Cheese Naan, all part of the <a href="https://chopras.nl/naan-den-haag">naan and bread selection</a>.</p>
+
+<h3>Desserts and Drinks</h3>
+<p>Moong Dal Halwa, Saffron Kheer, Gulab Jamun, Rasmalai and Kulfi in pistachio, malai, mango and coconut, with Mango Lassi, Sweet Lassi, Salted Lassi, Masala Tea, Jal Jeera, Masala Soda, Masala Coke and Shikanji to drink.</p>
+
+<h2>Indian Buffet Catering for Corporate Events</h2>
+
+<p>A buffet is the easiest way to feed a group at a business event. Instead of arranging individual meals, everyone chooses the dishes they like. A corporate Indian buffet can include:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Vegetarian and non-vegetarian starters</li>
+    <li>Several Indian curries</li>
+    <li>Rice and freshly baked breads</li>
+    <li>Vegetarian and vegan choices</li>
+    <li>Halal-certified meat dishes</li>
+    <li>Gluten-free options</li>
+</ul>
+
+<p>Every corporate event has different needs, so the menu and catering arrangements are agreed according to your guest count, location and budget. Catering can include professional staff for setup, service and clearing.</p>
+
+<h2>Private Hall for Smaller Corporate Gatherings</h2>
+
+<p>Not every business event needs outside catering. Sometimes a team dinner or client evening simply needs a comfortable room and good food. The <a href="https://chopras.nl/feestzaal-den-haag">private event hall</a> at Chopras Indian Restaurant seats 25 to 50 guests, which suits small business meetings, team dinners and private celebrations. See our guide to <a href="https://chopras.nl/blog/corporate-party-venues-den-haag">corporate party venues in Den Haag</a> for more about hosting your event at the restaurant.</p>
+
+<h2>Corporate Catering Across the Netherlands</h2>
+
+<p>Looking for Indian corporate catering outside Den Haag? Chopras Indian Restaurant serves businesses across Den Haag, from the city centre and Scheveningen to Escamp and Wateringse Veld, and in nearby Rijswijk, Voorburg, Leidschendam, Nootdorp and Delft.</p>
+
+<p>For larger corporate orders, catering elsewhere in the Netherlands can be arranged, depending on the event location, number of guests, menu and overall order. Share your details with the team to check availability. Companies elsewhere in the country can also read about our <a href="https://chopras.nl/halal-indian-restaurant-netherlands">halal Indian food in the Netherlands</a>.</p>
+
+<h2>Frequently Asked Questions About Indian Corporate Catering</h2>
+
+<h3>What is the best food to serve at an office meeting in the Netherlands?</h3>
+<p>An Indian buffet with biryani, paneer dishes, chicken curries, dal, rice and naan works well for office meetings, because it covers vegetarian, vegan, gluten-free and halal guests in one spread. Chopras Indian Restaurant in Den Haag caters for meetings, team events and corporate gatherings.</p>
+
+<h3>How much food should I order for corporate catering?</h3>
+<p>The quantity depends on the number of guests, the length of the event and the menu. Share your guest count and food preferences with Chopras Indian Restaurant, and the team advises on quantities for starters, main courses, rice, breads and desserts.</p>
+
+<h3>Can Indian catering be arranged for a company event in another Dutch city?</h3>
+<p>Chopras Indian Restaurant caters in Den Haag and nearby areas such as Rijswijk, Delft, Voorburg and Leidschendam. Catering elsewhere in the Netherlands can be arranged depending on the order size, event location and requirements, so contact the team with your details.</p>
+
+<h3>How far in advance should I book corporate catering?</h3>
+<p>For corporate events of 25 to 40 guests, contact Chopras Indian Restaurant at least 2 to 3 weeks ahead. Larger events, customised menus and dates around weekends and public holidays need more planning time.</p>
+
+<h3>How can I arrange vegetarian and halal food for a mixed corporate group?</h3>
+<p>Chopras Indian Restaurant offers halal-certified meat dishes alongside vegetarian, vegan and gluten-free options, so one buffet can serve a mixed group. Share all dietary requirements and allergies when you plan the menu.</p>
+
+<h2>Make Your Next Corporate Event Memorable with Chopras Indian Restaurant</h2>
+
+<p>Good food turns an ordinary office meeting into an occasion people remember. Whether you are planning a client meeting, a corporate dinner, an employee gathering or a business celebration, Indian catering is a delicious way to bring people together.</p>
+
+<p>Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag offers corporate catering, buffets and a private hall for 25 to 50 guests, with catering further afield depending on the order. <a href="https://chopras.nl/contact">Contact Chopras Indian Restaurant</a> to plan the menu for your next company event.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl">https://www.chopras.nl/</a></li>
+    <li>Catering: <a href="https://chopras.nl/catering">https://www.chopras.nl/catering</a></li>
+    <li>Call: +31 6 30645930</li>
+    <li>Email: info@chopras.nl</li>
+    <li>Address: Leyweg 986, 2545 GW Den Haag, Netherlands</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Tuesday to Sunday: 16:30 to 22:30<br/>Phone: +31 6 30645930</p>
+`,
+    contentNl: `
+<img src="/images/blog/21dec.jpg" alt="Indiase bedrijfscatering in Nederland door Chopras Indian Restaurant met een buffet voor een bedrijfsdiner" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>Een geslaagde zakelijke bijeenkomst draait om meer dan presentaties en overleg. Goed eten zorgt voor een prettige sfeer, houdt mensen scherp en laat klanten zich welkom voelen. Of u nu een vergadering, een teambijeenkomst, een klantenavond of een bedrijfsfeest organiseert, de juiste cateraar maakt de gelegenheid aangenamer.</p>
+
+<p>Indiaas eten past goed bij bedrijfscatering, omdat het veel smaken, vegetarische en niet-vegetarische gerechten en keuzes voor verschillende dieetwensen biedt. <a href="https://chopras.nl/nl">Chopras Indian Restaurant</a> in Den Haag verzorgt <a href="https://chopras.nl/nl/catering">Indiase catering</a> voor bedrijven die goed eten willen serveren tijdens zakelijke bijeenkomsten in Nederland.</p>
+
+<h2>Waarom Indiase Catering voor Vergaderingen?</h2>
+
+<p>Bij vergaderingen en bedrijfsevenementen komen vaak mensen met verschillende eetwensen samen, en met de Indiase keuken stelt u makkelijker één menu samen dat voor iedereen werkt:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Variatie:</strong> Indiase voorgerechten, curry's, rijst, brood en desserts in één aanbod.</li>
+    <li><strong>Vegetarische keuzes:</strong> paneer, dal en groentegerechten.</li>
+    <li><strong>Veganistische opties:</strong> plantaardige gerechten van het <a href="https://chopras.nl/nl/vegan-menu">veganistische menu</a>, afgestemd op uw wensen.</li>
+    <li><strong>Halal eten:</strong> <a href="https://chopras.nl/nl/halal-menu">halal gecertificeerde gerechten</a> voor gasten die halal eten.</li>
+    <li><strong>Glutenvrije opties:</strong> gerechten van de <a href="https://chopras.nl/nl/gluten-free-menu">glutenvrije kaart</a>, af te spreken bij het plannen van de catering.</li>
+    <li><strong>Geschikt voor veel evenementen:</strong> vergaderingen, kantoorfeesten, conferenties en teamfeesten.</li>
+</ul>
+
+<p>Met een goed samengesteld Indiaas buffet proeven collega's en gasten verschillende smaken terwijl ze samen tijd doorbrengen.</p>
+
+<h2>Indiase Bedrijfscatering door Chopras Indian Restaurant</h2>
+
+<p>Zoekt u Indiase catering voor vergaderingen en bedrijfsevenementen in Nederland? Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag verzorgt catering voor veel soorten zakelijke gelegenheden:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Vergaderingen en directieoverleg</li>
+    <li>Zakelijke diners en netwerkevenementen</li>
+    <li>Bedankavonden voor medewerkers</li>
+    <li>Bedrijfsjubilea en vieringen</li>
+    <li>Teambuilding</li>
+    <li>Conferenties en vakbijeenkomsten</li>
+    <li>Klantbijeenkomsten en zakelijke recepties</li>
+    <li>Feestelijke kantoorvieringen</li>
+</ul>
+
+<p>Of u nu een eenvoudige selectie gerechten of een compleet <a href="https://chopras.nl/nl/indian-buffet-den-haag">Indiaas buffet</a> wilt, het team helpt u gerechten te kiezen die bij uw evenement passen. Lees meer over <a href="https://chopras.nl/nl/corporate-events-den-haag">bedrijfsevenementen in Den Haag</a>.</p>
+
+<h2>Populaire Indiase Gerechten voor Bedrijfscatering</h2>
+
+<p>Het menu van Chopras Indian Restaurant omvat traditionele voorgerechten, tandoori specialiteiten, curry's, biryani en vers gebakken brood, zodat er voor elke smaak iets is.</p>
+
+<h3>Indiase Voorgerechten</h3>
+<p>Veg Samosa Chaat, Dahi Puri, Masala Papad, Onion Bhaji, Chicken Soup en Veg Manchow Soup.</p>
+
+<h3>Tandoori en Grill Specialiteiten</h3>
+<p>Malai Soya Chaap, Achari Soya Chaap, Chicken Lasooni Tikka, Chicken Hariyali Tikka, Lamb Seekh Kebab en Tandoori Prawn of Fish. Bekijk de volledige <a href="https://chopras.nl/nl/tandoori-den-haag">tandoori selectie</a>.</p>
+
+<h3>Vegetarische Hoofdgerechten</h3>
+<p>Rajma Raseela, Aloo Gobi, Bhindi Masala, Baingan Bharta, Malai Kofta en Handi Paneer.</p>
+
+<h3>Niet-Vegetarische Hoofdgerechten</h3>
+<p>Chicken Handi, Chicken Methi Malai, Mutton Korma, Mutton Handi, Rara Gosht en Keema Saag.</p>
+
+<h3>Indo-Chinese Specialiteiten</h3>
+<p>Chicken Spring Roll, Chilli Chicken, Veg Spring Roll, Chilli Paneer en Veg Noodles van het <a href="https://chopras.nl/nl/indo-chinese-restaurant-den-haag">Indo-Chinese menu</a>.</p>
+
+<h3>Biryani en Rijst</h3>
+<p>Prawn Biryani, Lamb Biryani, Veg Biryani, Jeera Rice en Veg Fried Rice. Lees meer over onze <a href="https://chopras.nl/nl/biryani-den-haag">biryani in Den Haag</a>.</p>
+
+<h3>Indiaas Brood</h3>
+<p>Pudina Paratha, Missi Roti, Lachha Paratha, Onion Tandoori Roti, Garlic Roti, Paneer Paratha en Cheese Naan, allemaal onderdeel van de <a href="https://chopras.nl/nl/naan-den-haag">naan en broodselectie</a>.</p>
+
+<h3>Desserts en Dranken</h3>
+<p>Moong Dal Halwa, Saffron Kheer, Gulab Jamun, Rasmalai en Kulfi in de smaken pistache, malai, mango en kokos, met Mango Lassi, Sweet Lassi, Salted Lassi, Masala Tea, Jal Jeera, Masala Soda, Masala Coke en Shikanji als drankjes.</p>
+
+<h2>Indiaas Buffet voor Bedrijfsevenementen</h2>
+
+<p>Een buffet is de makkelijkste manier om een groep te laten eten tijdens een zakelijk evenement. In plaats van losse maaltijden te regelen, kiest iedereen zelf de gerechten die hij lekker vindt. Een Indiaas bedrijfsbuffet kan bestaan uit:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Vegetarische en niet-vegetarische voorgerechten</li>
+    <li>Verschillende Indiase curry's</li>
+    <li>Rijst en vers gebakken brood</li>
+    <li>Vegetarische en veganistische keuzes</li>
+    <li>Halal gecertificeerde vleesgerechten</li>
+    <li>Glutenvrije opties</li>
+</ul>
+
+<p>Elk bedrijfsevenement is anders, dus het menu en de afspraken worden afgestemd op het aantal gasten, de locatie en het budget. De catering kan inclusief professioneel personeel voor opbouw, bediening en afbouw.</p>
+
+<h2>Privé Feestzaal voor Kleinere Bedrijfsbijeenkomsten</h2>
+
+<p>Niet elk zakelijk evenement vraagt om catering op locatie. Soms heeft een teamdiner of klantenavond gewoon een prettige ruimte en goed eten nodig. De <a href="https://chopras.nl/nl/feestzaal-den-haag">privé feestzaal</a> van Chopras Indian Restaurant biedt plaats aan 25 tot 50 gasten, geschikt voor kleine zakelijke bijeenkomsten, teamdiners en besloten feesten. Lees ook onze gids over <a href="https://chopras.nl/nl/blog/corporate-party-venues-den-haag">locaties voor bedrijfsfeesten in Den Haag</a>.</p>
+
+<h2>Bedrijfscatering in Heel Nederland</h2>
+
+<p>Zoekt u Indiase bedrijfscatering buiten Den Haag? Chopras Indian Restaurant bedient bedrijven in heel Den Haag, van het centrum en Scheveningen tot Escamp en Wateringse Veld, en in Rijswijk, Voorburg, Leidschendam, Nootdorp en Delft.</p>
+
+<p>Voor grotere zakelijke bestellingen is catering elders in Nederland mogelijk, afhankelijk van de locatie, het aantal gasten, het menu en de totale bestelling. Geef uw gegevens door aan het team om de beschikbaarheid te controleren. Bedrijven elders in het land kunnen ook meer lezen over ons <a href="https://chopras.nl/nl/halal-indian-restaurant-netherlands">halal Indiaas eten in Nederland</a>.</p>
+
+<h2>Veelgestelde Vragen over Indiase Bedrijfscatering</h2>
+
+<h3>Wat is het beste eten voor een vergadering op kantoor in Nederland?</h3>
+<p>Een Indiaas buffet met biryani, paneergerechten, kipcurry's, dal, rijst en naan werkt goed bij vergaderingen, omdat het vegetarische, veganistische, glutenvrije en halal gasten in één aanbod bedient. Chopras Indian Restaurant in Den Haag verzorgt catering voor vergaderingen, teamevenementen en bedrijfsbijeenkomsten.</p>
+
+<h3>Hoeveel eten moet ik bestellen voor bedrijfscatering?</h3>
+<p>De hoeveelheid hangt af van het aantal gasten, de duur van het evenement en het menu. Geef het aantal gasten en uw voorkeuren door aan Chopras Indian Restaurant, en het team adviseert over de hoeveelheden voorgerechten, hoofdgerechten, rijst, brood en desserts.</p>
+
+<h3>Kan Indiase catering ook in een andere Nederlandse stad worden geregeld?</h3>
+<p>Chopras Indian Restaurant verzorgt catering in Den Haag en omgeving, zoals Rijswijk, Delft, Voorburg en Leidschendam. Catering elders in Nederland is mogelijk afhankelijk van de omvang van de bestelling, de locatie en de wensen. Neem contact op met het team met uw gegevens.</p>
+
+<h3>Hoe ver van tevoren moet ik bedrijfscatering boeken?</h3>
+<p>Neem voor bedrijfsevenementen van 25 tot 40 gasten ten minste 2 tot 3 weken van tevoren contact op met Chopras Indian Restaurant. Grotere evenementen, menu's op maat en data rond weekenden en feestdagen vragen meer voorbereidingstijd.</p>
+
+<h3>Hoe regel ik vegetarisch en halal eten voor een gemengde groep?</h3>
+<p>Chopras Indian Restaurant biedt halal gecertificeerde vleesgerechten naast vegetarische, veganistische en glutenvrije opties, zodat één buffet een gemengde groep kan bedienen. Geef alle dieetwensen en allergieën door bij het samenstellen van het menu.</p>
+
+<h2>Maak uw Volgende Bedrijfsevenement Bijzonder met Chopras Indian Restaurant</h2>
+
+<p>Goed eten maakt van een gewone vergadering een gelegenheid die mensen onthouden. Of u nu een klantbijeenkomst, een zakelijk diner, een personeelsbijeenkomst of een bedrijfsfeest plant, Indiase catering brengt mensen op een smakelijke manier samen.</p>
+
+<p>Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag biedt bedrijfscatering, buffetten en een privé feestzaal voor 25 tot 50 gasten, met catering verder weg afhankelijk van de bestelling. <a href="https://chopras.nl/nl/contact">Neem contact op met Chopras Indian Restaurant</a> om het menu voor uw volgende bedrijfsevenement te plannen.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl/nl">https://www.chopras.nl/</a></li>
+    <li>Catering: <a href="https://chopras.nl/nl/catering">https://www.chopras.nl/nl/catering</a></li>
+    <li>Telefoon: +31 6 30645930</li>
+    <li>E-mail: info@chopras.nl</li>
+    <li>Adres: Leyweg 986, 2545 GW Den Haag, Nederland</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Dinsdag tot en met zondag: 16:30 tot 22:30<br/>Telefoon: +31 6 30645930</p>
+`
+  },
+  {
     slug: "corporate-party-venues-den-haag",
     title: "Venues for Corporate Parties and Dinner in Den Haag: Find the Right Place for Your Business Event",
     metaTitle: "Corporate Party Venues in Den Haag | Chopras Indian Restaurant",
