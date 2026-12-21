@@ -73,7 +73,7 @@ export const blogPosts: BlogPost[] = ([
       }
     ],
     content: `
-<img src="/images/blog/21dec.jpg" alt="Indian corporate catering in the Netherlands by Chopras Indian Restaurant with a buffet for a company dinner" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+<img src="/images/blog/21dec.jpg" alt="Indian corporate catering in the Netherlands by Chopras Indian Restaurant with butter chicken, biryani, palak paneer, naan and samosas" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
 
 <p>A successful business meeting is about more than presentations and discussions. Good food creates a comfortable atmosphere, keeps people energised and makes clients feel welcome. Whether you are organising an office meeting, a team gathering, a client evening or a business celebration, the right caterer makes the occasion more enjoyable.</p>
 
@@ -198,7 +198,7 @@ export const blogPosts: BlogPost[] = ([
 <p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Tuesday to Sunday: 16:30 to 22:30<br/>Phone: +31 6 30645930</p>
 `,
     contentNl: `
-<img src="/images/blog/21dec.jpg" alt="Indiase bedrijfscatering in Nederland door Chopras Indian Restaurant met een buffet voor een bedrijfsdiner" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+<img src="/images/blog/21dec.jpg" alt="Indiase bedrijfscatering in Nederland door Chopras Indian Restaurant met butter chicken, biryani, palak paneer, naan en samosa's" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
 
 <p>Een geslaagde zakelijke bijeenkomst draait om meer dan presentaties en overleg. Goed eten zorgt voor een prettige sfeer, houdt mensen scherp en laat klanten zich welkom voelen. Of u nu een vergadering, een teambijeenkomst, een klantenavond of een bedrijfsfeest organiseert, de juiste cateraar maakt de gelegenheid aangenamer.</p>
 
