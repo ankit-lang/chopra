@@ -8,6 +8,8 @@ import { useCartStore } from '@/store/cartStore'
 import type { Locale } from '@/lib/useTranslations'
 import { checkOpeningStatus, getAvailableDeliveryTimes, getAvailablePickupTimes, type OpeningStatus } from '@/lib/openingHours'
 import { ORDERING } from '@/lib/ordering'
+import { useChristmasCartGuard } from '@/hooks/useChristmasCartGuard'
+import { isChristmasMenuActive } from '@/lib/christmas-menu'
 
 function formatPrice(price: number): string {
   return price % 1 === 0 ? `€${price}` : `€${price.toFixed(2)}`
@@ -21,6 +23,8 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
 
   const totalPrice = getTotalPrice()
   const base = locale === 'nl' ? '/nl' : ''
+  // 24 to 26 December: only Christmas menu items can be ordered
+  const removedByChristmasGuard = useChristmasCartGuard()
   const [openingStatus, setOpeningStatus] = useState<OpeningStatus>(() => checkOpeningStatus())
 
   useEffect(() => {
@@ -93,6 +97,17 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
 
         {/* Cart items */}
         <div className="flex-1 overflow-y-auto px-6 py-4 space-y-4">
+          {removedByChristmasGuard > 0 && (
+            <p className="rounded-xl border border-[#D4AF37]/40 bg-[#FFFAF5] px-4 py-3 text-xs text-[#1A1A1A]/80">
+              {isChristmasMenuActive()
+                ? (locale === 'nl'
+                  ? 'Van 24 tot en met 26 december kunt u alleen bestellen van ons kerstmenu. Eerdere gerechten zijn uit uw winkelmand verwijderd.'
+                  : 'From 24 to 26 December you can only order from our Christmas menu. Earlier items were removed from your cart.')
+                : (locale === 'nl'
+                  ? 'Het kerstmenu is niet meer beschikbaar. Kerstgerechten zijn uit uw winkelmand verwijderd.'
+                  : 'The Christmas menu is no longer available. Christmas items were removed from your cart.')}
+            </p>
+          )}
           {items.length === 0 ? (
             <div className="flex flex-col items-center justify-center h-full py-16">
               <ShoppingBag className="w-16 h-16 text-[#1A1A1A]/20" />

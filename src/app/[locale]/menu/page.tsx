@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Info } from 'lucide-react'
 import JsonLd from '@/components/seo/JsonLd'
-import MenuPageClient from '@/components/sections/MenuPageClient'
+import MenuWithChristmas from '@/components/sections/MenuWithChristmas'
 import MenuLegend from '@/components/sections/MenuLegend'
 import MenuHeroSection from '@/components/sections/MenuHeroSection'
 import MarqueeBanner from '@/components/sections/MarqueeBanner'
@@ -194,8 +194,8 @@ export default function LocaleMenuPage({ params }: Props) {
       {/* Promo banner above the menu */}
       <PromoBanner placement="menu" locale={locale} />
 
-      {/* INTERACTIVE MENU */}
-      <MenuPageClient />
+      {/* INTERACTIVE MENU (Christmas menu only on 24 to 26 December, see src/lib/christmas-menu.ts) */}
+      <MenuWithChristmas locale={locale} />
 
       {/* SEO COPY — MENU OVERVIEW */}
       <section className="bg-[#F7F8FC] py-16 md:py-24 px-6 md:px-16">

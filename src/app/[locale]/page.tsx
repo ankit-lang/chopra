@@ -542,7 +542,7 @@ export default function LocaleHomePage({ params }: Props) {
                 </p>
               ) : (
                 <p className="font-body text-[#1A1A1A]/80 text-lg leading-relaxed font-normal">
-                  Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag, is one of the strongest-rated Indian restaurants in Den Haag and The Hague, with 4.9 stars from over 1,100 verified Google reviews, 8.7 on TheFork, and an Excellent rating on Tripadvisor. Founded by Arun Chopra in 2023, Chopras serves authentic North Indian cuisine including{' '}
+                  Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag, is one of the strongest-rated Indian restaurants in Den Haag and The Hague, with 4.9 stars from 1500+ verified Google reviews, 8.7 on TheFork, and an Excellent rating on Tripadvisor. Founded by Arun Chopra in 2023, Chopras serves authentic North Indian cuisine including{' '}
                   <Link href={`${base}/biryani-den-haag`} className=" hover:text-[#0000B3] transition-colors">biryani</Link>,{' '}
                   <Link href={`${base}/butter-chicken-den-haag`} className=" hover:text-[#0000B3] transition-colors">butter chicken</Link>,{' '}
                   <Link href={`${base}/tandoori-den-haag`} className=" hover:text-[#0000B3] transition-colors">tandoori dishes</Link>,{' '}

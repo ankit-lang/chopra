@@ -6,6 +6,7 @@ import { useRouter } from 'next/navigation'
 import { MapPin, Banknote, ShieldCheck, Check, Clock } from 'lucide-react'
 import { useCartStore } from '@/store/cartStore'
 import { ORDERING } from '@/lib/ordering'
+import { useChristmasCartGuard } from '@/hooks/useChristmasCartGuard'
 import type { Locale } from '@/lib/useTranslations'
 import { checkOpeningStatus, getAvailablePickupTimes, getAvailableDeliveryTimes, ALL_PICKUP_TIMES, ALL_DELIVERY_TIMES, type OpeningStatus } from '@/lib/openingHours'
 
@@ -19,6 +20,8 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
   const { items, clearCart, getTotalPrice, orderMode, setOrderMode } = useCartStore()
   const cartTotal = getTotalPrice()
   const base = locale === 'nl' ? '/nl' : ''
+  // 24 to 26 December: drop regular items saved earlier, so only Christmas prices are ordered
+  useChristmasCartGuard()
 
   const [orderType, setOrderType] = useState<'pickup' | 'delivery'>('pickup')
   const deliveryFee = orderType === 'delivery' ? 5 : 0
