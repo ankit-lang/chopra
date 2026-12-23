@@ -76,7 +76,7 @@ const faqsEn = [
   },
   {
     question: 'Can I book Chopras Indian Restaurant for a private event or catering in Den Haag?',
-    answer: 'Yes. Chopras Indian Restaurant offers a private event space at Leyweg 986 Den Haag for between 25 and 80 guests, with full Indian catering included. The team handles weddings, birthday celebrations, and corporate dinners. Send an enquiry via the contact form on this page or call +31 6 30645930 to discuss your requirements.',
+    answer: 'Yes. Chopras Indian Restaurant offers a private event space at Leyweg 986 Den Haag for between 25 to 50 guests, with full Indian catering included. The team handles weddings, birthday celebrations, and corporate dinners. Send an enquiry via the contact form on this page or call +31 6 30645930 to discuss your requirements.',
   },
 ]
 

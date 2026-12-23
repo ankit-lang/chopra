@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? 'Indiaas Restaurant bij Leidschendam | Chopras Indian Restaurant'
     : 'Indian Restaurant Near Leidschendam | Chopras Indian Restaurant'
   const description = isNl
-    ? 'Zoekt u een Indiaas restaurant bij Leidschendam? Chopras op Leyweg 986 in Den Haag ligt op slechts 12-15 minuten. 143 authentieke halal gerechten, tandoori kleioven, 4.9 sterren van 1400+ reviews. Reserveer online.'
-    : 'Searching for an Indian restaurant near Leidschendam? Chopras at Leyweg 986, Den Haag is just 12-15 minutes away. 143 authentic halal dishes, 400° tandoor clay oven, 4.9 stars from 1400+ reviews. Reserve a table.'
+    ? 'Zoekt u een Indiaas restaurant bij Leidschendam? Chopras op Leyweg 986 in Den Haag ligt op slechts 12-15 minuten. 144 authentieke halal gerechten, tandoori kleioven, 4.9 sterren van 1500+ reviews. Reserveer online.'
+    : 'Searching for an Indian restaurant near Leidschendam? Chopras at Leyweg 986, Den Haag is just 12-15 minutes away. 144 authentic halal dishes, 400° tandoor clay oven, 4.9 stars from 1500+ reviews. Reserve a table.'
 
   return {
     title,
@@ -116,8 +116,8 @@ export default function IndianRestaurantLeidschendamPage({ params }: Props) {
           </h1>
           <p className="font-body text-white/85 text-lg md:text-xl mt-6 mb-8 max-w-2xl mx-auto leading-relaxed">
             {isNl
-              ? 'Slechts 12-15 minuten rijden van Leidschendam. 143 Noord-Indiase gerechten bereid in 400° kleioven met dagelijks vers gemalen specerijen.'
-              : 'Just 12-15 minutes drive from Leidschendam. 143 North Indian dishes cooked in a 400° clay oven with daily freshly ground spices.'}
+              ? 'Slechts 12-15 minuten rijden van Leidschendam. 144 Noord-Indiase gerechten bereid in 400° kleioven met dagelijks vers gemalen specerijen.'
+              : 'Just 12-15 minutes drive from Leidschendam. 144 North Indian dishes cooked in a 400° clay oven with daily freshly ground spices.'}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

@@ -95,7 +95,7 @@ export default function WhySection({ locale = 'en' }: { locale?: Locale }) {
                 </p>
               </div>
               <div className="flex items-center gap-4 mt-10 relative z-10">
-                <span className="text-6xl font-heading font-bold text-transparent bg-clip-text btn-gradient tracking-tight">143</span>
+                <span className="text-6xl font-heading font-bold text-transparent bg-clip-text btn-gradient tracking-tight">144</span>
                 <span className="text-sm text-[#1B2B5E]/50 leading-snug font-body font-medium uppercase tracking-wider">Dishes crafted<br />fresh daily</span>
               </div>
             </div>

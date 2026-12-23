@@ -127,7 +127,7 @@ export default function StorySection({ locale = 'en' }: { locale?: Locale }) {
             </div>
             <div className="rounded-full bg-[#0000B3]/[0.08] p-1 ring-1 ring-white/20">
               <span className="block rounded-full bg-[#F7F8FC] text-[#1B2B5E] px-5 py-2 font-body text-xs uppercase tracking-wider shadow-[inset_0_1px_1px_rgba(255,255,255,0.9)]">
-                {locale === 'nl' ? '143 Gerechten · 12 Categorieën' : '143 Dishes · 12 Categories'}
+                {locale === 'nl' ? '144 Gerechten · 12 Categorieën' : '144 Dishes · 12 Categories'}
               </span>
             </div>
             <div className="rounded-full bg-[#0000B3]/[0.08] p-1 ring-1 ring-white/20">

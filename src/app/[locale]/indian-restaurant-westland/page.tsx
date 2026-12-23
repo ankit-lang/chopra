@@ -9,7 +9,7 @@ import { getTranslations, type Locale } from '@/lib/useTranslations'
 const faqsEn = [
   {
     question: 'Is there an Indian restaurant near Westland?',
-    answer: 'Chopras Indian Restaurant at Leyweg 986, Den Haag is 20 minutes from Westland via the N211. There is no comparable Indian restaurant within the Westland municipality itself. Chopras serves 143 halal-certified dishes, holds a 4.9-star rating from 1400+ verified Google reviews, and grinds its spices fresh every morning. Open Tuesday to Sunday from 16:30 to 22:30.',
+    answer: 'Chopras Indian Restaurant at Leyweg 986, Den Haag is 20 minutes from Westland via the N211. There is no comparable Indian restaurant within the Westland municipality itself. Chopras serves 144 halal-certified dishes, holds a 4.9-star rating from 1500+ verified Google reviews, and grinds its spices fresh every morning. Open Tuesday to Sunday from 16:30 to 22:30.',
   },
   {
     question: 'How do I get from Westland to Chopras Indian Restaurant?',
@@ -17,7 +17,7 @@ const faqsEn = [
   },
   {
     question: 'Is Chopras Indian Restaurant halal certified?',
-    answer: 'Yes. Chopras Indian Restaurant is fully halal certified. Every meat supplier is halal certified and every dish on the 143-dish menu is halal. There is no non-halal meat anywhere on the premises, which means no cross-contamination risk. Westland families who require confirmed halal food can order anything on the menu with full confidence.',
+    answer: 'Yes. Chopras Indian Restaurant is fully halal certified. Every meat supplier is halal certified and every dish on the 144-dish menu is halal. There is no non-halal meat anywhere on the premises, which means no cross-contamination risk. Westland families who require confirmed halal food can order anything on the menu with full confidence.',
   },
   {
     question: 'Can Chopras cater for a group or event from Westland?',
@@ -32,7 +32,7 @@ const faqsEn = [
 const faqsNl = [
   {
     question: 'Is er een Indiaas restaurant bij Westland?',
-    answer: 'Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van Westland via de N211. Er is geen vergelijkbaar Indiaas restaurant binnen de gemeente Westland zelf. Chopras serveert 143 halal-gecertificeerde gerechten, heeft een 4,9-sterrenbeoordeling van meer dan 1100 geverifieerde Google-reviews en maalt elke ochtend kruiden vers. Open van dinsdag tot en met zondag van 16:30 tot 22:30.',
+    answer: 'Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van Westland via de N211. Er is geen vergelijkbaar Indiaas restaurant binnen de gemeente Westland zelf. Chopras serveert 144 halal-gecertificeerde gerechten, heeft een 4,9-sterrenbeoordeling van meer dan 1100 geverifieerde Google-reviews en maalt elke ochtend kruiden vers. Open van dinsdag tot en met zondag van 16:30 tot 22:30.',
   },
   {
     question: 'Hoe kom ik van Westland naar Chopras Indian Restaurant?',
@@ -40,7 +40,7 @@ const faqsNl = [
   },
   {
     question: 'Is Chopras Indian Restaurant halal gecertificeerd?',
-    answer: 'Ja. Chopras Indian Restaurant is volledig halal gecertificeerd. Elke vleesleverancier is halal gecertificeerd en elk gerecht op het menu van 143 gerechten is halal. Er is nergens op de locatie niet-halaals vlees aanwezig, wat betekent dat er geen risico op kruisbesmetting is. Westlandse families die bevestigd halal voedsel vereisen, kunnen alles op het menu met volledig vertrouwen bestellen.',
+    answer: 'Ja. Chopras Indian Restaurant is volledig halal gecertificeerd. Elke vleesleverancier is halal gecertificeerd en elk gerecht op het menu van 144 gerechten is halal. Er is nergens op de locatie niet-halaals vlees aanwezig, wat betekent dat er geen risico op kruisbesmetting is. Westlandse families die bevestigd halal voedsel vereisen, kunnen alles op het menu met volledig vertrouwen bestellen.',
   },
   {
     question: 'Verzorgt Chopras catering voor een groep of evenement uit Westland?',
@@ -174,13 +174,13 @@ export default function IndianRestaurantWestlandPage({ params }: Props) {
             <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
               Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van Westland via de N211.
               Er is geen vergelijkbaar Indiaas restaurant binnen de gemeente Westland zelf.
-              Chopras serveert 143{' '}
+              Chopras serveert 144{' '}
               <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 halal-gecertificeerde gerechten
               </Link>{' '}
               uit een keuken die elke ochtend kruiden vers maalt. Bekijk het{' '}
               <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
-                volledige menu van 143 gerechten
+                volledige menu van 144 gerechten
               </Link>.{' '}
               Beoordeeld met 4,9 sterren door meer dan 1100 geverifieerde gasten op Google.
               Open dinsdag tot en met zondag van 16:30 tot 22:30.
@@ -189,15 +189,15 @@ export default function IndianRestaurantWestlandPage({ params }: Props) {
             <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
               Chopras Indian Restaurant at Leyweg 986, Den Haag is 20 minutes from Westland via the N211.
               There is no comparable Indian restaurant within the Westland municipality itself.
-              Chopras serves 143{' '}
+              Chopras serves 144{' '}
               <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 halal-certified dishes
               </Link>{' '}
               from a kitchen that grinds its spices fresh each morning. View the{' '}
               <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
-                full 143-dish menu
+                full 144-dish menu
               </Link>.{' '}
-              Rated 4.9 stars by 1400+ verified guests on Google.
+              Rated 4.9 stars by 1500+ verified guests on Google.
               Open Tuesday to Sunday from 16:30 to 22:30.
             </p>
           )}
@@ -272,7 +272,7 @@ export default function IndianRestaurantWestlandPage({ params }: Props) {
                 Geen conventionele oven kan dit repliceren. Elk tandoor-gerecht bij Chopras wordt bereid op de temperatuur waarvoor het is ontworpen.
               </p>
               <p className="font-body text-white/85 text-lg leading-relaxed">
-                <strong className="text-white">Volledige halalcertificering, niet selectief.</strong> Halal bij Chopras is geen menu-optie. Het is de gehele keuken. Elke vleesleverancier, elk gerecht, elk bereidingsoppervlak. Er is geen risico op kruisbesmetting omdat er nergens op de locatie niet-halaals vlees aanwezig is. Families uit Westland die bevestigd halal voedsel vereisen, kunnen het volledige menu van 143 gerechten zonder voorbehoud bestellen.
+                <strong className="text-white">Volledige halalcertificering, niet selectief.</strong> Halal bij Chopras is geen menu-optie. Het is de gehele keuken. Elke vleesleverancier, elk gerecht, elk bereidingsoppervlak. Er is geen risico op kruisbesmetting omdat er nergens op de locatie niet-halaals vlees aanwezig is. Families uit Westland die bevestigd halal voedsel vereisen, kunnen het volledige menu van 144 gerechten zonder voorbehoud bestellen.
               </p>
               <p className="font-body text-white/85 text-lg leading-relaxed">
                 <strong className="text-white">4,9 sterren van meer dan 1100 gasten.</strong> Geen enkel ander Indiaas restaurant in Den Haag heeft zowel de beoordeling als het volume aan beoordelingen dat Chopras heeft. Een hoge beoordeling met weinig reviews is onbetrouwbaar. Meer dan 1100 gasten over meerdere maanden is een gegeven dat moeilijk te fabriceren en nog moeilijker te handhaven is.
@@ -298,10 +298,10 @@ export default function IndianRestaurantWestlandPage({ params }: Props) {
                 No conventional oven replicates it. Every tandoori dish at Chopras is cooked at the temperature it was designed for.
               </p>
               <p className="font-body text-white/85 text-lg leading-relaxed">
-                <strong className="text-white">Full halal certification, not selective.</strong> Halal at Chopras is not a menu option. It is the entire kitchen. Every meat supplier, every dish, every preparation surface. There is no cross-contamination risk because there is no non-halal meat anywhere on the premises. Westland families who require confirmed halal food can order the full 143-dish menu without reservation.
+                <strong className="text-white">Full halal certification, not selective.</strong> Halal at Chopras is not a menu option. It is the entire kitchen. Every meat supplier, every dish, every preparation surface. There is no cross-contamination risk because there is no non-halal meat anywhere on the premises. Westland families who require confirmed halal food can order the full 144-dish menu without reservation.
               </p>
               <p className="font-body text-white/85 text-lg leading-relaxed">
-                <strong className="text-white">4.9 stars from 1400+ guests.</strong> Few Indian restaurants in Den Haag show both a strong rating and this review volume. A high rating with few reviews is unreliable. 1400+ guests over multiple months is a data point that is difficult to fabricate and even harder to maintain.
+                <strong className="text-white">4.9 stars from 1500+ guests.</strong> Few Indian restaurants in Den Haag show both a strong rating and this review volume. A high rating with few reviews is unreliable. 1500+ guests over multiple months is a data point that is difficult to fabricate and even harder to maintain.
               </p>
             </div>
           )}

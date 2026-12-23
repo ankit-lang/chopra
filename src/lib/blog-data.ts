@@ -1387,7 +1387,7 @@ export const blogPosts: BlogPost[] = ([
     <li>Vegetarian, vegan and gluten-free options</li>
     <li>Buffet and plated dinner arrangements</li>
     <li>Professional serving staff</li>
-    <li>A 4.9-star Google rating from 1400+ reviews</li>
+    <li>A 4.9-star Google rating from 1500+ reviews</li>
 </ul>
 
 <p>Whether you are organising a traditional Indian wedding or a multicultural family celebration, the team can help plan a menu that suits your event.</p>
@@ -2139,7 +2139,7 @@ export const blogPosts: BlogPost[] = ([
     <li><a href="https://chopras.nl/vegetarian-menu">Vegetarian</a> and <a href="https://chopras.nl/vegan-menu">vegan</a> food options.</li>
     <li>Customised menus for private celebrations.</li>
     <li>Buffet and plated dinner arrangements.</li>
-    <li>A 4.9-star Google rating from 1400+ reviews.</li>
+    <li>A 4.9-star Google rating from 1500+ reviews.</li>
 </ul>
 
 <p>Whether you are organising a family dinner or a private gathering with friends, Chopras can help you plan the food around your celebration.</p>
@@ -2334,7 +2334,7 @@ export const blogPosts: BlogPost[] = ([
     <li><a href="https://chopras.nl/nl/vegetarian-menu">Vegetarische</a> en <a href="https://chopras.nl/nl/vegan-menu">veganistische</a> opties.</li>
     <li>Menu's op maat voor privévieringen.</li>
     <li>Buffet en geserveerd diner.</li>
-    <li>Een Google-beoordeling van 4.9 sterren op basis van 1400+ reviews.</li>
+    <li>Een Google-beoordeling van 4.9 sterren op basis van 1500+ reviews.</li>
 </ul>
 
 <p>Of u nu een familiediner of een privébijeenkomst met vrienden organiseert, Chopras helpt u het eten rond uw viering te plannen.</p>
@@ -11072,7 +11072,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <p>A great Indian restaurant should offer more than a long menu. Diners want authentic flavours, fresh ingredients, dietary choices and a comfortable experience.</p>
 
-<p>Chopras Indian Restaurant focuses on these fundamentals. Its <a href="https://chopras.nl/menu">menu</a> features 143+ Indian dishes across 13 categories, including North Indian curries, <a href="https://chopras.nl/biryani-den-haag">biryani</a>, <a href="https://chopras.nl/tandoori-den-haag">tandoori dishes</a>, <a href="https://chopras.nl/chaat-den-haag">Indian street food</a>, <a href="https://chopras.nl/naan-den-haag">naan</a>, <a href="https://chopras.nl/vegetarian-menu">vegetarian dishes</a>, <a href="https://chopras.nl/vegan-menu">vegan options</a> and Indo-Chinese favourites. The restaurant also states that its spices are sourced from India and ground fresh every morning.</p>
+<p>Chopras Indian Restaurant focuses on these fundamentals. Its <a href="https://chopras.nl/menu">menu</a> features 144+ Indian dishes across 13 categories, including North Indian curries, <a href="https://chopras.nl/biryani-den-haag">biryani</a>, <a href="https://chopras.nl/tandoori-den-haag">tandoori dishes</a>, <a href="https://chopras.nl/chaat-den-haag">Indian street food</a>, <a href="https://chopras.nl/naan-den-haag">naan</a>, <a href="https://chopras.nl/vegetarian-menu">vegetarian dishes</a>, <a href="https://chopras.nl/vegan-menu">vegan options</a> and Indo-Chinese favourites. The restaurant also states that its spices are sourced from India and ground fresh every morning.</p>
 
 <p>This combination makes Chopras Indian Restaurant a strong option for both people who already love Indian cuisine and guests discovering authentic Indian food for the first time.</p>
 
@@ -11134,7 +11134,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
   <li><strong>Vegetarian and Vegan Dishes</strong> – suitable for guests who prefer plant-based options</li>
 </ul>
 
-<p>Chopras Indian Restaurant menu currently lists 143 dishes across 13 categories, giving diners plenty of options for individual meals and group dining.</p>
+<p>Chopras Indian Restaurant menu currently lists 144 dishes across 13 categories, giving diners plenty of options for individual meals and group dining.</p>
 
 <h2>A Fully Halal Indian Restaurant in Den Haag</h2>
 
@@ -11314,7 +11314,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <p>Een geweldig Indiaas restaurant moet meer bieden dan een lange menukaart. Gasten willen authentieke smaken, verse ingrediënten, dieetopties en een comfortabele ervaring.</p>
 
-<p>Chopras Indian Restaurant richt zich op deze fundamenten. De <a href="https://chopras.nl/nl/menu">menukaart</a> bevat meer dan 143 Indiase gerechten verdeeld over 13 categorieën, waaronder Noord-Indiase curry's, <a href="https://chopras.nl/nl/biryani-den-haag">biryani</a>, <a href="https://chopras.nl/nl/tandoori-den-haag">tandoori gerechten</a>, <a href="https://chopras.nl/nl/chaat-den-haag">Indiase street food</a>, <a href="https://chopras.nl/nl/naan-den-haag">naan</a>, <a href="https://chopras.nl/nl/vegetarian-menu">vegetarische gerechten</a>, <a href="https://chopras.nl/nl/vegan-menu">veganistische opties</a> en Indo-Chinese favorieten. Het restaurant vermeldt ook dat de specerijen rechtstreeks uit India komen en elke ochtend vers worden gemalen.</p>
+<p>Chopras Indian Restaurant richt zich op deze fundamenten. De <a href="https://chopras.nl/nl/menu">menukaart</a> bevat meer dan 144 Indiase gerechten verdeeld over 13 categorieën, waaronder Noord-Indiase curry's, <a href="https://chopras.nl/nl/biryani-den-haag">biryani</a>, <a href="https://chopras.nl/nl/tandoori-den-haag">tandoori gerechten</a>, <a href="https://chopras.nl/nl/chaat-den-haag">Indiase street food</a>, <a href="https://chopras.nl/nl/naan-den-haag">naan</a>, <a href="https://chopras.nl/nl/vegetarian-menu">vegetarische gerechten</a>, <a href="https://chopras.nl/nl/vegan-menu">veganistische opties</a> en Indo-Chinese favorieten. Het restaurant vermeldt ook dat de specerijen rechtstreeks uit India komen en elke ochtend vers worden gemalen.</p>
 
 <p>Deze combinatie maakt Chopras Indian Restaurant een uitstekende optie voor zowel liefhebbers van de Indiase keuken als gasten die authentiek Indiaas eten voor het eerst ontdekken.</p>
 
@@ -11376,7 +11376,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
   <li><strong>Vegetarische en Veganistische Gerechten</strong> – geschikt voor gasten die de voorkeur geven aan plantaardige opties</li>
 </ul>
 
-<p>Het menu van Chopras Indian Restaurant telt momenteel 143 gerechten verdeeld over 13 categorieën, waardoor gasten ruim voldoende keuze hebben voor individuele maaltijden en groepsdiners.</p>
+<p>Het menu van Chopras Indian Restaurant telt momenteel 144 gerechten verdeeld over 13 categorieën, waardoor gasten ruim voldoende keuze hebben voor individuele maaltijden en groepsdiners.</p>
 
 <h2>Een Volledig Halal Indiaas Restaurant in Den Haag</h2>
 
@@ -11690,7 +11690,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
   <li>Indian desserts and beverages</li>
 </ul>
 
-<p>The restaurant says its menu contains 143+ dishes, giving groups plenty of options to choose from.</p>
+<p>The restaurant says its menu contains 144+ dishes, giving groups plenty of options to choose from.</p>
 
 <h2>The Perfect Indian Restaurant for Birthday Parties</h2>
 
@@ -11862,7 +11862,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
   <li>Indiase desserts en dranken</li>
 </ul>
 
-<p>Het restaurant vermeldt dat de menukaart meer dan 143 gerechten bevat, waardoor groepen ruim voldoende keuze hebben.</p>
+<p>Het restaurant vermeldt dat de menukaart meer dan 144 gerechten bevat, waardoor groepen ruim voldoende keuze hebben.</p>
 
 <h2>Het Perfecte Indiase Restaurant voor Verjaardagsfeesten</h2>
 
@@ -13030,7 +13030,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>One of the Most Extensive Indian Menus in Den Haag</h2>
 
-<p>Another reason for Chopras Indian Restaurant's popularity is choice. The restaurant offers approximately 143 dishes across multiple categories, making it one of the largest Indian menus available in The Hague.</p>
+<p>Another reason for Chopras Indian Restaurant's popularity is choice. The restaurant offers approximately 144 dishes across multiple categories, making it one of the largest Indian menus available in The Hague.</p>
 
 <p>Guests can choose from:</p>
 
@@ -13142,7 +13142,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>Een van de Meest Uitgebreide Indiase Menu's in Den Haag</h2>
 
-<p>Een andere reden voor de populariteit van Chopras Indian Restaurant is keuze. Het restaurant biedt ongeveer 143 gerechten in meerdere categorieën, waardoor het een van de grootste Indiase menu's in Den Haag heeft.</p>
+<p>Een andere reden voor de populariteit van Chopras Indian Restaurant is keuze. Het restaurant biedt ongeveer 144 gerechten in meerdere categorieën, waardoor het een van de grootste Indiase menu's in Den Haag heeft.</p>
 
 <p>Gasten kunnen kiezen uit:</p>
 
@@ -13652,7 +13652,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>What Chopras Indian Restaurant Does  -  The Numbers Behind the Rating</h2>
 
-<p>Chopras Indian Restaurant opened at Leyweg 986, Den Haag in 2023. Three years later, 4.9 stars from 1400+ verified Google reviews is the measurable result. Few Indian restaurants in Den Haag show this combination of rating and review volume. A high rating with a low review count can be maintained by a small number of enthusiastic regulars. 4.9 stars from 1400+ reviews represents something else entirely: consistency across hundreds of different guests, over multiple years, across different days and different dishes. The rating is confirmed on TheFork (8.7) and Tripadvisor (Excellent). Three independent platforms, three separate review populations, all converging on the same conclusion.</p>
+<p>Chopras Indian Restaurant opened at Leyweg 986, Den Haag in 2023. Three years later, 4.9 stars from 1500+ verified Google reviews is the measurable result. Few Indian restaurants in Den Haag show this combination of rating and review volume. A high rating with a low review count can be maintained by a small number of enthusiastic regulars. 4.9 stars from 1500+ reviews represents something else entirely: consistency across hundreds of different guests, over multiple years, across different days and different dishes. The rating is confirmed on TheFork (8.7) and Tripadvisor (Excellent). Three independent platforms, three separate review populations, all converging on the same conclusion.</p>
 
 <p>The spices at Chopras are sourced directly from India and ground in-house every morning before service. The tandoor clay oven reaches 400 degrees Celsius. The entire kitchen is <a href="https://chopras.nl/halal-food-den-haag">fully halal certified</a>  -  not selectively for certain dishes, but across every meat supplier and every item on the menu. There is no non-halal meat anywhere on the premises, which means no cross-contamination risk and no need for a guest to ask qualifying questions before ordering.</p>
 
@@ -13660,7 +13660,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>What to Order on Your First Visit</h2>
 
-<p>The menu at Chopras Indian Restaurant covers 143 dishes across 13 categories. For a first visit, four dishes show you exactly what this kitchen can do at its best.</p>
+<p>The menu at Chopras Indian Restaurant covers 144 dishes across 13 categories. For a first visit, four dishes show you exactly what this kitchen can do at its best.</p>
 
 <p><strong>Start with the Mixed Chaat Platter.</strong> Chaat is the street food of North India, and it is one of the most unforgiving tests of kitchen quality. There is nowhere to hide in a pani puri  -  the shells must be fresh, the mint-tamarind water sharp, the assembly timed correctly. The Mixed Chaat Platter brings together pani puri, samosa chaat, and papdi chaat in sharing portions. If the kitchen handles this right, it handles everything right. It is also the most social way to open any meal at Chopras.</p>
 
@@ -13672,7 +13672,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>What Makes the Best Indian Restaurant in Den Haag?</h2>
 
-<p>Chopras Indian Restaurant at Leyweg 986 in Den Haag holds 4.9 stars from 1400+ Google reviews  -  one of the strongest-rated Indian restaurants in the city. Open Tuesday to Sunday from 16:30 to 22:30, Chopras serves authentic North Indian food including <a href="https://chopras.nl/biryani-den-haag">saffron biryani</a>, tandoori dishes cooked at 400 degrees Celsius, street food chaat, and Indo Chinese cuisine. Fully halal certified. Spices are sourced directly from India and ground in-house daily. The restaurant serves Den Haag, Rijswijk, Delft, and Zoetermeer. Reserve a table at <a href="https://chopras.nl/contact">chopras.nl/contact</a>.</p>
+<p>Chopras Indian Restaurant at Leyweg 986 in Den Haag holds 4.9 stars from 1500+ Google reviews  -  one of the strongest-rated Indian restaurants in the city. Open Tuesday to Sunday from 16:30 to 22:30, Chopras serves authentic North Indian food including <a href="https://chopras.nl/biryani-den-haag">saffron biryani</a>, tandoori dishes cooked at 400 degrees Celsius, street food chaat, and Indo Chinese cuisine. Fully halal certified. Spices are sourced directly from India and ground in-house daily. The restaurant serves Den Haag, Rijswijk, Delft, and Zoetermeer. Reserve a table at <a href="https://chopras.nl/contact">chopras.nl/contact</a>.</p>
 
 <h2>Who This Restaurant Is For</h2>
 
@@ -13683,7 +13683,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 <h2>Frequently Asked Questions</h2>
 
 <h3>What is the best Indian restaurant in Den Haag?</h3>
-<p>Chopras Indian Restaurant at Leyweg 986, Den Haag holds 4.9 stars from 1400+ Google reviews  -  one of the strongest-rated Indian restaurants in the city by both score and review volume. The kitchen grinds spices daily from whole spices sourced directly from India, operates a 400-degree clay tandoor oven, and is fully halal certified across the entire menu. Open Tuesday to Sunday from 16:30 to 22:30.</p>
+<p>Chopras Indian Restaurant at Leyweg 986, Den Haag holds 4.9 stars from 1500+ Google reviews  -  one of the strongest-rated Indian restaurants in the city by both score and review volume. The kitchen grinds spices daily from whole spices sourced directly from India, operates a 400-degree clay tandoor oven, and is fully halal certified across the entire menu. Open Tuesday to Sunday from 16:30 to 22:30.</p>
 
 <h3>Is Chopras Indian Restaurant halal certified?</h3>
 <p>Yes. Chopras Indian Restaurant is fully halal certified across every meat dish and every supplier. The entire kitchen operates to halal standards  -  not selectively for specific menu items. There is no non-halal meat anywhere on the premises, which means no cross-contamination risk. Every meat supplier holds recognised halal certification. Guests can order any dish from the menu with complete confidence.</p>
@@ -13699,12 +13699,12 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>Visit the Best Indian Restaurant in Den Haag</h2>
 
-<p>A strong candidate for Indian restaurant searches in Den Haag is at Leyweg 986, 2545 GW Den Haag. Open Tuesday to Sunday from 16:30 to 22:30. You can <a href="https://chopras.nl/menu">view the full menu</a> before you visit, or reserve a table directly through the <a href="https://chopras.nl/contact">contact page</a>. For group bookings of 25 to 50 guests, the same contact page covers all event enquiries. The tandoor is fired every evening before service. The spices are ground fresh every morning. Come and find out why 1400+ guests in Den Haag gave this restaurant 4.9 stars.</p>
+<p>A strong candidate for Indian restaurant searches in Den Haag is at Leyweg 986, 2545 GW Den Haag. Open Tuesday to Sunday from 16:30 to 22:30. You can <a href="https://chopras.nl/menu">view the full menu</a> before you visit, or reserve a table directly through the <a href="https://chopras.nl/contact">contact page</a>. For group bookings of 25 to 50 guests, the same contact page covers all event enquiries. The tandoor is fired every evening before service. The spices are ground fresh every morning. Come and find out why 1500+ guests in Den Haag gave this restaurant 4.9 stars.</p>
 `,
     faqs: [
       {
         question: 'What is the best Indian restaurant in Den Haag?',
-        answer: 'Chopras Indian Restaurant at Leyweg 986, Den Haag holds 4.9 stars from 1400+ Google reviews - one of the strongest-rated Indian restaurants in the city by both score and review volume. The kitchen grinds spices daily from whole spices sourced directly from India, operates a 400-degree clay tandoor oven, and is fully halal certified across the entire menu. Open Tuesday to Sunday from 16:30 to 22:30.',
+        answer: 'Chopras Indian Restaurant at Leyweg 986, Den Haag holds 4.9 stars from 1500+ Google reviews - one of the strongest-rated Indian restaurants in the city by both score and review volume. The kitchen grinds spices daily from whole spices sourced directly from India, operates a 400-degree clay tandoor oven, and is fully halal certified across the entire menu. Open Tuesday to Sunday from 16:30 to 22:30.',
       },
       {
         question: 'Is Chopras Indian Restaurant halal certified?',
@@ -13777,11 +13777,11 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <p>The spices are sourced directly from India and ground fresh every morning before service. This matters for halal compliance beyond flavour alone. It means there are no European spice blends with unverified additive sourcing entering the kitchen. The supply chain is understood, traceable, and clean from origin to plate. When you order <a href="https://chopras.nl/butter-chicken-den-haag">Butter Chicken</a> or <a href="https://chopras.nl/mutton-rogan-josh-den-haag">Mutton Rogan Josh</a> at Chopras Indian Restaurant, the question of halal status does not need to be asked. It has already been answered by how the kitchen operates every day.</p>
 
-<p>4.9 stars from 1400+ Google reviews and an 8.7 rating on TheFork reflect a restaurant that has earned the trust of one of the most discerning dining communities in South Holland. The Muslim community in Den Haag, Rijswijk, Delft, and Zoetermeer is part of that community. They know the difference.</p>
+<p>4.9 stars from 1500+ Google reviews and an 8.7 rating on TheFork reflect a restaurant that has earned the trust of one of the most discerning dining communities in South Holland. The Muslim community in Den Haag, Rijswijk, Delft, and Zoetermeer is part of that community. They know the difference.</p>
 
 <h2>How do I Find a Genuinely Halal Indian Restaurant in Den Haag?</h2>
 
-<p>To find a genuinely halal Indian restaurant in Den Haag, ask three questions: are meat suppliers individually certified halal, is the entire kitchen free of non-halal proteins, and is alcohol absent from all preparation? Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag answers yes to all three. Fully halal certified since opening in 2023, rated 4.9 stars from 1400+ reviews, open Tuesday to Sunday from 16:30. The <a href="https://chopras.nl/halal-food-den-haag">complete halal menu</a> covers 143 dishes across biryani, tandoori, and curries.</p>
+<p>To find a genuinely halal Indian restaurant in Den Haag, ask three questions: are meat suppliers individually certified halal, is the entire kitchen free of non-halal proteins, and is alcohol absent from all preparation? Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag answers yes to all three. Fully halal certified since opening in 2023, rated 4.9 stars from 1500+ reviews, open Tuesday to Sunday from 16:30. The <a href="https://chopras.nl/halal-food-den-haag">complete halal menu</a> covers 144 dishes across biryani, tandoori, and curries.</p>
 
 <h2>What the Full Halal Menu Looks Like</h2>
 
@@ -14006,7 +14006,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>Where Can I Find Good Vegetarian Indian Food in Den Haag?</h2>
 
-<p>Good vegetarian Indian food in Den Haag is at Chopras Indian Restaurant, Leyweg 986, 2545 GW Den Haag, rated 4.9 stars from 1400+ Google reviews. The vegetarian section covers <a href="https://chopras.nl/dal-makhani-den-haag">dal makhani</a>, soya chaap, paneer dishes, chana masala, palak paneer, baingan bharta, and the full <a href="https://chopras.nl/chaat-den-haag">chaat</a> street food lineup. Vegan options are clearly labelled and available across multiple dishes. Spices are sourced from India and ground fresh each morning before service. Open Tuesday to Sunday, 16:30 to 22:30. Closed Monday.</p>
+<p>Good vegetarian Indian food in Den Haag is at Chopras Indian Restaurant, Leyweg 986, 2545 GW Den Haag, rated 4.9 stars from 1500+ Google reviews. The vegetarian section covers <a href="https://chopras.nl/dal-makhani-den-haag">dal makhani</a>, soya chaap, paneer dishes, chana masala, palak paneer, baingan bharta, and the full <a href="https://chopras.nl/chaat-den-haag">chaat</a> street food lineup. Vegan options are clearly labelled and available across multiple dishes. Spices are sourced from India and ground fresh each morning before service. Open Tuesday to Sunday, 16:30 to 22:30. Closed Monday.</p>
 
 <h2>Who the Vegetarian Menu Is For</h2>
 

@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? 'Indiaas Afhalen Den Haag | Vers & Snel Afhalen | Chopras'
     : 'Indian Takeaway Den Haag | Fresh & Fast Pickup | Chopras'
   const description = isNl
-    ? 'Zoekt u Indiaas eten om af te halen in Den Haag? Chopras Indian Restaurant op Leyweg 986 biedt 143 authentieke halal gerechten. Binnen 20-25 minuten vers bereid en warm verpakt. Bestel direct online.'
-    : 'Looking for Indian takeaway in Den Haag? Chopras Indian Restaurant at Leyweg 986 offers 143 authentic halal dishes freshly prepared and packed hot in 20-25 minutes. Order online for pickup.'
+    ? 'Zoekt u Indiaas eten om af te halen in Den Haag? Chopras Indian Restaurant op Leyweg 986 biedt 144 authentieke halal gerechten. Binnen 20-25 minuten vers bereid en warm verpakt. Bestel direct online.'
+    : 'Looking for Indian takeaway in Den Haag? Chopras Indian Restaurant at Leyweg 986 offers 144 authentic halal dishes freshly prepared and packed hot in 20-25 minutes. Order online for pickup.'
 
   return {
     title,
@@ -102,8 +102,8 @@ export default function IndianTakeawayPage({ params }: Props) {
           </h1>
           <p className="font-body text-white/85 text-lg md:text-xl mt-6 mb-8 max-w-2xl mx-auto leading-relaxed">
             {isNl
-              ? '143 authentieke halal gerechten vers bereid in 20-25 minuten. Afhalen bij Leyweg 986, Den Haag.'
-              : '143 authentic halal dishes cooked fresh in 20-25 minutes. Pickup at Leyweg 986, Den Haag.'}
+              ? '144 authentieke halal gerechten vers bereid in 20-25 minuten. Afhalen bij Leyweg 986, Den Haag.'
+              : '144 authentic halal dishes cooked fresh in 20-25 minutes. Pickup at Leyweg 986, Den Haag.'}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -127,8 +127,8 @@ export default function IndianTakeawayPage({ params }: Props) {
           <div className="space-y-6 font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
             <p>
               {isNl
-                ? 'Wilt u genieten van authentiek Indiaas eten bij u thuis of op kantoor? Chopras Indian Restaurant op Leyweg 986 in Den Haag biedt snelle afhaalservice voor al onze 143 halal gerechten.'
-                : 'Want to enjoy authentic Indian dining in the comfort of your home or office? Chopras Indian Restaurant at Leyweg 986, Den Haag offers quick takeaway pickup for all 143 halal dishes.'}
+                ? 'Wilt u genieten van authentiek Indiaas eten bij u thuis of op kantoor? Chopras Indian Restaurant op Leyweg 986 in Den Haag biedt snelle afhaalservice voor al onze 144 halal gerechten.'
+                : 'Want to enjoy authentic Indian dining in the comfort of your home or office? Chopras Indian Restaurant at Leyweg 986, Den Haag offers quick takeaway pickup for all 144 halal dishes.'}
             </p>
           </div>
         </div>

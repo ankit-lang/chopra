@@ -64,7 +64,7 @@ const faqsEn = [
   },
   {
     question: 'What Indian food does Chopras serve?',
-    answer: 'Chopras Indian Restaurant serves 143 dishes across 13 categories. The menu includes biryani, butter chicken, tandoori, dal makhani, mutton rogan josh, naan, chaat, pani puri, soya chaap and Indo Chinese dishes. Spices are sourced directly from India and ground fresh every morning. The tandoor clay oven reaches 400 degrees Celsius.',
+    answer: 'Chopras Indian Restaurant serves 144 dishes across 13 categories. The menu includes biryani, butter chicken, tandoori, dal makhani, mutton rogan josh, naan, chaat, pani puri, soya chaap and Indo Chinese dishes. Spices are sourced directly from India and ground fresh every morning. The tandoor clay oven reaches 400 degrees Celsius.',
   },
   {
     question: 'Can I order Indian food delivery near Den Haag Centraal?',
@@ -87,7 +87,7 @@ const faqsNl = [
   },
   {
     question: 'Welk Indiaas eten serveert Chopras?',
-    answer: 'Chopras Indian Restaurant serveert 143 gerechten verdeeld over 13 categorieen, waaronder biryani, butter chicken, tandoori, dal makhani, mutton rogan josh, naan, chaat, pani puri, soya chaap en Indo Chinese gerechten. Kruiden worden rechtstreeks uit India betrokken en elke ochtend vers gemalen. De tandoor kleioven bereikt 400 graden Celsius.',
+    answer: 'Chopras Indian Restaurant serveert 144 gerechten verdeeld over 13 categorieen, waaronder biryani, butter chicken, tandoori, dal makhani, mutton rogan josh, naan, chaat, pani puri, soya chaap en Indo Chinese gerechten. Kruiden worden rechtstreeks uit India betrokken en elke ochtend vers gemalen. De tandoor kleioven bereikt 400 graden Celsius.',
   },
   {
     question: 'Kan ik Indiaas eten bestellen met bezorging bij Den Haag Centraal?',
@@ -201,7 +201,7 @@ export default function IndianRestaurantCentraalPage({ params }: Props) {
                 Chopras is ook volledig <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">halal gecertificeerd</Link>. Niet gedeeltelijk. De gehele keuken, elke leverancier, elk gerecht. Voor gasten die zeker willen weten wat er op hun bord ligt, is dat geen kleine bijzaak. Het is precies de reden waarom families vanuit heel Den Haag, Rijswijk en Zoetermeer naar Leyweg 986 reizen.
               </p>
               <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
-                Met 143 gerechten verdeeld over 13 categorieen is er ook voor <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarische en veganistische gasten</Link> een volwaardig menu beschikbaar. Geen tokengerecht bovenaan de kaart. Een echt aanbod, van <Link href={`${base}/dal-makhani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">dal makhani</Link> tot soya chaap en chaat.
+                Met 144 gerechten verdeeld over 13 categorieen is er ook voor <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarische en veganistische gasten</Link> een volwaardig menu beschikbaar. Geen tokengerecht bovenaan de kaart. Een echt aanbod, van <Link href={`${base}/dal-makhani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">dal makhani</Link> tot soya chaap en chaat.
               </p>
             </div>
           ) : (
@@ -213,7 +213,7 @@ export default function IndianRestaurantCentraalPage({ params }: Props) {
                 <Link href={`${base}/`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Chopras Indian Restaurant</Link> is also fully <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">halal certified</Link>. Not partially. The entire kitchen, every supplier, every dish. For guests who need to know exactly what is on their plate, that is not a minor detail. It is precisely why families travel from across Den Haag Centrum, Zeeheldenkwartier, Regentessekwartier, Duinoord and Voorburg to Leyweg 986.
               </p>
               <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
-                With 143 dishes across 13 categories, there is also a complete menu for <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarian and vegan guests</Link>. No token dish at the top of the menu. A genuine offering, from <Link href={`${base}/dal-makhani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">dal makhani</Link> to soya chaap and chaat. This variety also makes <Link href={`${base}/`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Chopras Indian Restaurant</Link> a convenient dining destination for visitors spending the day around Zuiderpark, Escamp, Zuidwest and Morgenstond.
+                With 144 dishes across 13 categories, there is also a complete menu for <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarian and vegan guests</Link>. No token dish at the top of the menu. A genuine offering, from <Link href={`${base}/dal-makhani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">dal makhani</Link> to soya chaap and chaat. This variety also makes <Link href={`${base}/`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Chopras Indian Restaurant</Link> a convenient dining destination for visitors spending the day around Zuiderpark, Escamp, Zuidwest and Morgenstond.
               </p>
             </div>
           )}
@@ -301,11 +301,11 @@ export default function IndianRestaurantCentraalPage({ params }: Props) {
           </h2>
           {isNl ? (
             <p className="font-body text-white/85 text-lg leading-relaxed">
-              Ja. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> op Leyweg 986, Den Haag, is het best beoordeelde Indiase restaurant in de stad, met 4,9 sterren van meer dan 1100 gasten op Google. De keuken is volledig halal gecertificeerd en serveert <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">143 gerechten</Link> uit de Noord-Indiase traditie. Openingstijden zijn dinsdag tot en met zondag van 16:30 tot 22:30. Chopras is vijftien minuten met de tram bereikbaar vanuit Den Haag Centraal. Betaald parkeren is beschikbaar in de omgeving van Leyweg.
+              Ja. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> op Leyweg 986, Den Haag, is het best beoordeelde Indiase restaurant in de stad, met 4,9 sterren van meer dan 1100 gasten op Google. De keuken is volledig halal gecertificeerd en serveert <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">144 gerechten</Link> uit de Noord-Indiase traditie. Openingstijden zijn dinsdag tot en met zondag van 16:30 tot 22:30. Chopras is vijftien minuten met de tram bereikbaar vanuit Den Haag Centraal. Betaald parkeren is beschikbaar in de omgeving van Leyweg.
             </p>
           ) : (
             <p className="font-body text-white/85 text-lg leading-relaxed">
-              Yes. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> at Leyweg 986, Den Haag, is one of the strongest-rated Indian restaurants in the city, with 4.9 stars from over 1100 verified Google reviews. The kitchen is fully halal certified and serves <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">143 dishes</Link> from the North Indian tradition. Open Tuesday to Sunday from 16:30 to 22:30. Chopras is fifteen minutes by tram from Den Haag Centraal station. Paid parking is available in the Leyweg area.
+              Yes. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> at Leyweg 986, Den Haag, is one of the strongest-rated Indian restaurants in the city, with 4.9 stars from over 1100 verified Google reviews. The kitchen is fully halal certified and serves <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">144 dishes</Link> from the North Indian tradition. Open Tuesday to Sunday from 16:30 to 22:30. Chopras is fifteen minutes by tram from Den Haag Centraal station. Paid parking is available in the Leyweg area.
             </p>
           )}
         </div>

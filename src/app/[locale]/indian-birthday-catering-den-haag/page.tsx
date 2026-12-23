@@ -286,7 +286,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
               <p>
                 Het{' '}
                 <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">volledige menu</Link>{' '}
-                bij Chopras Indian Restaurant omvat 143 gerechten in 13 categorieën. Voor verjaardagseten in Den Haag stellen we een selectie samen die werkt voor een groep. Dat betekent populaire gerechten met diepgang: biryani in grote bakken, tandoori schotels vers uit de kleiovens, rijke Noord-Indiase curry&apos;s, en brood dat nog stoomt als het wordt opengemaakt.
+                bij Chopras Indian Restaurant omvat 144 gerechten in 13 categorieën. Voor verjaardagseten in Den Haag stellen we een selectie samen die werkt voor een groep. Dat betekent populaire gerechten met diepgang: biryani in grote bakken, tandoori schotels vers uit de kleiovens, rijke Noord-Indiase curry&apos;s, en brood dat nog stoomt als het wordt opengemaakt.
               </p>
               <p>
                 Elk vlees op het catering menu is afkomstig van{' '}
@@ -304,7 +304,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
               <p>
                 The{' '}
                 <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">full menu</Link>{' '}
-                at Chopras Indian Restaurant spans 143 dishes across 13 categories. For birthday catering in Den Haag, we build a selection that works for a crowd. That means crowd-pleasers with genuine depth: biryani in large tray format, tandoori platters fresh from the clay oven, rich North Indian curries, and bread hot enough to steam when opened.
+                at Chopras Indian Restaurant spans 144 dishes across 13 categories. For birthday catering in Den Haag, we build a selection that works for a crowd. That means crowd-pleasers with genuine depth: biryani in large tray format, tandoori platters fresh from the clay oven, rich North Indian curries, and bread hot enough to steam when opened.
               </p>
               <p>
                 Every meat on the catering menu is sourced from{' '}
@@ -326,8 +326,8 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
         <div className="max-w-4xl mx-auto">
           <h2 className="font-heading text-4xl md:text-5xl text-justify text-white mb-6 leading-[1.3]">
             {isNl
-              ? 'Waarom 1400+ Gasten Chopras Vertrouwen voor hun Feesten'
-              : 'Why 1400+ Guests Trust Chopras for Their Celebrations'}
+              ? 'Waarom 1500+ Gasten Chopras Vertrouwen voor hun Feesten'
+              : 'Why 1500+ Guests Trust Chopras for Their Celebrations'}
           </h2>
           {isNl ? (
             <div className="space-y-5 font-body !text-white/80 text-lg leading-relaxed">
@@ -381,7 +381,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
               <Link href={`${base}/catering`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Indian birthday catering</Link>{' '}
               for groups of 25 to 50 guests. The food is prepared in the restaurant kitchen, delivered hot, and set up at your venue. All dishes are{' '}
               <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">halal certified</Link>.
-              Chopras holds a 4.9-star Google rating from 1400+ reviews and serves Den Haag, Rijswijk, Delft, Zoetermeer, Voorburg, and Leidschendam. The restaurant is open Tuesday to Sunday from 16:30.
+              Chopras holds a 4.9-star Google rating from 1500+ reviews and serves Den Haag, Rijswijk, Delft, Zoetermeer, Voorburg, and Leidschendam. The restaurant is open Tuesday to Sunday from 16:30.
             </p>
           )}
         </div>

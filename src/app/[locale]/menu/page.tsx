@@ -28,8 +28,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     nl: 'Indiaas Restaurant Menu Den Haag | Chopras Indian Restaurant',
   }
   const descriptions = {
-    en: 'Indian restaurant menu Den Haag at Chopras Indian Restaurant. 143 dishes including curries, tandoori and biryani. Halal certified. Order online.',
-    nl: 'Indiaas restaurant menu Den Haag bij Chopras Indian Restaurant. 143 gerechten waaronder curry, tandoori en biryani. Halal gecertificeerd. Bestel online.',
+    en: 'Indian restaurant menu Den Haag at Chopras Indian Restaurant. 144 dishes including curries, tandoori and biryani. Halal certified. Order online.',
+    nl: 'Indiaas restaurant menu Den Haag bij Chopras Indian Restaurant. 144 gerechten waaronder curry, tandoori en biryani. Halal gecertificeerd. Bestel online.',
   }
   return {
     title: titles[locale],
@@ -65,7 +65,7 @@ const menuFaqsEn = [
   },
   {
     question: 'Does Chopras Indian Restaurant have vegetarian options on the menu?',
-    answer: 'Yes. More than a third of the 143 dishes on the Chopras Indian Restaurant menu are vegetarian. Options include dal makhani, paneer tikka, soya chaap, aloo gobi, vegetable biryani, and a full chaat section. Vegan dishes are labelled separately. Chopras Indian Restaurant Den Haag is the best destination for vegetarian Indian food in The Hague.',
+    answer: 'Yes. More than a third of the 144 dishes on the Chopras Indian Restaurant menu are vegetarian. Options include dal makhani, paneer tikka, soya chaap, aloo gobi, vegetable biryani, and a full chaat section. Vegan dishes are labelled separately. Chopras Indian Restaurant Den Haag is the best destination for vegetarian Indian food in The Hague.',
   },
   {
     question: 'What are the most popular dishes at Chopras Indian Restaurant Den Haag?',
@@ -92,7 +92,7 @@ const menuFaqsNl = [
   },
   {
     question: 'Heeft Chopras Indian Restaurant vegetarische opties op het menu?',
-    answer: 'Ja. Meer dan een derde van de 143 gerechten op het Chopras Indian Restaurant-menu is vegetarisch. Opties zijn onder andere dal makhani, paneer tikka, soya chaap, aloo gobi, vegetarische biryani en een volledig chaat-menu. Veganistische gerechten zijn apart gemarkeerd. Chopras Indian Restaurant Den Haag is de beste bestemming voor vegetarisch Indiaas eten in Den Haag.',
+    answer: 'Ja. Meer dan een derde van de 144 gerechten op het Chopras Indian Restaurant-menu is vegetarisch. Opties zijn onder andere dal makhani, paneer tikka, soya chaap, aloo gobi, vegetarische biryani en een volledig chaat-menu. Veganistische gerechten zijn apart gemarkeerd. Chopras Indian Restaurant Den Haag is de beste bestemming voor vegetarisch Indiaas eten in Den Haag.',
   },
   {
     question: 'Wat zijn de populairste gerechten bij Chopras Indian Restaurant Den Haag?',
@@ -210,8 +210,8 @@ export default function LocaleMenuPage({ params }: Props) {
             </h2>
             <p className="text-[#3A3A4A] text-base leading-relaxed">
               {isNl
-                ? "Chopras Indian Restaurant Den Haag serveert 143 gerechten verdeeld over 13 categorieën op Leyweg 986, 2545 GW Den Haag. Het menu omvat Noord-Indiase curry's, tandoorigerechten uit een kleoven van 400 graden Celsius, biryani, Indiaas street food, chaat, naan, dal makhani en Indo-Chinees eten dat moeilijk te vinden is in Den Haag. Elk vleesgericht is halal gecertificeerd. Vegetarische en veganistische opties zijn duidelijk aangegeven. Specerijen worden rechtstreeks uit India betrokken en elke ochtend vers gemalen. Geopend van dinsdag tot zondag van 16:30 tot 22:30."
-                : 'Chopras Indian Restaurant Den Haag serves 143 dishes across 13 categories at Leyweg 986, 2545 GW Den Haag. The menu covers North Indian curries, tandoori dishes from a 400-degree Celsius clay oven, biryani, Indian street food, chaat, naan, dal makhani, and exclusive Indo Chinese dishes unavailable anywhere else in The Hague. Every meat dish is halal certified. Vegetarian and vegan options are clearly labelled throughout. Spices are sourced directly from India and ground fresh each morning. Open Tuesday to Sunday, 16:30 to 22:30.'}
+                ? "Chopras Indian Restaurant Den Haag serveert 144 gerechten verdeeld over 13 categorieën op Leyweg 986, 2545 GW Den Haag. Het menu omvat Noord-Indiase curry's, tandoorigerechten uit een kleoven van 400 graden Celsius, biryani, Indiaas street food, chaat, naan, dal makhani en Indo-Chinees eten dat moeilijk te vinden is in Den Haag. Elk vleesgericht is halal gecertificeerd. Vegetarische en veganistische opties zijn duidelijk aangegeven. Specerijen worden rechtstreeks uit India betrokken en elke ochtend vers gemalen. Geopend van dinsdag tot zondag van 16:30 tot 22:30."
+                : 'Chopras Indian Restaurant Den Haag serves 144 dishes across 13 categories at Leyweg 986, 2545 GW Den Haag. The menu covers North Indian curries, tandoori dishes from a 400-degree Celsius clay oven, biryani, Indian street food, chaat, naan, dal makhani, and exclusive Indo Chinese dishes unavailable anywhere else in The Hague. Every meat dish is halal certified. Vegetarian and vegan options are clearly labelled throughout. Spices are sourced directly from India and ground fresh each morning. Open Tuesday to Sunday, 16:30 to 22:30.'}
             </p>
           </div>
 

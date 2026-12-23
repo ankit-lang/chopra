@@ -89,7 +89,7 @@ export default function LocaleCateringPage({ params }: Props) {
   const capacityStats = [
     { number: '25-50', label: isNl ? 'Gasten' : 'Guests' },
     { number: '4.9', label: isNl ? 'Google Sterren' : 'Google Stars' },
-    { number: '1400+', label: isNl ? 'Beoordelingen' : 'Reviews' },
+    { number: '1500+', label: isNl ? 'Beoordelingen' : 'Reviews' },
   ]
 
   return (
@@ -441,49 +441,61 @@ export default function LocaleCateringPage({ params }: Props) {
             {isNl ? (
               <>
                 <p>
-                  Chopras Indian Restaurant verzorgt catering in Den Haag en de omgeving: Rijswijk, Delft, Zoetermeer, Voorburg en Leidschendam. Of je het evenement nu organiseert in onze{' '}
+                  Chopras Indian Restaurant verzorgt professionele Indiase catering in heel Nederland, afhankelijk van de omvang van de bestelling, de wensen voor het evenement en de locatie. Of je nu een evenement organiseert in Den Haag, Rotterdam, Amsterdam, Utrecht, Rijswijk, Delft, Zoetermeer, Voorburg, Leidschendam of ergens anders in Nederland, ons team bespreekt graag de cateringmogelijkheden die bij jouw evenement passen.
+                </p>
+                <p>
+                  Of je nu kiest voor onze{' '}
                   <Link href={`${base}/feestzaal-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                     privé evenementenruimte op Leyweg 986
                   </Link>{' '}
-                  of op je eigen locatie, het eten arriveert warm, netjes gepresenteerd en op tijd.
+                  of je feest op je eigen locatie houdt, wij zorgen voor vers bereid Indiaas eten, netjes gepresenteerd en met zorg geserveerd.
                 </p>
                 <p>
-                  Elke boeking is inclusief professioneel personeel voor opbouw, bediening en opruiming. Jij coördineert geen aparte leveranciers. Jij brieft geen meerdere partijen. Een team regelt alles zodat jij je kunt richten op je gasten.
+                  Elke cateringboeking kan, afhankelijk van je wensen, professioneel personeel voor opbouw, bediening en opruiming bevatten. Van zakelijke diners en verjaardagen tot bruiloften en besloten feesten: ons team regelt het eten en de bediening, zodat jij kunt genieten van je evenement.
                 </p>
                 <p>
                   Dezelfde{' '}
                   <Link href={`${base}/halal-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
-                    halal-certificering
+                    halal-gecertificeerde voedselnormen
                   </Link>{' '}
-                  die ons restaurantmenu dekt, dekt elk cateringevenement. Elk vleesgerecht, elke leverancier, altijd. Bekijk ook onze{' '}
+                  die gelden bij Chopras Indian Restaurant gelden ook voor onze catering. We bieden daarnaast vegetarische, veganistische en glutenvrije opties. Bekijk onze{' '}
                   <Link href={`${base}/indian-buffet-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                     Indiase buffetopties
                   </Link>{' '}
-                  voor grotere groepen.
+                  om geschikte gerechten voor je gasten te vinden.
+                </p>
+                <p>
+                  Neem contact op met Chopras Indian Restaurant om de beschikbaarheid, de bezorging en de prijzen voor catering overal in Nederland te bespreken.
                 </p>
               </>
             ) : (
               <>
                 <p>
-                  Chopras Indian Restaurant caters across Den Haag and the surrounding area: Rijswijk, Delft, Zoetermeer, Voorburg, and Leidschendam. Whether you host the event in our{' '}
-                  <Link href={`${base}/feestzaal-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
-                    private hall at Leyweg 986
-                  </Link>{' '}
-                  or at your own venue, the food arrives hot, properly presented, and on time.
+                  Chopras Indian Restaurant provides professional Indian catering across the entire Netherlands, depending on the order size, event requirements, and location. Whether you are hosting an event in Den Haag, Rotterdam, Amsterdam, Utrecht, Rijswijk, Delft, Zoetermeer, Voorburg, Leidschendam, or another part of the Netherlands, our team can discuss the catering arrangements to suit your event.
                 </p>
                 <p>
-                  Every booking includes professional staff for setup, service, and clearing. You do not coordinate separate vendors. You do not brief multiple suppliers. One team handles everything so you can focus on your guests.
+                  Whether you choose our{' '}
+                  <Link href={`${base}/feestzaal-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
+                    private event hall at Leyweg 986
+                  </Link>{' '}
+                  or host your celebration at your own venue, we focus on delivering freshly prepared Indian food, properly presented and served with care.
+                </p>
+                <p>
+                  Every catering booking can include professional staff for setup, food service, and clearing, depending on your requirements. From corporate dinners and birthday celebrations to weddings and private gatherings, our team coordinates the food and service arrangements so you can focus on enjoying your event.
                 </p>
                 <p>
                   The same{' '}
                   <Link href={`${base}/halal-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
-                    halal certification
+                    halal-certified food standards
                   </Link>{' '}
-                  that covers our restaurant menu covers every catering event. Every meat dish, every supplier, every time. See our{' '}
+                  followed at Chopras Indian Restaurant apply to our catering service. We also offer vegetarian, vegan, and gluten-free food options. Explore our{' '}
                   <Link href={`${base}/indian-buffet-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                     Indian buffet options
                   </Link>{' '}
-                  for larger groups.
+                  to find suitable dishes for your guests.
+                </p>
+                <p>
+                  Please contact Chopras Indian Restaurant to discuss catering availability, delivery arrangements, and pricing anywhere in the Netherlands.
                 </p>
               </>
             )}

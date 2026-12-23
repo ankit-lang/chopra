@@ -58,8 +58,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     nl: 'Beste Indiaas Restaurant Den Haag | Chopras Indian Restaurant',
   }
   const descriptions = {
-    en: 'Best Indian restaurant Den Haag and The Hague. Chopras Indian Restaurant. 4.9 stars, 1400+ reviews. Halal certified, vegetarian options. Book a table.',
-    nl: 'Beste Indiaas restaurant Den Haag bij Chopras Indian Restaurant. 4,9 sterren, 1400+ reviews. Halal gecertificeerd. Reserveer een tafel vandaag.',
+    en: 'Best Indian restaurant Den Haag and The Hague. Chopras Indian Restaurant. 4.9 stars, 1500+ reviews. Halal certified, vegetarian options. Book a table.',
+    nl: 'Beste Indiaas restaurant Den Haag bij Chopras Indian Restaurant. 4,9 sterren, 1500+ reviews. Halal gecertificeerd. Reserveer een tafel vandaag.',
   }
   const keywords = [
     'best indian restaurant in den haag',
@@ -294,7 +294,7 @@ export default function LocaleHomePage({ params }: Props) {
                   {
                     icon: 'trophy',
                     title: 'Hoog Beoordeeld',
-                    desc: '4.9★ op Google · 1400+ beoordelingen · Uitstekend op Tripadvisor.',
+                    desc: '4.9★ op Google · 1500+ beoordelingen · Uitstekend op Tripadvisor.',
                     href: `${base}/blog/best-indian-restaurant-den-haag`,
                   },
                 ] : [
@@ -319,7 +319,7 @@ export default function LocaleHomePage({ params }: Props) {
                   {
                     icon: 'trophy',
                     title: 'Highly Rated',
-                    desc: '4.9★ on Google · 1400+ reviews · Tripadvisor Excellent — Den Haag\'s most trusted restaurant.',
+                    desc: '4.9★ on Google · 1500+ reviews · Tripadvisor Excellent — Den Haag\'s most trusted restaurant.',
                     href: `${base}/blog/best-indian-restaurant-den-haag`,
                   },
                 ]}
@@ -367,7 +367,7 @@ export default function LocaleHomePage({ params }: Props) {
               </div>
               <p className="font-body text-[#1A1A1A] font-semibold mb-2">Google Rating</p>
               <p className="font-body text-3xl font-bold text-[#1B2B5E] mb-1">4.9 stars</p>
-              <p className="font-body text-[#666]">1400+ verified reviews</p>
+              <p className="font-body text-[#666]">1500+ verified reviews</p>
             </div>
             <div className="bg-white rounded-lg p-8 shadow-sm">
               <div className="flex items-center gap-2 mb-4">
@@ -396,19 +396,19 @@ export default function LocaleHomePage({ params }: Props) {
         </div>
       </section> */}
 
-      {/* 1d  -  143 Dishes / Menu breadth - long-form SEO section */}
+      {/* 1d  -  144 Dishes / Menu breadth - long-form SEO section */}
       {/* <section className="py-20 px-6 md:px-16 bg-white">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-heading text-4xl md:text-5xl text-[#06068a] mb-6 leading-[1.3]">
             {isNl
-              ? '143 Gerechten, 13 Categorieën, Één Consistente Standaard'
-              : '143 Dishes, 13 Categories, One Consistent Standard'}
+              ? '144 Gerechten, 13 Categorieën, Één Consistente Standaard'
+              : '144 Dishes, 13 Categories, One Consistent Standard'}
           </h2>
           <div className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed space-y-6">
             {isNl ? (
               <>
                 <p>
-                  Het volledige menu van Chopras Indian Restaurant in Den Haag telt 143 gerechten verdeeld over 13 categorieën. Noord-Indiase curries. Streetfood.{' '}
+                  Het volledige menu van Chopras Indian Restaurant in Den Haag telt 144 gerechten verdeeld over 13 categorieën. Noord-Indiase curries. Streetfood.{' '}
                   <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Biryani Den Haag</Link>.
                   {' '}Tandoori. Brood vers uit de kleioven. Een volledig{' '}
                   <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">veganistisch menu</Link>{' '}
@@ -432,7 +432,7 @@ export default function LocaleHomePage({ params }: Props) {
                 </p>
                 <p>
                   Verken het{' '}
-                  <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">volledige menu van 143 gerechten</Link>{' '}
+                  <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">volledige menu van 144 gerechten</Link>{' '}
                   of{' '}
                   <Link href={`${base}/contact`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">reserveer een tafel op Leyweg 986</Link>{' '}
                   om te ontdekken waarom Den Haag steeds terugkomt naar Chopras Indian Restaurant. Open dinsdag tot en met zondag, 16:30 tot 22:30.
@@ -441,7 +441,7 @@ export default function LocaleHomePage({ params }: Props) {
             ) : (
               <>
                 <p>
-                  The full menu at Chopras Indian Restaurant in Den Haag runs to 143 dishes across 13 categories. North Indian curries. Street food.{' '}
+                  The full menu at Chopras Indian Restaurant in Den Haag runs to 144 dishes across 13 categories. North Indian curries. Street food.{' '}
                   <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Biryani Den Haag</Link>.
                   {' '}Tandoori. Breads fresh from the clay oven. A complete{' '}
                   <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegan menu</Link>{' '}
@@ -465,7 +465,7 @@ export default function LocaleHomePage({ params }: Props) {
                 </p>
                 <p>
                   Explore the{' '}
-                  <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">full 143-dish menu</Link>{' '}
+                  <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">full 144-dish menu</Link>{' '}
                   or{' '}
                   <Link href={`${base}/contact`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">reserve a table at Leyweg 986</Link>{' '}
                   to find out why Den Haag keeps coming back to Chopras Indian Restaurant. Open Tuesday to Sunday, 16:30 to 22:30.
@@ -534,11 +534,11 @@ export default function LocaleHomePage({ params }: Props) {
               </h3>
               {isNl ? (
                 <p className="font-body text-[#1A1A1A]/80 text-lg leading-relaxed font-normal">
-                  Chopras Indian Restaurant op Leyweg 986, 2545 GW Den Haag, is een van de sterkst beoordeelde halal Indiase restaurants in Den Haag, met 4,9 sterren van 1400+ geverifieerde Google-beoordelingen, 8,7 op TheFork en de beoordeling Uitstekend op Tripadvisor. Opgericht door Arun Chopra in 2023, serveert Chopras authentieke Noord-Indiase gerechten zoals{' '}
+                  Chopras Indian Restaurant op Leyweg 986, 2545 GW Den Haag, is een van de sterkst beoordeelde halal Indiase restaurants in Den Haag, met 4,9 sterren van 1500+ geverifieerde Google-beoordelingen, 8,7 op TheFork en de beoordeling Uitstekend op Tripadvisor. Opgericht door Arun Chopra in 2023, serveert Chopras authentieke Noord-Indiase gerechten zoals{' '}
                   <Link href={`${base}/biryani-den-haag`} className=" hover:text-[#0000B3] ">biryani Den Haag</Link>,
                   {' '}butter chicken, tandoori, dal makhani en chaat, bereid met dagelijks vers gemalen specerijen uit India. Het volledig{' '}
                   <Link href={`${base}/halal-menu`} className="hover:text-[#0000B3] transition-colors">halal gecertificeerd menu</Link>{' '}
-                  telt 143 gerechten in 13 categorieën. Open van dinsdag tot en met zondag van 16:30 tot 22:30.
+                  telt 144 gerechten in 13 categorieën. Open van dinsdag tot en met zondag van 16:30 tot 22:30.
                 </p>
               ) : (
                 <p className="font-body text-[#1A1A1A]/80 text-lg leading-relaxed font-normal">
@@ -548,7 +548,7 @@ export default function LocaleHomePage({ params }: Props) {
                   <Link href={`${base}/tandoori-den-haag`} className=" hover:text-[#0000B3] transition-colors">tandoori dishes</Link>,{' '}
                   dal makhani, and chaat, using spices ground fresh daily from India. The entire{' '}
                   <Link href={`${base}/halal-menu`} className=" hover:text-[#0000B3] transition-colors">halal-certified menu</Link>{' '}
-                  features 143 dishes across 13 categories. Open Tuesday to Sunday, 16:30 to 22:30.
+                  features 144 dishes across 13 categories. Open Tuesday to Sunday, 16:30 to 22:30.
                 </p>
               )}
             </div>
@@ -572,7 +572,7 @@ export default function LocaleHomePage({ params }: Props) {
               )}
               {isNl ? (
                 <p>
-                  Chopras Indian Restaurant heeft 4,9 sterren op Google met 1400+ beoordelingen en 8,7 op TheFork, waarmee het het hoogst beoordeelde Indiaas restaurant in Den Haag is. Het restaurant is volledig halal gecertificeerd en biedt uitgebreide <Link href={`${base}/blog/vegetarian-indian-food-den-haag`} className=" hover:text-[#0000B3] transition-colors">vegetarische Indiaas eten Den Haag</Link> opties naast het volledige vleesmenu.
+                  Chopras Indian Restaurant heeft 4,9 sterren op Google met 1500+ beoordelingen en 8,7 op TheFork, waarmee het het hoogst beoordeelde Indiaas restaurant in Den Haag is. Het restaurant is volledig halal gecertificeerd en biedt uitgebreide <Link href={`${base}/blog/vegetarian-indian-food-den-haag`} className=" hover:text-[#0000B3] transition-colors">vegetarische Indiaas eten Den Haag</Link> opties naast het volledige vleesmenu.
                 </p>
               ) : (
                 <p>

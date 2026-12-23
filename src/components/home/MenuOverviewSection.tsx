@@ -40,7 +40,7 @@ export default function MenuOverviewSection({ locale }: { locale: string }) {
               </span>
               <div className="flex flex-col items-start text-left">
                 <h2 className="font-heading text-4xl md:text-5xl lg:text-[3.25rem] text-[#06068a] leading-[1.1] tracking-tight">
-                  <span className="font-bold">143 Dishes, 13 Categories,</span> <br className="hidden md:block" />
+                  <span className="font-bold">144 Dishes, 13 Categories,</span> <br className="hidden md:block" />
                   <span className="italic">One Consistent Standard</span>
                 </h2>
 
@@ -55,7 +55,7 @@ export default function MenuOverviewSection({ locale }: { locale: string }) {
 
             <AnimatedContent direction="horizontal" distance={40} delay={0.2}>
               <p className="font-body text-[#1A1A1A] text-base md:text-lg leading-relaxed">
-                Discover one of the largest Indian menus in the Netherlands, featuring 143 authentic dishes across 13 carefully curated categories. From our famous butter chicken Den Haag and aromatic Biryani Den Haag to sizzling dishes prepared in our traditional 400-degree tandoor, every meal is made fresh using premium ingredients and authentic Indian recipes.
+                Discover one of the largest Indian menus in the Netherlands, featuring 144 authentic dishes across 13 carefully curated categories. From our famous butter chicken Den Haag and aromatic Biryani Den Haag to sizzling dishes prepared in our traditional 400-degree tandoor, every meal is made fresh using premium ingredients and authentic Indian recipes.
               </p>
             </AnimatedContent>
 
@@ -84,7 +84,7 @@ export default function MenuOverviewSection({ locale }: { locale: string }) {
                 <OrderOnlineButton href={`${base}/menu`} className="w-full sm:w-auto text-center" />
               </div>
               <p className="text-sm text-[#1A1A1A]/50 font-body mt-4 text-center sm:text-left">
-                Explore the full 143-dish menu or reserve a table at Leyweg 986 today.
+                Explore the full 144-dish menu or reserve a table at Leyweg 986 today.
               </p>
             </AnimatedContent>
           </div>

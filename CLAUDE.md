@@ -90,8 +90,8 @@ Package manager: pnpm. Node: 20.x.
   Never write: "lunch", "open for lunch", "working lunches", "lunchtime",
   "11:30", "12:00", "13:00", or any implication of daytime food service
 - Capacity: 25 to 50 guests (private hall) — never claim above 80
-- Review proof point: use "1400+" not specific counts like "834"
-  (specific counts go stale — "1400+" stays accurate)
+- Review proof point: use "1500+" not specific counts like "834"
+  (specific counts go stale — "1500+" stays accurate)
 - Address: Leyweg 986, 2545 GW Den Haag
 - Phone: +31 6 30645930
 - Email: info@chopras.nl
@@ -118,11 +118,11 @@ Package manager: pnpm. Node: 20.x.
 Homepage /
 Primary keyword: Best Indian restaurant Den Haag
 Title: Best Indian Restaurant Den Haag (The Hague) | Chopras Indian Restaurant
-Meta: Best Indian restaurant Den Haag and The Hague. Chopras Indian Restaurant. 4.9 stars, 1400+ reviews. Halal certified, vegetarian options. Book a table.
+Meta: Best Indian restaurant Den Haag and The Hague. Chopras Indian Restaurant. 4.9 stars, 1500+ reviews. Halal certified, vegetarian options. Book a table.
 
 Menu /menu
 Primary keyword: Indian restaurant menu Den Haag
-Meta: Indian restaurant menu Den Haag at Chopras Indian Restaurant. 143 dishes including curries, tandoori and biryani. Halal certified. Order online.
+Meta: Indian restaurant menu Den Haag at Chopras Indian Restaurant. 144 dishes including curries, tandoori and biryani. Halal certified. Order online.
 
 Catering /catering
 Primary keyword: Indian catering Den Haag
@@ -200,7 +200,7 @@ Meta: Halal Indian restaurant Den Haag at Chopras Indian Restaurant. Only fully 
 
 Halal Indian Restaurant Netherlands /halal-indian-restaurant-netherlands
 Primary keyword: Halal Indian restaurant Netherlands
-Meta: Halal Indian restaurant Netherlands. Chopras Indian Restaurant Den Haag is fully halal certified. 143 dishes, 4.9 stars. Open Tuesday to Sunday. Visit us.
+Meta: Halal Indian restaurant Netherlands. Chopras Indian Restaurant Den Haag is fully halal certified. 144 dishes, 4.9 stars. Open Tuesday to Sunday. Visit us.
 
 Wedding Catering /indian-wedding-catering-den-haag
 Primary keyword: Indian wedding catering Den Haag
@@ -268,7 +268,7 @@ Meta: Family restaurant Den Haag. Chopras Indian Restaurant has a dedicated kids
 
 Indian Food Netherlands /indian-food-netherlands
 Primary keyword: Authentic Indian food Netherlands
-Meta: Authentic Indian food Netherlands at Chopras Indian Restaurant Den Haag. 143 dishes, 4.9 stars, fully halal certified. Open Tuesday to Sunday. Visit.
+Meta: Authentic Indian food Netherlands at Chopras Indian Restaurant Den Haag. 144 dishes, 4.9 stars, fully halal certified. Open Tuesday to Sunday. Visit.
 
 Blog: Best Indian Restaurant /blog/best-indian-restaurant-den-haag
 Primary keyword: Best Indian restaurant Den Haag
@@ -296,7 +296,7 @@ Meta: Indian restaurant near Leidschendam. Chopras Indian Restaurant Den Haag is
 
 Near Voorburg /indian-restaurant-voorburg
 Primary keyword: Indian restaurant Voorburg
-Meta: Indian restaurant near Voorburg. Chopras Indian Restaurant Den Haag is 5 minutes away. Authentic halal food and 143 dishes at Leyweg 986. Book now.
+Meta: Indian restaurant near Voorburg. Chopras Indian Restaurant Den Haag is 5 minutes away. Authentic halal food and 144 dishes at Leyweg 986. Book now.
 
 Near Westland /indian-restaurant-westland
 Primary keyword: Indian restaurant Westland

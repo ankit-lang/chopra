@@ -223,7 +223,7 @@ export const eventFaqs: FaqItem[] = [
   },
   {
     question: "What is the maximum capacity of your private event space?",
-    answer: "The private event hall at Chopras Indian Restaurant in Den Haag accommodates between 25 and 80 guests depending on the event setup, suitable for intimate gatherings and larger celebrations."
+    answer: "The private event hall at Chopras Indian Restaurant in Den Haag accommodates between 25 to 50 guests depending on the event setup, suitable for intimate gatherings and larger celebrations."
   },
   {
     question: "Do you provide staffing and servers for events?",
@@ -361,11 +361,11 @@ export const feestzaalFaqs: FaqItem[] = [
   },
   {
     question: "Is catering included with the hall hire?",
-    answer: "Yes. Full authentic Indian catering from the Chopras kitchen is included. The menu is customised to your occasion, with buffet or plated dinner service available. Everything is prepared fresh on the day by the same team that earns 4.9 stars on Google from 1400+ reviews.",
+    answer: "Yes. Full authentic Indian catering from the Chopras kitchen is included. The menu is customised to your occasion, with buffet or plated dinner service available. Everything is prepared fresh on the day by the same team that earns 4.9 stars on Google from 1500+ reviews.",
   },
   {
     question: "How many guests does the event hall accommodate?",
-    answer: "The private event hall accommodates between 25 and 80 guests. This covers intimate family dinners and large wedding or corporate receptions. Contact us with your guest count and we confirm availability and the best setup for your occasion.",
+    answer: "The private event hall accommodates between 25 to 50 guests. This covers intimate family dinners and large wedding or corporate receptions. Contact us with your guest count and we confirm availability and the best setup for your occasion.",
   },
   {
     question: "Is the food fully halal certified?",

@@ -85,7 +85,7 @@ export default function FeaturedDishes({ locale = 'en' }: { locale?: Locale }) {
             </div>
             <div className="flex items-center gap-3">
               <div className="w-1 h-1 rounded-full bg-white" />
-              <span className="text-white/80 text-sm">143 dishes · made fresh daily</span>
+              <span className="text-white/80 text-sm">144 dishes · made fresh daily</span>
             </div>
           </div>
         </div>

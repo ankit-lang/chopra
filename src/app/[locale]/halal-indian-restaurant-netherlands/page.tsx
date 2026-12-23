@@ -27,7 +27,7 @@ const faqsEn: Array<{ question: string; answer: string }> = [
   },
   {
     question: 'What halal Indian dishes does Chopras serve?',
-    answer: 'Chopras serves 143 halal-certified Indian dishes across 13 categories: starters, soups, tandoori, chicken curries, lamb and mutton curries, vegetarian curries, biryani, naan and breads, Indo-Chinese, chaat street food, rice and sides, vegan dishes, and drinks. Every meat dish uses certified halal-sourced ingredients.',
+    answer: 'Chopras serves 144 halal-certified Indian dishes across 13 categories: starters, soups, tandoori, chicken curries, lamb and mutton curries, vegetarian curries, biryani, naan and breads, Indo-Chinese, chaat street food, rice and sides, vegan dishes, and drinks. Every meat dish uses certified halal-sourced ingredients.',
   },
   {
     question: 'What are the opening hours of Chopras Indian Restaurant?',
@@ -50,7 +50,7 @@ const faqsNl: Array<{ question: string; answer: string }> = [
   },
   {
     question: 'Welke halal Indiaas gerechten serveert Chopras?',
-    answer: 'Chopras serveert 143 halal-gecertificeerde Indiaas gerechten in 13 categorieën: voorgerechten, soepen, tandoori, kip curry, lam en schapen curry, vegetarische curry, biryani, naan en brood, Indo-Chinees, chaat streetfood, rijst en bijgerechten, veganistische gerechten en dranken. Elk vleesgericht gebruikt gecertificeerde halal-ingredienten.',
+    answer: 'Chopras serveert 144 halal-gecertificeerde Indiaas gerechten in 13 categorieën: voorgerechten, soepen, tandoori, kip curry, lam en schapen curry, vegetarische curry, biryani, naan en brood, Indo-Chinees, chaat streetfood, rijst en bijgerechten, veganistische gerechten en dranken. Elk vleesgericht gebruikt gecertificeerde halal-ingredienten.',
   },
   {
     question: 'Wat zijn de openingstijden van Chopras Indian Restaurant?',
@@ -65,8 +65,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     nl: 'Halal Indiaas Restaurant Nederland | Chopras Den Haag',
   }
   const descriptions = {
-    en: 'Halal Indian restaurant Netherlands. Chopras Indian Restaurant Den Haag is fully halal certified. 143 dishes, 4.9 stars. Open Tuesday to Sunday. Visit us.',
-    nl: 'Halal Indiaas restaurant Nederland bij Chopras Indian Restaurant Den Haag. Volledig halal gecertificeerd, 143 gerechten, 4,9 sterren. Bezoek ons vandaag.',
+    en: 'Halal Indian restaurant Netherlands. Chopras Indian Restaurant Den Haag is fully halal certified. 144 dishes, 4.9 stars. Open Tuesday to Sunday. Visit us.',
+    nl: 'Halal Indiaas restaurant Nederland bij Chopras Indian Restaurant Den Haag. Volledig halal gecertificeerd, 144 gerechten, 4,9 sterren. Bezoek ons vandaag.',
   }
   return {
     title: titles[locale],
@@ -129,8 +129,8 @@ export default function HalalIndianRestaurantNetherlandsPage({ params }: Props) 
           </h1>
           <p className="text-white/75 text-lg md:text-xl max-w-2xl mx-auto" style={{ textShadow: '0 1px 4px rgba(0,0,0,0.7)' }}>
             {isNl
-              ? 'Volledig halal-gecertificeerd. 143 Indiaas gerechten. 4,9 sterren op Google van 1400+ beoordelingen. Leyweg 986, Den Haag.'
-              : 'Fully halal certified. 143 Indian dishes. 4.9 stars on Google from 1400+ reviews. Leyweg 986, Den Haag.'}
+              ? 'Volledig halal-gecertificeerd. 144 Indiaas gerechten. 4,9 sterren op Google van 1500+ beoordelingen. Leyweg 986, Den Haag.'
+              : 'Fully halal certified. 144 Indian dishes. 4.9 stars on Google from 1500+ reviews. Leyweg 986, Den Haag.'}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center">
             <Link
@@ -161,7 +161,7 @@ export default function HalalIndianRestaurantNetherlandsPage({ params }: Props) 
             {isNl ? (
               <>
                 <p>
-                  Chopras Indian Restaurant, gevestigd op Leyweg 986, 2545 GW Den Haag, is een volledig halal-gecertificeerd Indiaas restaurant in Nederland met 4,9 sterren op Google van 1400+ geverifieerde beoordelingen. Het restaurant serveert 143 gerechten in 13 categorieën, waaronder <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">authentieke biryani</Link>, <Link href={`${base}/tandoori-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">tandoori</Link> en Noord-Indiaas streetfood. Alle vlees is afkomstig van gecertificeerde halal-leveranciers. Open dinsdag tot en met zondag van 16:30 tot 22:30.
+                  Chopras Indian Restaurant, gevestigd op Leyweg 986, 2545 GW Den Haag, is een volledig halal-gecertificeerd Indiaas restaurant in Nederland met 4,9 sterren op Google van 1500+ geverifieerde beoordelingen. Het restaurant serveert 144 gerechten in 13 categorieën, waaronder <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">authentieke biryani</Link>, <Link href={`${base}/tandoori-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">tandoori</Link> en Noord-Indiaas streetfood. Alle vlees is afkomstig van gecertificeerde halal-leveranciers. Open dinsdag tot en met zondag van 16:30 tot 22:30.
                 </p>
                 <p>
                   Den Haag is per trein bereikbaar vanuit Rotterdam in 25 minuten en vanuit Amsterdam in 60 minuten. Gasten reizen vanuit heel Nederland voor het halal-gecertificeerde Noord-Indiaas menu van Chopras. Betaald parkeren is beschikbaar in de omgeving van Leyweg.
@@ -170,7 +170,7 @@ export default function HalalIndianRestaurantNetherlandsPage({ params }: Props) 
             ) : (
               <>
                 <p>
-                  Chopras Indian Restaurant, located at Leyweg 986, 2545 GW Den Haag, is a fully halal-certified Indian restaurant in the Netherlands with 4.9 stars on Google from 1400+ verified reviews. The restaurant serves 143 dishes across 13 categories, including <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">authentic biryani</Link>, <Link href={`${base}/tandoori-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">tandoori</Link>, and North Indian street food. All meat is sourced from certified halal suppliers. Open Tuesday to Sunday from 16:30 to 22:30.
+                  Chopras Indian Restaurant, located at Leyweg 986, 2545 GW Den Haag, is a fully halal-certified Indian restaurant in the Netherlands with 4.9 stars on Google from 1500+ verified reviews. The restaurant serves 144 dishes across 13 categories, including <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">authentic biryani</Link>, <Link href={`${base}/tandoori-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">tandoori</Link>, and North Indian street food. All meat is sourced from certified halal suppliers. Open Tuesday to Sunday from 16:30 to 22:30.
                 </p>
                 <p>
                   Den Haag is reachable by train from Rotterdam in 25 minutes and from Amsterdam in 60 minutes. Guests travel from across the Netherlands for the halal-certified North Indian menu at Chopras. Paid parking is available in the Leyweg area.
@@ -224,14 +224,14 @@ export default function HalalIndianRestaurantNetherlandsPage({ params }: Props) 
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <h2 className="font-heading text-4xl md:text-5xl text-[#06068a] mb-6 leading-[1.3]">
             {isNl
-              ? '143 Halal Indiaas Gerechten in 13 Categorieën'
-              : '143 Halal Indian Dishes Across 13 Categories'}
+              ? '144 Halal Indiaas Gerechten in 13 Categorieën'
+              : '144 Halal Indian Dishes Across 13 Categories'}
           </h2>
           <div className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed space-y-5 mb-10">
             {isNl ? (
               <>
                 <p>
-                  Het menu van Chopras is gebouwd rond de breedte van Noord-Indiaas eten, niet slechts een handvol bekende curries. Van klassieke <Link href={`${base}/butter-chicken-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">butter chicken Den Haag</Link> tot <Link href={`${base}/mutton-rogan-josh-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">mutton rogan josh</Link> langzaam gekookt in Kasjmirische kruiden, tot <Link href={`${base}/chaat-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">chaat streetfood</Link> dat dagelijks vers wordt bereid. Alle 143 gerechten zijn halal gecertificeerd.
+                  Het menu van Chopras is gebouwd rond de breedte van Noord-Indiaas eten, niet slechts een handvol bekende curries. Van klassieke <Link href={`${base}/butter-chicken-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">butter chicken Den Haag</Link> tot <Link href={`${base}/mutton-rogan-josh-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">mutton rogan josh</Link> langzaam gekookt in Kasjmirische kruiden, tot <Link href={`${base}/chaat-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">chaat streetfood</Link> dat dagelijks vers wordt bereid. Alle 144 gerechten zijn halal gecertificeerd.
                 </p>
                 <p>
                   De kruiden worden elke ochtend vers gemalen van hele ingredienten die rechtstreeks uit India worden betrokken. De tandoor kleioven bereikt 400 graden Celsius. De biryani wordt bereid via de authentieke dum-methode: in een afgesloten pot gestoomd met echte saffraandraadjes. Dit is het niveau waarop het menu van Chopras halal Indiaas eten aanbiedt in Nederland.
@@ -240,7 +240,7 @@ export default function HalalIndianRestaurantNetherlandsPage({ params }: Props) 
             ) : (
               <>
                 <p>
-                  The Chopras menu is built around the breadth of North Indian food, not just a handful of familiar curries. From classic <Link href={`${base}/butter-chicken-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">butter chicken Den Haag</Link> to <Link href={`${base}/mutton-rogan-josh-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">mutton rogan josh</Link> slow-cooked in Kashmiri spices, to <Link href={`${base}/chaat-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">chaat street food</Link> made fresh daily. All 143 dishes are halal certified.
+                  The Chopras menu is built around the breadth of North Indian food, not just a handful of familiar curries. From classic <Link href={`${base}/butter-chicken-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">butter chicken Den Haag</Link> to <Link href={`${base}/mutton-rogan-josh-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">mutton rogan josh</Link> slow-cooked in Kashmiri spices, to <Link href={`${base}/chaat-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">chaat street food</Link> made fresh daily. All 144 dishes are halal certified.
                 </p>
                 <p>
                   Spices are ground fresh every morning from whole ingredients sourced directly from India. The tandoor clay oven reaches 400 degrees Celsius. The biryani is prepared via the authentic dum method: steam-sealed in a pot with real saffron threads. This is the level at which Chopras offers halal Indian food in the Netherlands.

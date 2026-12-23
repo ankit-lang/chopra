@@ -25,7 +25,7 @@ const faqsNl: Array<{ question: string; answer: string }> = [
   },
   {
     question: 'Welke gerechten zijn het populairst op het halal menu?',
-    answer: 'Butter chicken, lamb rogan josh en chicken tikka masala zijn de meest bestelde gerechten bij Chopras. Voor meer avontuurlijk eten: mutton seekh kebab en fish tikka uit de tandoor-oven. Alle 143 gerechten zijn halal, van curry tot streetfood tot naan.',
+    answer: 'Butter chicken, lamb rogan josh en chicken tikka masala zijn de meest bestelde gerechten bij Chopras. Voor meer avontuurlijk eten: mutton seekh kebab en fish tikka uit de tandoor-oven. Alle 144 gerechten zijn halal, van curry tot streetfood tot naan.',
   },
   {
     question: 'Kunnen vegetarische gasten samen met halal-eters eten bij Chopras?',
@@ -44,7 +44,7 @@ const faqsEn: Array<{ question: string; answer: string }> = [
   },
   {
     question: 'Which dishes are most popular on the halal menu?',
-    answer: 'Butter chicken, lamb rogan josh and chicken tikka masala are the most ordered dishes at Chopras. For more adventurous eating: mutton seekh kebab and fish tikka from the tandoor oven. All 143 dishes are halal, from curry to street food to naan.',
+    answer: 'Butter chicken, lamb rogan josh and chicken tikka masala are the most ordered dishes at Chopras. For more adventurous eating: mutton seekh kebab and fish tikka from the tandoor oven. All 144 dishes are halal, from curry to street food to naan.',
   },
   {
     question: 'Can vegetarian guests eat alongside halal diners at Chopras?',
@@ -145,8 +145,8 @@ export default function HalalMenuPage({ params }: Props) {
           </div>
           <p className="text-white/75 text-lg md:text-xl mt-6 mb-8">
             {isNl
-              ? 'Alle 143 gerechten zijn halal. Geen opties, geen uitzonderingen. De volledige keuken van Chopras Indian Restaurant aan Leyweg 986 is halal gecertificeerd.'
-              : 'All 143 dishes are halal. No options, no exceptions. The complete kitchen at Chopras Indian Restaurant at Leyweg 986 is halal certified.'}
+              ? 'Alle 144 gerechten zijn halal. Geen opties, geen uitzonderingen. De volledige keuken van Chopras Indian Restaurant aan Leyweg 986 is halal gecertificeerd.'
+              : 'All 144 dishes are halal. No options, no exceptions. The complete kitchen at Chopras Indian Restaurant at Leyweg 986 is halal certified.'}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -176,7 +176,7 @@ export default function HalalMenuPage({ params }: Props) {
           {isNl ? (
             <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
               Chopras Indian Restaurant Den Haag aan <strong>Leyweg 986</strong> serveert een volledig halal
-              gecertificeerd menu van 143 gerechten. Elke vleesleverancier is halal gecertificeerd. Kip, lam en
+              gecertificeerd menu van 144 gerechten. Elke vleesleverancier is halal gecertificeerd. Kip, lam en
               schapen worden verwerkt in een uitsluitend halal keuken. Van{' '}
               <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 biryani
@@ -185,13 +185,13 @@ export default function HalalMenuPage({ params }: Props) {
               <Link href={`${base}/tandoori-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 tandoori
               </Link>
-              , van curry tot streetfood, elk gerecht is halal. Beoordeeld met 4.9 sterren door 1400+ Google-bezoekers.
+              , van curry tot streetfood, elk gerecht is halal. Beoordeeld met 4.9 sterren door 1500+ Google-bezoekers.
               Open dinsdag tot en met zondag van 16:30 tot 22:30.
             </p>
           ) : (
             <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
               Chopras Indian Restaurant Den Haag at <strong>Leyweg 986</strong> serves a fully halal certified menu
-              of 143 dishes. Every meat supplier is certified halal. Chicken, lamb and mutton are processed in a
+              of 144 dishes. Every meat supplier is certified halal. Chicken, lamb and mutton are processed in a
               dedicated dedicated halal kitchen. From{' '}
               <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 biryani
@@ -200,7 +200,7 @@ export default function HalalMenuPage({ params }: Props) {
               <Link href={`${base}/tandoori-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 tandoori
               </Link>
-              , from curry to street food, every dish is halal. Rated 4.9 stars by 1400+ Google reviewers. Open
+              , from curry to street food, every dish is halal. Rated 4.9 stars by 1500+ Google reviewers. Open
               Tuesday to Sunday from 16:30 to 22:30.
             </p>
           )}
@@ -295,7 +295,7 @@ export default function HalalMenuPage({ params }: Props) {
           <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed mb-8">
             {isNl ? (
               <>
-                Chopras serveert 143 gerechten verdeeld over 13 categorieen. Hieronder staat elke hoofdcategorie
+                Chopras serveert 144 gerechten verdeeld over 13 categorieen. Hieronder staat elke hoofdcategorie
                 met voorbeelden. Het{' '}
                 <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                   volledige menu
@@ -304,7 +304,7 @@ export default function HalalMenuPage({ params }: Props) {
               </>
             ) : (
               <>
-                Chopras serves 143 dishes across 13 categories. Below is every main category with examples. The{' '}
+                Chopras serves 144 dishes across 13 categories. Below is every main category with examples. The{' '}
                 <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                   full menu
                 </Link>{' '}

@@ -33,7 +33,7 @@ const faqSchemaData = {
 const faqsEn = [
   { q: "Can I hire the event hall at Chopras Indian Restaurant?", a: "Yes. Chopras Indian Restaurant at Leyweg 986, Den Haag operates a private event hall accommodating 25 to 50 guests. Full authentic Indian catering from the Chopras kitchen is included." },
   { q: "Is catering included with the hall hire?", a: "Yes. Full authentic Indian catering from the Chopras kitchen is included. Everything is prepared fresh on the day by the same team that earns 4.9 stars on Google from 1,100+ reviews." },
-  { q: "How many guests does the event hall accommodate?", a: "The private event hall accommodates between 25 and 80 guests. This covers intimate family dinners and large wedding or corporate receptions." },
+  { q: "How many guests does the event hall accommodate?", a: "The private event hall accommodates between 25 to 50 guests. This covers intimate family dinners and large wedding or corporate receptions." },
   { q: "Is the food fully halal certified?", a: "Yes. Every dish at Chopras Indian Restaurant is fully halal certified. Every meat supplier holds halal certification. Muslim families planning any event can book with complete confidence." },
   { q: "How far in advance should I book?", a: "For events of 25–40 guests, contact us at least 2–3 weeks ahead. For larger weddings and corporate dinners of 50–80 guests, 6–8 weeks ahead is recommended." }
 ];

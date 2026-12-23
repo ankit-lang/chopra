@@ -59,7 +59,7 @@ const faqs = [
   {
     question: 'Hoeveel gerechten staan er op het menu van Chopras?',
     answer:
-      '143 gerechten verdeeld over 13 categorieën. Curries, tandoori gerechten, biryani varianten, chaat, pani puri, soya chaap, naan en een volledige Indo Chinese kaart. Chopras is een van de weinige restaurants in Den Haag dat authentieke Indo Chinese keuken combineert met een volledig Noord-Indiaas menu.',
+      '144 gerechten verdeeld over 13 categorieën. Curries, tandoori gerechten, biryani varianten, chaat, pani puri, soya chaap, naan en een volledige Indo Chinese kaart. Chopras is een van de weinige restaurants in Den Haag dat authentieke Indo Chinese keuken combineert met een volledig Noord-Indiaas menu.',
   },
   {
     question: 'Wanneer is Chopras Indian Restaurant open in Den Haag?',
@@ -110,7 +110,7 @@ export default function BesteIndiaasPage({ params }: Props) {
             <div className="h-[1px] w-16 bg-gradient-to-l from-white/40 to-transparent" />
           </div>
           <p className="text-white/80 text-lg md:text-xl max-w-2xl mx-auto font-body font-light leading-relaxed mt-6 mb-10">
-            4,9 sterren op Google van 1400+ gasten. Volledig halal gecertificeerd. Noord-Indiaas koken zoals het hoort, op Leyweg 986 Den Haag.
+            4,9 sterren op Google van 1500+ gasten. Volledig halal gecertificeerd. Noord-Indiaas koken zoals het hoort, op Leyweg 986 Den Haag.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
@@ -256,7 +256,7 @@ export default function BesteIndiaasPage({ params }: Props) {
             <Link href={`${base}/contact`} className="text-[#06068a] font-semibold hover:underline">
               Leyweg 986 in Den Haag
             </Link>{' '}
-            is beoordeeld met 4,9 sterren op Google van meer dan 1100 gasten, een 8,7 op TheFork en Excellent op Tripadvisor. Het restaurant biedt 100% halal gecertificeerde Noord-Indiase gerechten bereid met dagelijks vers gemalen specerijen. Met een uitgebreid menu van 143 gerechten, waaronder vegetarische, veganistische en glutenvrije opties, is Chopras open van dinsdag tot en met zondag vanaf 16:30.
+            is beoordeeld met 4,9 sterren op Google van meer dan 1100 gasten, een 8,7 op TheFork en Excellent op Tripadvisor. Het restaurant biedt 100% halal gecertificeerde Noord-Indiase gerechten bereid met dagelijks vers gemalen specerijen. Met een uitgebreid menu van 144 gerechten, waaronder vegetarische, veganistische en glutenvrije opties, is Chopras open van dinsdag tot en met zondag vanaf 16:30.
           </p>
         </div>
       </section>
@@ -324,7 +324,7 @@ export default function BesteIndiaasPage({ params }: Props) {
             Kom zelf ontdekken waarom Den Haag kiest voor Chopras
           </h2>
           <p className="font-body text-white/85 text-lg leading-relaxed mb-8 max-w-2xl mx-auto">
-            Het beste Indiaas restaurant in Den Haag zit op Leyweg 986. Open dinsdag tot en met zondag vanaf 16:30. 4,9 sterren. 1400+ beoordelingen. Volledig halal gecertificeerd. Geen verdere overtuiging nodig. Kom langs.
+            Het beste Indiaas restaurant in Den Haag zit op Leyweg 986. Open dinsdag tot en met zondag vanaf 16:30. 4,9 sterren. 1500+ beoordelingen. Volledig halal gecertificeerd. Geen verdere overtuiging nodig. Kom langs.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     ? 'Indiaas Eten Bezorgen Den Haag | Snel Warm Bezorgd | Chopras'
     : 'Indian Food Delivery Den Haag | Fast Hot Delivery | Chopras'
   const description = isNl
-    ? 'Wilt u Indiaas eten laten bezorgen in Den Haag? Chopras Indian Restaurant bezorgt 143 authentieke halal gerechten via Thuisbezorgd en Uber Eats. Vers bereid en warm aan huis. Bestel nu.'
-    : 'Order Indian food delivery in Den Haag from Chopras Indian Restaurant. 143 authentic halal dishes delivered hot to your doorstep via Thuisbezorgd and Uber Eats. Order online.'
+    ? 'Wilt u Indiaas eten laten bezorgen in Den Haag? Chopras Indian Restaurant bezorgt 144 authentieke halal gerechten via Thuisbezorgd en Uber Eats. Vers bereid en warm aan huis. Bestel nu.'
+    : 'Order Indian food delivery in Den Haag from Chopras Indian Restaurant. 144 authentic halal dishes delivered hot to your doorstep via Thuisbezorgd and Uber Eats. Order online.'
 
   return {
     title,
@@ -110,8 +110,8 @@ export default function IndianFoodDeliveryPage({ params }: Props) {
           </h1>
           <p className="font-body text-white/85 text-lg md:text-xl mt-6 mb-8 max-w-2xl mx-auto leading-relaxed">
             {isNl
-              ? '143 authentieke halal gerechten vers bereid op Leyweg 986. Bestel via Thuisbezorgd of Uber Eats.'
-              : '143 authentic halal dishes made fresh at Leyweg 986. Order via Thuisbezorgd or Uber Eats.'}
+              ? '144 authentieke halal gerechten vers bereid op Leyweg 986. Bestel via Thuisbezorgd of Uber Eats.'
+              : '144 authentic halal dishes made fresh at Leyweg 986. Order via Thuisbezorgd or Uber Eats.'}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link

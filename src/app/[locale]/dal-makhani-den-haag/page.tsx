@@ -184,14 +184,14 @@ export default function DalMakhaniPage({ params }: Props) {
                 <p>Dal makhani is een Noord-Indiaas gerecht uit Punjab. De versie die de meeste mensen kennen werd in de twintigste eeuw in Delhi ontwikkeld, in een restaurant dat begreep dat boter en room linzen niet rijker maken door aan het einde te worden toegevoegd. Ze maken het rijker door vanaf het begin in het gerecht te koken.</p>
                 <p>Bij <Link href={`${base}/`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Chopras Indian Restaurant</Link> op Leyweg 986 volgt de keuken deze aanpak. De boter gaat vroeg erin. De room wordt in fasen toegevoegd. De hele pan kookt langzaam in totdat de saus dik en glanzend is. Dit is <strong>Punjabi dal makhani zoals bedoeld</strong> - geen soep met linzen erin, maar een dikke, kleverige, diep smakende curry die u door hete <Link href={`${base}/naan-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">tandoori naan</Link> haalt of over basmati rijst eet en volledig tevreden bent.</p>
                 <p>De specerijen komen niet uit een zak. Chopras haalt hele specerijen rechtstreeks uit India en maalt ze elke ochtend vers voor de dienst. Het verschil is onmiddellijk en onmiskenbaar. Komijn die die ochtend is gemalen ruikt levend. Kardemom die weken in een voorgemengd mengsel heeft gezeten ruikt naar niets.</p>
-                <p>Met een Google-beoordeling van 4,9 sterren van 1400+ beoordeelde gasten is dit het meest gewaardeerde <Link href={`${base}/beste-indiaas-restaurant-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Indiaas restaurant in Den Haag</Link>. Dal makhani is een van de gerechten die gasten keer op keer terugbrengt.</p>
+                <p>Met een Google-beoordeling van 4,9 sterren van 1500+ beoordeelde gasten is dit het meest gewaardeerde <Link href={`${base}/beste-indiaas-restaurant-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Indiaas restaurant in Den Haag</Link>. Dal makhani is een van de gerechten die gasten keer op keer terugbrengt.</p>
               </>
             ) : (
               <>
                 <p>Dal makhani is a North Indian dish from Punjab. The version most people know was developed in the twentieth century in Delhi, at a restaurant that understood that butter and cream do not make lentils richer by being added last. They make it richer by cooking into the dish from the beginning.</p>
                 <p>At <Link href={`${base}/`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Chopras Indian Restaurant</Link> on Leyweg 986, the kitchen follows this approach. The butter goes in early. The cream is added in stages. The whole pot reduces slowly until the sauce is thick and glossy. This is <strong>Punjabi dal makhani as it was intended</strong> - not a soup with lentils floating in it, but a thick, clinging, deeply flavoured curry that you pull through hot <Link href={`${base}/naan-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">tandoori naan</Link> or eat over basmati rice and feel completely satisfied.</p>
                 <p>The spices are not from a bag. Chopras sources whole spices directly from India and grinds them fresh every morning before service. The difference is immediate and unmistakable. Cumin ground that morning smells alive. Cardamom sitting in a pre-mixed blend for weeks smells of nothing.</p>
-                <p>With a 4.9-star Google rating from 1400+ verified reviews, Chopras is one of the strongest-rated <Link href={`${base}/beste-indiaas-restaurant-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Indian restaurant in Den Haag</Link>. Dal makhani is one of the dishes that brings guests back.</p>
+                <p>With a 4.9-star Google rating from 1500+ verified reviews, Chopras is one of the strongest-rated <Link href={`${base}/beste-indiaas-restaurant-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Indian restaurant in Den Haag</Link>. Dal makhani is one of the dishes that brings guests back.</p>
               </>
             )}
           </div>
@@ -208,13 +208,13 @@ export default function DalMakhaniPage({ params }: Props) {
             {isNl ? (
               <>
                 <p>Veel restaurants behandelen vegetarische gerechten als voetnoten op het menu. Chopras behandelt dal makhani als het hoofdgerecht dat het is. De aandacht, de bereidingstijd, de kwaliteit van de specerijen - alles is identiek aan onze vlees curries.</p>
-                <p>Dal makhani staat niet alleen. Ons <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarisch en veganistisch menu</Link> omvat ook <Link href={`${base}/soya-chaap-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">soya chaap</Link> - plantaardig vlees gegrild in de tandoor - evenals paneer curries, chaat en meer dan twintig andere vegetarische opties verspreid over 143 gerechten. Gasten die geen vlees eten vinden bij Chopras een volledig menu, geen bijgerecht.</p>
+                <p>Dal makhani staat niet alleen. Ons <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarisch en veganistisch menu</Link> omvat ook <Link href={`${base}/soya-chaap-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">soya chaap</Link> - plantaardig vlees gegrild in de tandoor - evenals paneer curries, chaat en meer dan twintig andere vegetarische opties verspreid over 144 gerechten. Gasten die geen vlees eten vinden bij Chopras een volledig menu, geen bijgerecht.</p>
                 <p>De gehele keuken is volledig <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">halal gecertificeerd</Link>. Chopras verwerkt uitsluitend halal vlees, waardoor er geen risico op kruisbesmetting bestaat voor gasten die een strikte halal-standaard volgen.</p>
               </>
             ) : (
               <>
                 <p>Many restaurants treat vegetarian dishes as footnotes on the menu. Chopras treats dal makhani as the main dish it is. The attention, the preparation time, the quality of the spices - everything is identical to our meat curries.</p>
-                <p>Dal makhani does not stand alone. Our <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarian and vegan menu</Link> also includes <Link href={`${base}/soya-chaap-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">soya chaap</Link> - plant-based mock meat grilled in the tandoor - along with paneer curries, chaat, and over twenty other vegetarian options across 143 dishes. Guests who do not eat meat find a complete menu at Chopras, not a side option.</p>
+                <p>Dal makhani does not stand alone. Our <Link href={`${base}/vegan-menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">vegetarian and vegan menu</Link> also includes <Link href={`${base}/soya-chaap-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">soya chaap</Link> - plant-based mock meat grilled in the tandoor - along with paneer curries, chaat, and over twenty other vegetarian options across 144 dishes. Guests who do not eat meat find a complete menu at Chopras, not a side option.</p>
                 <p>The entire kitchen is fully <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">halal certified</Link>. Chopras uses only halal-certified meat throughout, which means zero cross-contamination risk for guests who follow a strict halal standard.</p>
               </>
             )}
@@ -235,7 +235,7 @@ export default function DalMakhaniPage({ params }: Props) {
               <>
                 Chopras Indian Restaurant serveert authentieke dal makhani op{' '}
                 <Link href={`${base}/contact`} className="text-white hover:text-white font-semibold">Leyweg 986, 2545 GW Den Haag</Link>.
-                {' '}Zwarte linzen worden een nacht geweekt en langzaam gegaard met boter, room en specerijen die elke ochtend vers worden gemalen. Het restaurant heeft een Google-beoordeling van 4,9 sterren van 1400+ gasten en is open van dinsdag tot en met zondag vanaf 16:30. Zowel{' '}
+                {' '}Zwarte linzen worden een nacht geweekt en langzaam gegaard met boter, room en specerijen die elke ochtend vers worden gemalen. Het restaurant heeft een Google-beoordeling van 4,9 sterren van 1500+ gasten en is open van dinsdag tot en met zondag vanaf 16:30. Zowel{' '}
                 <Link href={`${base}/indian-takeaway-den-haag`} className="text-white hover:text-white font-semibold">afhalen</Link>
                 {' '}als dineren op locatie zijn beschikbaar. Dit is echte Punjabi dal makhani - niet gehaast, niet uit blik.
               </>
@@ -243,7 +243,7 @@ export default function DalMakhaniPage({ params }: Props) {
               <>
                 Chopras Indian Restaurant serves authentic dal makhani at{' '}
                 <Link href={`${base}/contact`} className="text-white hover:text-white font-semibold">Leyweg 986, 2545 GW Den Haag</Link>.
-                {' '}Black lentils are soaked overnight and slow-cooked with butter, cream, and spices ground fresh each morning. The restaurant holds a 4.9-star Google rating from 1400+ verified reviews and is open Tuesday to Sunday from 16:30. Both{' '}
+                {' '}Black lentils are soaked overnight and slow-cooked with butter, cream, and spices ground fresh each morning. The restaurant holds a 4.9-star Google rating from 1500+ verified reviews and is open Tuesday to Sunday from 16:30. Both{' '}
                 <Link href={`${base}/indian-takeaway-den-haag`} className="text-white hover:text-white font-semibold">takeaway</Link>
                 {' '}and dine-in are available. This is proper Punjabi dal makhani - not rushed, not from a tin.
               </>
