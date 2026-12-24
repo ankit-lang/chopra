@@ -334,7 +334,7 @@ export default function LocaleContactPage({ params }: Props) {
               <Link href={`tel:${RESTAURANT.contact.phone}`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 +31 6 30645930
               </Link>{' '}
-              of <EmailLink />. Het restaurant is gevestigd op Leyweg 986, 2545 GW Den Haag. Reserveringen zijn mogelijk via het formulier bovenaan deze pagina. Open van dinsdag tot en met zondag van 16:30 tot 22:30. Betaald parkeren beschikbaar in de omgeving van Leyweg. Beoordeeld met 4,9 sterren van meer dan 1100 gasten op Google. Voor{' '}
+              of <EmailLink />. Het restaurant is gevestigd op Leyweg 986, 2545 GW Den Haag. Reserveringen zijn mogelijk via het formulier bovenaan deze pagina. Open van dinsdag tot en met zondag van 16:30 tot 22:30. Betaald parkeren beschikbaar in de omgeving van Leyweg. Beoordeeld met 4,9 sterren van meer dan 1500 gasten op Google. Voor{' '}
               <Link href={`${base}/catering`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 Indiaas catering of privé-evenementen in Den Haag
               </Link>
@@ -346,7 +346,7 @@ export default function LocaleContactPage({ params }: Props) {
               <Link href={`tel:${RESTAURANT.contact.phone}`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 +31 6 30645930
               </Link>{' '}
-              or <EmailLink />. The restaurant is at Leyweg 986, 2545 GW Den Haag. Reservations can be made using the form at the top of this page. Open Tuesday to Sunday from 16:30 to 22:30. Paid parking is available in the Leyweg area. Rated 4.9 stars from over 1100 verified guests on Google. For{' '}
+              or <EmailLink />. The restaurant is at Leyweg 986, 2545 GW Den Haag. Reservations can be made using the form at the top of this page. Open Tuesday to Sunday from 16:30 to 22:30. Paid parking is available in the Leyweg area. Rated 4.9 stars from over 1500 verified guests on Google. For{' '}
               <Link href={`${base}/catering`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 Indian catering or private events in Den Haag
               </Link>

@@ -32,7 +32,7 @@ const faqsEn = [
 const faqsNl = [
   {
     question: 'Is er een goed Indiaas restaurant bij Zoetermeer?',
-    answer: 'Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van centraal Zoetermeer via de A12. Beoordeeld met 4,9 sterren door meer dan 1100 geverifieerde gasten op Google, serveert Chopras 144 halal-gecertificeerde gerechten uit een keuken die elke ochtend kruiden vers maalt. Open van dinsdag tot en met zondag van 16:30 tot 22:30. Betaald parkeren is beschikbaar in de omgeving van Leyweg.',
+    answer: 'Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van centraal Zoetermeer via de A12. Beoordeeld met 4,9 sterren door meer dan 1500 geverifieerde gasten op Google, serveert Chopras 144 halal-gecertificeerde gerechten uit een keuken die elke ochtend kruiden vers maalt. Open van dinsdag tot en met zondag van 16:30 tot 22:30. Betaald parkeren is beschikbaar in de omgeving van Leyweg.',
   },
   {
     question: 'Hoe kom ik van Zoetermeer naar Chopras Indian Restaurant?',
@@ -168,7 +168,7 @@ export default function IndianRestaurantZoetermeerPage({ params }: Props) {
           {isNl ? (
             <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
               Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van centraal Zoetermeer via de A12.
-              Beoordeeld met 4,9 sterren door meer dan 1100 geverifieerde gasten op Google, serveert Chopras 144{' '}
+              Beoordeeld met 4,9 sterren door meer dan 1500 geverifieerde gasten op Google, serveert Chopras 144{' '}
               <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 halal-gecertificeerde gerechten
               </Link>{' '}
@@ -256,7 +256,7 @@ export default function IndianRestaurantZoetermeerPage({ params }: Props) {
                 <strong className="text-white">Volledige halalcertificering, niet selectief.</strong> Halal bij Chopras is geen menu-optie. Het is de gehele keuken. Elke vleesleverancier, elk gerecht, elk bereidingsoppervlak. Er is geen risico op kruisbesmetting omdat er nergens op de locatie niet-halaals vlees aanwezig is. Families uit Zoetermeer die bevestigd halal voedsel vereisen, kunnen het volledige menu van 144 gerechten zonder voorbehoud bestellen.
               </p>
               <p className="font-body text-white/85 text-lg leading-relaxed">
-                <strong className="text-white">4,9 sterren van meer dan 1100 gasten.</strong> Geen enkel ander Indiaas restaurant in Den Haag heeft zowel de beoordeling als het volume aan beoordelingen dat Chopras heeft. Een hoge beoordeling met weinig reviews is onbetrouwbaar. Meer dan 1100 gasten over meerdere maanden is een gegeven dat moeilijk te fabriceren en nog moeilijker te handhaven is.
+                <strong className="text-white">4,9 sterren van meer dan 1500 gasten.</strong> Geen enkel ander Indiaas restaurant in Den Haag heeft zowel de beoordeling als het volume aan beoordelingen dat Chopras heeft. Een hoge beoordeling met weinig reviews is onbetrouwbaar. Meer dan 1500 gasten over meerdere maanden is een gegeven dat moeilijk te fabriceren en nog moeilijker te handhaven is.
               </p>
             </div>
           ) : (

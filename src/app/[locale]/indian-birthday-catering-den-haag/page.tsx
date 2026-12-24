@@ -178,7 +178,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
                 de curry&apos;s worden bereid volgens dezelfde standaard als het eten dat wij in het restaurant serveren. Omdat het ook echt hetzelfde is.
               </p>
               <p>
-                Chopras Indian Restaurant heeft 4.9 sterren van meer dan 1100 geverifieerde Google-recensies. Die beoordeling is opgebouwd gerecht voor gerecht, feest voor feest. Als wij{' '}
+                Chopras Indian Restaurant heeft 4.9 sterren van meer dan 1500 geverifieerde Google-recensies. Die beoordeling is opgebouwd gerecht voor gerecht, feest voor feest. Als wij{' '}
                 <Link href={`${base}/catering`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">verjaardagseten in Den Haag</Link>{' '}
                 verzorgen, gaan dezelfde keuken en dezelfde standaard mee.
               </p>
@@ -195,7 +195,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
                 the curries are cooked to the same standard as the food we serve inside the restaurant. Because they are.
               </p>
               <p>
-                Chopras Indian Restaurant has 4.9 stars from over 1100 verified Google reviews. That rating was built dish by dish, celebration by celebration. When we provide{' '}
+                Chopras Indian Restaurant has 4.9 stars from over 1500 verified Google reviews. That rating was built dish by dish, celebration by celebration. When we provide{' '}
                 <Link href={`${base}/catering`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">birthday catering in Den Haag</Link>,
                 the same kitchen and the same standard comes with us.
               </p>
@@ -332,7 +332,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
           {isNl ? (
             <div className="space-y-5 font-body !text-white/80 text-lg leading-relaxed">
               <p className='text-white/80'>
-                <strong className="text-white">4.9 sterren van meer dan 1100 geverifieerde Google-recensies.</strong>{' '}
+                <strong className="text-white">4.9 sterren van meer dan 1500 geverifieerde Google-recensies.</strong>{' '}
                 Dat is geen recente boost. Dat is de consistente beoordeling van een restaurant dat zijn standaard heeft gehandhaafd vanaf de eerste dag van dienst in 2023.
               </p>
               <p className='text-white/80'>
@@ -345,7 +345,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
           ) : (
             <div className="space-y-5 font-body !text-white/80 text-lg leading-relaxed">
               <p className='text-white/80'>
-                <strong className="text-white">4.9 stars from over 1100 verified Google reviews.</strong>{' '}
+                <strong className="text-white">4.9 stars from over 1500 verified Google reviews.</strong>{' '}
                 That is not a recent boost. That is the consistent rating of a restaurant that has held its standard from the first day of service in 2023.
               </p>
               <p className='text-white/80'>
@@ -373,7 +373,7 @@ export default function IndianBirthdayCateringPage({ params }: Props) {
               <Link href={`${base}/catering`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Indiaas verjaardagseten</Link>{' '}
               voor groepen van 25 tot 80 gasten. Het eten wordt bereid in de restaurantkeuken, warm bezorgd en opgezet op jouw locatie. Alle gerechten zijn{' '}
               <Link href={`${base}/halal-food-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">halal gecertificeerd</Link>.
-              Chopras heeft een Google-beoordeling van 4.9 sterren van meer dan 1100 recensies en bedient Den Haag, Rijswijk, Delft, Zoetermeer, Voorburg en Leidschendam. Het restaurant is open dinsdag tot en met zondag vanaf 16:30.
+              Chopras heeft een Google-beoordeling van 4.9 sterren van meer dan 1500 recensies en bedient Den Haag, Rijswijk, Delft, Zoetermeer, Voorburg en Leidschendam. Het restaurant is open dinsdag tot en met zondag vanaf 16:30.
             </p>
           ) : (
             <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">

@@ -12330,7 +12330,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
   <li>Corporate event catering</li>
 </ul>
 
-<p>The restaurant also highlights a 4.9-star Google rating and 1,100+ reviews, reflecting its strong local reputation.</p>
+<p>The restaurant also highlights a 4.9-star Google rating and 1500+ reviews, reflecting its strong local reputation.</p>
 
 <p>For someone searching online for an <strong>Indian restaurant in The Hague for private events</strong>, these practical details matter more than simply having a large menu.</p>
 
@@ -13905,7 +13905,7 @@ Geopend van dinsdag tot en met zondag, 16:30 &ndash; 22:30.</p>
 
 <h2>Hoe Vind Ik Goede Indiaas Catering in Den Haag?</h2>
 
-<p>Goede Indiaas catering in Den Haag begint bij een keuken die specerijen dagelijks vers maalt vanuit hele specerijen die rechtstreeks uit India worden ingevoerd, en die volledig halal gecertificeerd is. Chopras Indian Restaurant op <a href="https://chopras.nl/nl/contact">Leyweg 986, 2545 GW Den Haag</a> verzorgt professionele Indiase catering voor evenementen van 25 tot 80 gasten in Den Haag en omgeving. Het restaurant scoort 4.9 sterren op basis van 1100 of meer Google recensies en is geopend van dinsdag tot en met zondag vanaf 16:30 uur. Vraag een vrijblijvende offerte aan via de <a href="https://chopras.nl/nl/catering">cateringpagina</a>.</p>
+<p>Goede Indiaas catering in Den Haag begint bij een keuken die specerijen dagelijks vers maalt vanuit hele specerijen die rechtstreeks uit India worden ingevoerd, en die volledig halal gecertificeerd is. Chopras Indian Restaurant op <a href="https://chopras.nl/nl/contact">Leyweg 986, 2545 GW Den Haag</a> verzorgt professionele Indiase catering voor evenementen van 25 tot 80 gasten in Den Haag en omgeving. Het restaurant scoort 4.9 sterren op basis van 1500 of meer Google recensies en is geopend van dinsdag tot en met zondag vanaf 16:30 uur. Vraag een vrijblijvende offerte aan via de <a href="https://chopras.nl/nl/catering">cateringpagina</a>.</p>
 
 <h2>Veelgestelde Vragen Over Indiaas Catering in Den Haag</h2>
 

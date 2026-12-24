@@ -312,7 +312,7 @@ export default function IndianWeddingCateringPage({ params }: Props) {
                   resultaat.
                 </p>
                 <p>
-                  Chopras heeft een 4,9-sterrenbeoordeling op Google van meer dan 1100 geverifieerde
+                  Chopras heeft een 4,9-sterrenbeoordeling op Google van meer dan 1500 geverifieerde
                   beoordelingen. Gasten die terugkomen voor een bruiloft hebben dit restaurant al
                   meegemaakt via het{' '}
                   <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
@@ -505,7 +505,7 @@ export default function IndianWeddingCateringPage({ params }: Props) {
                 </Link>
                 . Het team cater voor nikah-recepties, walima-diners, sangeet-avonden en bruiloftsdiners
                 voor groepen van 25 tot 80 gasten. Al het vlees is halal gecertificeerd. Het restaurant
-                heeft een 4,9-sterrenbeoordeling van meer dan 1100 Google-beoordelingen en is geopend
+                heeft een 4,9-sterrenbeoordeling van meer dan 1500 Google-beoordelingen en is geopend
                 van dinsdag tot en met zondag van 16:30 tot 22:30. Vraag een bruiloftsofferte aan via het{' '}
                 <Link href={`${base}/catering#catering-form`} className="text-white hover:text-white font-semibold">
                   cateringformulier

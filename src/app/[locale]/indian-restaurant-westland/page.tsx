@@ -32,7 +32,7 @@ const faqsEn = [
 const faqsNl = [
   {
     question: 'Is er een Indiaas restaurant bij Westland?',
-    answer: 'Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van Westland via de N211. Er is geen vergelijkbaar Indiaas restaurant binnen de gemeente Westland zelf. Chopras serveert 144 halal-gecertificeerde gerechten, heeft een 4,9-sterrenbeoordeling van meer dan 1100 geverifieerde Google-reviews en maalt elke ochtend kruiden vers. Open van dinsdag tot en met zondag van 16:30 tot 22:30.',
+    answer: 'Chopras Indian Restaurant op Leyweg 986 in Den Haag is 20 minuten rijden van Westland via de N211. Er is geen vergelijkbaar Indiaas restaurant binnen de gemeente Westland zelf. Chopras serveert 144 halal-gecertificeerde gerechten, heeft een 4,9-sterrenbeoordeling van meer dan 1500 geverifieerde Google-reviews en maalt elke ochtend kruiden vers. Open van dinsdag tot en met zondag van 16:30 tot 22:30.',
   },
   {
     question: 'Hoe kom ik van Westland naar Chopras Indian Restaurant?',
@@ -182,7 +182,7 @@ export default function IndianRestaurantWestlandPage({ params }: Props) {
               <Link href={`${base}/menu`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">
                 volledige menu van 144 gerechten
               </Link>.{' '}
-              Beoordeeld met 4,9 sterren door meer dan 1100 geverifieerde gasten op Google.
+              Beoordeeld met 4,9 sterren door meer dan 1500 geverifieerde gasten op Google.
               Open dinsdag tot en met zondag van 16:30 tot 22:30.
             </p>
           ) : (
@@ -275,7 +275,7 @@ export default function IndianRestaurantWestlandPage({ params }: Props) {
                 <strong className="text-white">Volledige halalcertificering, niet selectief.</strong> Halal bij Chopras is geen menu-optie. Het is de gehele keuken. Elke vleesleverancier, elk gerecht, elk bereidingsoppervlak. Er is geen risico op kruisbesmetting omdat er nergens op de locatie niet-halaals vlees aanwezig is. Families uit Westland die bevestigd halal voedsel vereisen, kunnen het volledige menu van 144 gerechten zonder voorbehoud bestellen.
               </p>
               <p className="font-body text-white/85 text-lg leading-relaxed">
-                <strong className="text-white">4,9 sterren van meer dan 1100 gasten.</strong> Geen enkel ander Indiaas restaurant in Den Haag heeft zowel de beoordeling als het volume aan beoordelingen dat Chopras heeft. Een hoge beoordeling met weinig reviews is onbetrouwbaar. Meer dan 1100 gasten over meerdere maanden is een gegeven dat moeilijk te fabriceren en nog moeilijker te handhaven is.
+                <strong className="text-white">4,9 sterren van meer dan 1500 gasten.</strong> Geen enkel ander Indiaas restaurant in Den Haag heeft zowel de beoordeling als het volume aan beoordelingen dat Chopras heeft. Een hoge beoordeling met weinig reviews is onbetrouwbaar. Meer dan 1500 gasten over meerdere maanden is een gegeven dat moeilijk te fabriceren en nog moeilijker te handhaven is.
               </p>
             </div>
           ) : (

@@ -142,7 +142,7 @@ export default function IndianRestaurantDelftPage({ params }: Props) {
             style={{ textShadow: '0 1px 4px rgba(0,0,0,0.7)' }}
           >
             {isNl
-              ? 'Authentiek Noord-Indiaas eten, volledig halal gecertificeerd, 4,9 sterren van meer dan 1100 beoordelingen. Leyweg 986, Den Haag - direct bereikbaar vanuit Delft via de A13.'
+              ? 'Authentiek Noord-Indiaas eten, volledig halal gecertificeerd, 4,9 sterren van meer dan 1500 beoordelingen. Leyweg 986, Den Haag - direct bereikbaar vanuit Delft via de A13.'
               : 'Authentic North Indian food near Delft Centrum, fully halal certified, with easy access from Delft University (TU Delft). Chopras Indian Restaurant in Den Haag is approximately 15 minutes from Delft via the A13.'}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -212,7 +212,7 @@ export default function IndianRestaurantDelftPage({ params }: Props) {
           {isNl ? (
             <div className="space-y-6">
               <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
-                De 4,9-sterren Google-beoordeling van meer dan 1100 geverifieerde beoordelingen is het getal dat er het meest toe doet. Hoge beoordelingen met weinig recensies zijn gebruikelijk en eenvoudig te behalen. Meer dan 1100 beoordelingen bij 4,9 sterren betekent een aanhoudende standaard over honderden afzonderlijke avonden, niet een geluksstuk.
+                De 4,9-sterren Google-beoordeling van meer dan 1500 geverifieerde beoordelingen is het getal dat er het meest toe doet. Hoge beoordelingen met weinig recensies zijn gebruikelijk en eenvoudig te behalen. Meer dan 1500 beoordelingen bij 4,9 sterren betekent een aanhoudende standaard over honderden afzonderlijke avonden, niet een geluksstuk.
               </p>
               <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
                 De keuken draait op een specifieke discipline. Kruiden worden rechtstreeks uit India betrokken en elke ochtend vers gemalen voordat de service begint. De vluchtige aromatische verbindingen in komijn, kardemom en koriander beginnen binnen uren na het malen te verdampen. Voorgemengsde blends van leveranciers zijn de kortcut die de meeste restaurants nemen. Chopras doet dat niet.
@@ -335,7 +335,7 @@ export default function IndianRestaurantDelftPage({ params }: Props) {
             <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
               Ja.{' '}
               <Link href={`${base}/`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Chopras Indian Restaurant</Link>{' '}
-              op Leyweg 986, Den Haag ligt 15 minuten van het centrum van Delft via de A13. Beoordeeld met 4,9 sterren van meer dan 1100 Google-beoordelingen en volledig halal gecertificeerd, serveert Chopras een menu van 144 Noord-Indiaase gerechten, waaronder biryani, tandoori en Indo-Chinese gerechten. Open dinsdag tot en met zondag van 16:30 tot 22:30. Betaald parkeren beschikbaar in de omgeving van Leyweg.{' '}
+              op Leyweg 986, Den Haag ligt 15 minuten van het centrum van Delft via de A13. Beoordeeld met 4,9 sterren van meer dan 1500 Google-beoordelingen en volledig halal gecertificeerd, serveert Chopras een menu van 144 Noord-Indiaase gerechten, waaronder biryani, tandoori en Indo-Chinese gerechten. Open dinsdag tot en met zondag van 16:30 tot 22:30. Betaald parkeren beschikbaar in de omgeving van Leyweg.{' '}
               <Link href={`${base}/contact`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">Reserveer een tafel</Link>{' '}
               of bel +31 6 30645930.
             </p>

@@ -634,7 +634,7 @@ Search Intent: Transactional
 Content Angle: Corporate event catering in Den Haag that impresses clients and works for diverse teams — halal certified, vegetarian options, professional service. Chopras handles the food; you handle the agenda.
 Primary Keyword: Corporate events Den Haag
 Secondary Keywords: Indian corporate catering Den Haag, zakelijk evenement Den Haag, bedrijfsfeest catering Den Haag, corporate dinner Den Haag, diplomatic catering Den Haag
-LSI / Related Terms: team dinner, client entertainment, corporate lunch, private dining, 15 to 80 guests, halal certified, professional service, Leyweg 986, Peace Palace area
+LSI / Related Terms: team dinner, client entertainment, corporate lunch, private dining, 25 to 50 guests, halal certified, professional service, Leyweg 986, Peace Palace area
 Competing URL: https://www.indiancurryclub.nl
 Internal Links: sitemap
 Audience: Corporate HR managers, executive assistants, event coordinators, diplomatic staff near Peace Palace
@@ -645,7 +645,7 @@ Tone Notes: Professional and efficient. Corporate buyers want reliability. Lead 
 Schema Type: Service + FAQPage
 Word Count: 1100 to 1200
 CTA Goal: Request a corporate catering quote
-Available Proof: 4.9 stars 1500+ reviews, halal certified, vegetarian options, 15 to 80 guests, private hall, near Peace Palace, Leyweg 986
+Available Proof: 4.9 stars 1500+ reviews, halal certified, vegetarian options, 25 to 50 guests, private hall, near Peace Palace, Leyweg 986
 Do Not Include: fake minimum guest claims, competitor names
 ```
 

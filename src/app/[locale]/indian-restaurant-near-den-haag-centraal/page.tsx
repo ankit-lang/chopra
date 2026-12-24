@@ -130,8 +130,8 @@ export default function IndianRestaurantCentraalPage({ params }: Props) {
           </div>
           <p className="font-body text-white/85 text-lg leading-relaxed mt-6 mb-8 max-w-2xl mx-auto">
             {isNl
-              ? 'Vijftien minuten met de tram van Den Haag Centraal. Beoordeeld met 4,9 sterren door meer dan 1100 gasten. Volledig halal gecertificeerd. Chopras Indian Restaurant op Leyweg 986.'
-              : 'Fifteen minutes by tram from Den Haag Centraal. Rated 4.9 stars by over 1100 guests. Fully halal certified. Chopras Indian Restaurant at Leyweg 986.'}
+              ? 'Vijftien minuten met de tram van Den Haag Centraal. Beoordeeld met 4,9 sterren door meer dan 1500 gasten. Volledig halal gecertificeerd. Chopras Indian Restaurant op Leyweg 986.'
+              : 'Fifteen minutes by tram from Den Haag Centraal. Rated 4.9 stars by over 1500 guests. Fully halal certified. Chopras Indian Restaurant at Leyweg 986.'}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
@@ -167,7 +167,7 @@ export default function IndianRestaurantCentraalPage({ params }: Props) {
                 Onze <Link href={`${base}/biryani-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">biryani</Link>, <Link href={`${base}/butter-chicken-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">butter chicken</Link> en <Link href={`${base}/tandoori-den-haag`} className="text-[#06068a] hover:text-[#0000B3] font-semibold">tandoori</Link> worden bereid met kruiden die rechtstreeks uit India komen en elke ochtend vers worden gemalen in onze keuken. Niet uit een zakje. Niet van een leveranciersmengsel. Dit is het verschil dat forenzen en toeristen keer op keer terugbrengt naar Leyweg.
               </p>
               <p className="font-body text-[#1A1A1A]/70 text-lg leading-relaxed">
-                Met 4,9 sterren van meer dan 1100 beoordelingen op Google is Chopras Indian Restaurant het best beoordeelde Indiase restaurant in Den Haag. Geen enkel ander restaurant in de stad combineert deze beoordeling met dit volume aan reviews. Een hoge beoordeling met weinig reviews zegt niets. Chopras heeft beide.
+                Met 4,9 sterren van meer dan 1500 beoordelingen op Google is Chopras Indian Restaurant het best beoordeelde Indiase restaurant in Den Haag. Geen enkel ander restaurant in de stad combineert deze beoordeling met dit volume aan reviews. Een hoge beoordeling met weinig reviews zegt niets. Chopras heeft beide.
               </p>
             </div>
           ) : (
@@ -301,11 +301,11 @@ export default function IndianRestaurantCentraalPage({ params }: Props) {
           </h2>
           {isNl ? (
             <p className="font-body text-white/85 text-lg leading-relaxed">
-              Ja. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> op Leyweg 986, Den Haag, is het best beoordeelde Indiase restaurant in de stad, met 4,9 sterren van meer dan 1100 gasten op Google. De keuken is volledig halal gecertificeerd en serveert <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">144 gerechten</Link> uit de Noord-Indiase traditie. Openingstijden zijn dinsdag tot en met zondag van 16:30 tot 22:30. Chopras is vijftien minuten met de tram bereikbaar vanuit Den Haag Centraal. Betaald parkeren is beschikbaar in de omgeving van Leyweg.
+              Ja. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> op Leyweg 986, Den Haag, is het best beoordeelde Indiase restaurant in de stad, met 4,9 sterren van meer dan 1500 gasten op Google. De keuken is volledig halal gecertificeerd en serveert <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">144 gerechten</Link> uit de Noord-Indiase traditie. Openingstijden zijn dinsdag tot en met zondag van 16:30 tot 22:30. Chopras is vijftien minuten met de tram bereikbaar vanuit Den Haag Centraal. Betaald parkeren is beschikbaar in de omgeving van Leyweg.
             </p>
           ) : (
             <p className="font-body text-white/85 text-lg leading-relaxed">
-              Yes. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> at Leyweg 986, Den Haag, is one of the strongest-rated Indian restaurants in the city, with 4.9 stars from over 1100 verified Google reviews. The kitchen is fully halal certified and serves <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">144 dishes</Link> from the North Indian tradition. Open Tuesday to Sunday from 16:30 to 22:30. Chopras is fifteen minutes by tram from Den Haag Centraal station. Paid parking is available in the Leyweg area.
+              Yes. <Link href={`${base}/`} className="text-white hover:text-white font-semibold">Chopras Indian Restaurant</Link> at Leyweg 986, Den Haag, is one of the strongest-rated Indian restaurants in the city, with 4.9 stars from over 1500 verified Google reviews. The kitchen is fully halal certified and serves <Link href={`${base}/menu`} className="text-white hover:text-white font-semibold">144 dishes</Link> from the North Indian tradition. Open Tuesday to Sunday from 16:30 to 22:30. Chopras is fifteen minutes by tram from Den Haag Centraal station. Paid parking is available in the Leyweg area.
             </p>
           )}
         </div>

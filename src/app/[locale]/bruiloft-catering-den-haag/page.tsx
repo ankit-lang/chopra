@@ -153,7 +153,7 @@ export default function BruiloftCateringPage({ params }: Props) {
             <div className="bg-white/10 rounded-xl p-6 border border-white/30">
               <p className="font-heading text-3xl text-white mb-3 leading-[1.3]">4.9 Sterren</p>
               <p className="font-body text-white/85 text-base leading-relaxed">
-                Meer dan 1100 geverifieerde gasten beoordelen ons eten en service met een 4.9 op Google.
+                Meer dan 1500 geverifieerde gasten beoordelen ons eten en service met een 4.9 op Google.
               </p>
             </div>
             <div className="bg-white/10 rounded-xl p-6 border border-white/30">
