@@ -2,11 +2,313 @@ import type { BlogPost } from '@/types'
 
 export const blogPosts: BlogPost[] = ([
   {
+    slug: "indo-chinese-food-den-haag",
+    title: "Indo-Chinese Food in Den Haag: Discover the Best of Two Food Cultures",
+    metaTitle: "Indo-Chinese Food in Den Haag | Chopras Indian Restaurant",
+    metaDescription: "Indo-Chinese food in Den Haag at Chopras Indian Restaurant. Chilli paneer, chilli chicken, spring rolls and noodles at Leyweg 986. Order online today.",
+    h1: "Indo-Chinese Food in Den Haag: Discover the Best of Two Food Cultures",
+    primaryKeyword: "Indo-Chinese food Den Haag",
+    keywords: [
+      "Indo-Chinese food in Den Haag",
+      "Best Indo Chinese food Den Haag",
+      "Vegetarian Indo Chinese food Den Haag",
+      "Indian Chinese food Den Haag",
+      "Chinese food Den Haag"
+    ],
+
+    titleNl: "Indo-Chinees Eten in Den Haag: Het Beste van Twee Keukens",
+    metaTitleNl: "Indo-Chinees Eten in Den Haag | Chopras Indian Restaurant",
+    metaDescriptionNl: "Indo-Chinees eten in Den Haag bij Chopras Indian Restaurant. Chilli paneer, chilli chicken, loempia's en noedels aan de Leyweg 986. Bestel vandaag online.",
+    h1Nl: "Indo-Chinees Eten in Den Haag: Het Beste van Twee Keukens",
+    primaryKeywordNl: "Indo-Chinees eten Den Haag",
+    excerptNl: "Indo-Chinees eten in Den Haag bij Chopras Indian Restaurant. Chilli paneer, chilli chicken, loempia's en noedels aan de Leyweg 986. Bestel vandaag online.",
+    language: 'en' as const,
+    publishedAt: "2026-12-28",
+    readingTime: 6,
+    author: "Arun Chopra",
+    image: "/images/blog/28dec.jpg",
+    excerpt: "Indo-Chinese food in Den Haag at Chopras Indian Restaurant. Chilli paneer, chilli chicken, spring rolls and noodles at Leyweg 986. Order online today.",
+    faqs: [
+      {
+        question: "Does Chopras Indian Restaurant offer catering services?",
+        answer: "Yes. Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag offers Indian catering for weddings, baby showers, birthdays, family celebrations, corporate events and private gatherings, with halal, vegetarian and vegan options."
+      },
+      {
+        question: "Does Chopras Indian Restaurant provide catering across the Netherlands?",
+        answer: "Yes. Chopras Indian Restaurant caters in Den Haag and nearby areas, and off-site catering elsewhere in the Netherlands can be arranged depending on the order size, event location and requirements."
+      },
+      {
+        question: "How many guests can be accommodated for private gatherings?",
+        answer: "The private party hall at Chopras Indian Restaurant in Den Haag is suitable for 25 to 50 guests. Contact the restaurant to discuss your date, menu and event requirements."
+      },
+      {
+        question: "Are vegetarian, vegan and gluten-free options available?",
+        answer: "Yes. Chopras Indian Restaurant offers vegetarian dishes, selected vegan and gluten-free dishes, and lactose-free and Jain food options on request. Share your dietary requirements when you book or order, so the kitchen can plan for them."
+      },
+      {
+        question: "Which Indo-Chinese dishes does Chopras Indian Restaurant serve?",
+        answer: "The Indo-Chinese menu at Chopras Indian Restaurant in Den Haag includes Chilli Paneer, Chilli Chicken, Veg Noodles, Chicken Spring Roll and Veg Spring Roll, alongside Veg Fried Rice and Veg Manchow Soup. All meat is halal certified."
+      }
+    ],
+    faqsNl: [
+      {
+        question: "Verzorgt Chopras Indian Restaurant catering?",
+        answer: "Ja. Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag verzorgt Indiase catering voor bruiloften, babyshowers, verjaardagen, familiefeesten, bedrijfsevenementen en besloten bijeenkomsten, met halal, vegetarische en veganistische opties."
+      },
+      {
+        question: "Verzorgt Chopras Indian Restaurant catering in heel Nederland?",
+        answer: "Ja. Chopras Indian Restaurant verzorgt catering in Den Haag en omgeving, en catering elders in Nederland is mogelijk afhankelijk van de omvang van de bestelling, de locatie en de wensen."
+      },
+      {
+        question: "Hoeveel gasten kunnen er terecht voor een besloten feest?",
+        answer: "De privé feestzaal van Chopras Indian Restaurant in Den Haag is geschikt voor 25 tot 50 gasten. Neem contact op met het restaurant om uw datum, menu en wensen te bespreken."
+      },
+      {
+        question: "Zijn er vegetarische, veganistische en glutenvrije opties?",
+        answer: "Ja. Chopras Indian Restaurant biedt vegetarische gerechten, een selectie veganistische en glutenvrije gerechten, en op verzoek lactosevrije en Jain gerechten. Geef uw dieetwensen door bij het reserveren of bestellen, zodat de keuken er rekening mee kan houden."
+      },
+      {
+        question: "Welke Indo-Chinese gerechten serveert Chopras Indian Restaurant?",
+        answer: "Het Indo-Chinese menu van Chopras Indian Restaurant in Den Haag bevat Chilli Paneer, Chilli Chicken, Veg Noodles, Chicken Spring Roll en Veg Spring Roll, naast Veg Fried Rice en Veg Manchow Soup. Al het vlees is halal gecertificeerd."
+      }
+    ],
+    content: `
+<img src="/images/blog/28dec.jpg" alt="Indo-Chinese food in Den Haag at Chopras Indian Restaurant with spring rolls and chilli paneer" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>Indo-Chinese cuisine brings together the bold spices of Indian cooking and the flavours of Chinese food. From spicy noodles and crispy starters to flavourful rice dishes and tangy sauces, this fusion cuisine offers something exciting for every food lover. Whether you enjoy a little heat, sweet and spicy flavours or a satisfying mix of vegetables and spices, <a href="https://chopras.nl/indo-chinese-restaurant-den-haag">Indo-Chinese food in Den Haag</a> is a wonderful choice for family dinners, celebrations and group gatherings.</p>
+
+<p>If you are looking for a memorable dinner in Den Haag, <a href="https://chopras.nl">Chopras Indian Restaurant</a> at Leyweg 986, 2545 GW Den Haag welcomes you to explore a delicious variety of Indian and Indo-Chinese food in a warm atmosphere with family and friends.</p>
+
+<h2>What Makes Indo-Chinese Cuisine So Popular?</h2>
+
+<p>Indo-Chinese cuisine combines familiar Chinese cooking techniques, such as stir-frying in a hot wok, with Indian spices and flavours. The result is food that is rich, colourful and full of taste. Popular Indo-Chinese dishes on the Chopras Indian Restaurant menu include:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Chilli Paneer</li>
+    <li>Chilli Chicken</li>
+    <li>Veg Noodles</li>
+    <li>Veg Fried Rice</li>
+    <li>Chicken Spring Roll</li>
+    <li>Veg Spring Roll</li>
+    <li>Veg Manchow Soup</li>
+</ul>
+
+<p>Together they offer a great mix of textures and flavours, which makes Indo-Chinese cuisine a favourite for people who enjoy trying something different. See the full <a href="https://chopras.nl/indo-chinese-restaurant-den-haag">Indo-Chinese menu in Den Haag</a> for more.</p>
+
+<h2>Experience Indian Food at Chopras Indian Restaurant in Den Haag</h2>
+
+<p>Alongside the Indo-Chinese favourites, Chopras Indian Restaurant serves a wide selection of traditional North Indian dishes. The restaurant at Leyweg 986, 2545 GW Den Haag welcomes individuals, couples, families and groups.</p>
+
+<p>From flavourful curries and aromatic <a href="https://chopras.nl/biryani-den-haag">biryani</a> to freshly prepared Indian starters and traditional favourites, the <a href="https://chopras.nl/menu">Chopras menu</a> brings together delicious choices for different tastes. Whether you are planning a casual dinner, meeting friends or celebrating a special occasion, Chopras Indian Restaurant is a welcoming place to enjoy Indian food in Den Haag.</p>
+
+<h2>A Welcoming Place for Family Celebrations and Group Dining</h2>
+
+<p>Planning a birthday, anniversary, family get-together or private celebration? Chopras Indian Restaurant has a <a href="https://chopras.nl/feestzaal-den-haag">private event space</a> for gatherings of 25 to 50 guests. Having your celebration and your dinner in one place makes the event easier to organise, so your guests can enjoy good food and time together in a comfortable setting.</p>
+
+<p>The hall suits occasions such as:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Birthday parties and anniversaries</li>
+    <li>Family celebrations and reunions</li>
+    <li>Small wedding functions</li>
+    <li>Corporate dinners and team gatherings</li>
+    <li>Private parties and social events</li>
+</ul>
+
+<p>Whether it is a small family gathering or a celebration with colleagues, the team helps you plan a memorable meal.</p>
+
+<h2>Indian Catering Services Across the Netherlands</h2>
+
+<p>Good food makes every celebration more enjoyable. Chopras Indian Restaurant offers <a href="https://chopras.nl/catering">Indian catering</a> for family functions, weddings, birthdays, corporate events and other special occasions in Den Haag and nearby areas. Catering elsewhere in the Netherlands can be arranged too, depending on the event location, order size and requirements.</p>
+
+<p>Catering options include:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Vegetarian Indian catering</li>
+    <li>Vegan food options</li>
+    <li>Halal-certified dishes</li>
+    <li>Gluten-free food options</li>
+    <li>Lactose-free and Jain food options on request</li>
+    <li><a href="https://chopras.nl/indian-wedding-catering-den-haag">Indian wedding catering</a></li>
+    <li><a href="https://chopras.nl/indian-buffet-den-haag">Indian buffet catering</a></li>
+    <li><a href="https://chopras.nl/corporate-events-den-haag">Corporate event catering</a></li>
+    <li><a href="https://chopras.nl/indian-birthday-catering-den-haag">Birthday and family party catering</a></li>
+</ul>
+
+<p>From traditional Indian curries to starters, rice dishes and popular favourites, the catering brings Indian flavours to your special occasion.</p>
+
+<h2>Serving Den Haag and Nearby Areas</h2>
+
+<p>Chopras Indian Restaurant serves customers across Den Haag, from the city centre, Scheveningen and the Statenkwartier to Escamp, Zuiderpark and Wateringse Veld, as well as nearby Rijswijk, Voorburg, Leidschendam, Nootdorp and Delft. Whether you are visiting the restaurant or arranging catering for an event, the team is happy to help.</p>
+
+<h2>Food Options for Different Dietary Preferences</h2>
+
+<p>Every guest has different food preferences, so the menu and catering can be planned around different dietary requirements:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Vegetarian dishes:</strong> paneer dishes, dal, vegetable curries, rice and Indian starters from the <a href="https://chopras.nl/vegetarian-menu">vegetarian menu</a>.</li>
+    <li><strong>Vegan options:</strong> selected plant-based dishes from the <a href="https://chopras.nl/vegan-menu">vegan menu</a>, discussed when you plan your meal or catering.</li>
+    <li><strong>Halal food:</strong> <a href="https://chopras.nl/halal-menu">halal-certified dishes</a> for guests looking for halal Indian food in Den Haag.</li>
+    <li><strong>Gluten-free options:</strong> selected dishes from the <a href="https://chopras.nl/gluten-free-menu">gluten-free menu</a>, depending on preparation and availability.</li>
+    <li><strong>Lactose-free options:</strong> many dishes can be prepared without butter, cream, yogurt or paneer on request, and the vegan dishes contain no dairy at all.</li>
+    <li><strong>Jain food options:</strong> dishes prepared without onion, garlic, potatoes or other root vegetables, and without meat or eggs, can be arranged on request.</li>
+</ul>
+
+<p>Discuss your dietary requirements and any allergies with the team before you place an order, so the kitchen can plan for them.</p>
+
+<h2>Frequently Asked Questions About Indo-Chinese Food in Den Haag</h2>
+
+<h3>Does Chopras Indian Restaurant offer catering services?</h3>
+<p>Yes. Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag offers Indian catering for weddings, baby showers, birthdays, family celebrations, corporate events and private gatherings, with halal, vegetarian and vegan options.</p>
+
+<h3>Does Chopras Indian Restaurant provide catering across the Netherlands?</h3>
+<p>Yes. Chopras Indian Restaurant caters in Den Haag and nearby areas, and off-site catering elsewhere in the Netherlands can be arranged depending on the order size, event location and requirements.</p>
+
+<h3>How many guests can be accommodated for private gatherings?</h3>
+<p>The private party hall at Chopras Indian Restaurant in Den Haag is suitable for 25 to 50 guests. Contact the restaurant to discuss your date, menu and event requirements.</p>
+
+<h3>Are vegetarian, vegan and gluten-free options available?</h3>
+<p>Yes. Chopras Indian Restaurant offers vegetarian dishes, selected vegan and gluten-free dishes, and lactose-free and Jain food options on request. Share your dietary requirements when you book or order, so the kitchen can plan for them.</p>
+
+<h3>Which Indo-Chinese dishes does Chopras Indian Restaurant serve?</h3>
+<p>The Indo-Chinese menu at Chopras Indian Restaurant in Den Haag includes Chilli Paneer, Chilli Chicken, Veg Noodles, Chicken Spring Roll and Veg Spring Roll, alongside Veg Fried Rice and Veg Manchow Soup. All meat is halal certified.</p>
+
+<h2>Make Your Next Celebration Special with Chopras Indian Restaurant</h2>
+
+<p>Food brings people together. Whether you want to explore Indo-Chinese flavours, enjoy traditional Indian dishes, organise a family dinner or arrange catering for a special event, the right restaurant makes a difference. Chopras Indian Restaurant at Leyweg 986, 2545 GW Den Haag welcomes you for Indian dining, group gatherings and catering.</p>
+
+<p>From celebrations for 25 to 50 guests in the private party hall to off-site catering in the Netherlands depending on the order, the team is here to make your occasion enjoyable. <a href="https://chopras.nl/contact">Contact Chopras Indian Restaurant</a> to plan your next dinner or event.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl">https://www.chopras.nl/</a></li>
+    <li>Call: +31 6 30645930</li>
+    <li>Address: Leyweg 986, 2545 GW Den Haag, Netherlands</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Tuesday to Sunday: 16:30 to 22:30<br/>Phone: +31 6 30645930</p>
+`,
+    contentNl: `
+<img src="/images/blog/28dec.jpg" alt="Indo-Chinees eten in Den Haag bij Chopras Indian Restaurant met loempia's en chilli paneer" class="w-full max-h-[480px] object-cover rounded-2xl mb-8" />
+
+<p>De Indo-Chinese keuken combineert de krachtige kruiden van de Indiase keuken met de smaken van het Chinese eten. Van pittige noedels en krokante voorgerechten tot smaakvolle rijstgerechten en friszure sauzen: deze fusionkeuken heeft voor iedere fijnproever iets spannends. Of u nu van een beetje pit houdt, van zoet en pittig of van een goede mix van groenten en kruiden, <a href="https://chopras.nl/nl/indo-chinese-restaurant-den-haag">Indo-Chinees eten in Den Haag</a> is een mooie keuze voor familiediners, feesten en groepen.</p>
+
+<p>Zoekt u een gezellig diner in Den Haag? <a href="https://chopras.nl/nl">Chopras Indian Restaurant</a> aan de Leyweg 986, 2545 GW Den Haag verwelkomt u om een heerlijke selectie Indiase en Indo-Chinese gerechten te ontdekken, in een warme sfeer met familie en vrienden.</p>
+
+<h2>Waarom is de Indo-Chinese Keuken zo Populair?</h2>
+
+<p>De Indo-Chinese keuken combineert bekende Chinese kooktechnieken, zoals roerbakken in een hete wok, met Indiase kruiden en smaken. Het resultaat is eten dat rijk, kleurrijk en vol smaak is. Populaire Indo-Chinese gerechten op het menu van Chopras Indian Restaurant zijn:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Chilli Paneer</li>
+    <li>Chilli Chicken</li>
+    <li>Veg Noodles</li>
+    <li>Veg Fried Rice</li>
+    <li>Chicken Spring Roll</li>
+    <li>Veg Spring Roll</li>
+    <li>Veg Manchow Soup</li>
+</ul>
+
+<p>Samen bieden ze een mooie mix van texturen en smaken, waardoor de Indo-Chinese keuken geliefd is bij iedereen die graag iets anders probeert. Bekijk het volledige <a href="https://chopras.nl/nl/indo-chinese-restaurant-den-haag">Indo-Chinese menu in Den Haag</a> voor meer.</p>
+
+<h2>Indiaas Eten bij Chopras Indian Restaurant in Den Haag</h2>
+
+<p>Naast de Indo-Chinese favorieten serveert Chopras Indian Restaurant een ruime keuze aan traditionele Noord-Indiase gerechten. Het restaurant aan de Leyweg 986, 2545 GW Den Haag verwelkomt alleengangers, stellen, families en groepen.</p>
+
+<p>Van smaakvolle curry's en geurige <a href="https://chopras.nl/nl/biryani-den-haag">biryani</a> tot vers bereide Indiase voorgerechten en traditionele favorieten: het <a href="https://chopras.nl/nl/menu">menu van Chopras</a> biedt heerlijke keuzes voor elke smaak. Of u nu een ontspannen diner plant, vrienden ontmoet of iets bijzonders viert, Chopras Indian Restaurant is een gastvrije plek om Indiaas te eten in Den Haag.</p>
+
+<h2>Een Gastvrije Plek voor Familiefeesten en Groepen</h2>
+
+<p>Plant u een verjaardag, jubileum, familiebijeenkomst of besloten feest? Chopras Indian Restaurant heeft een <a href="https://chopras.nl/nl/feestzaal-den-haag">privé feestzaal</a> voor groepen van 25 tot 50 gasten. Als het feest en het diner op één plek plaatsvinden, is alles makkelijker te organiseren en genieten uw gasten samen van goed eten in een comfortabele omgeving.</p>
+
+<p>De zaal is geschikt voor onder meer:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Verjaardagen en jubilea</li>
+    <li>Familiefeesten en reünies</li>
+    <li>Kleine bruiloftsfeesten</li>
+    <li>Zakelijke diners en teambijeenkomsten</li>
+    <li>Besloten feesten en sociale evenementen</li>
+</ul>
+
+<p>Of het nu gaat om een kleine familiebijeenkomst of een feest met collega's, het team helpt u een onvergetelijke maaltijd te plannen.</p>
+
+<h2>Indiase Catering in Heel Nederland</h2>
+
+<p>Goed eten maakt elk feest nog leuker. Chopras Indian Restaurant verzorgt <a href="https://chopras.nl/nl/catering">Indiase catering</a> voor familiefeesten, bruiloften, verjaardagen, bedrijfsevenementen en andere bijzondere gelegenheden in Den Haag en omgeving. Catering elders in Nederland is ook mogelijk, afhankelijk van de locatie, de omvang van de bestelling en de wensen.</p>
+
+<p>De cateringmogelijkheden zijn onder meer:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Vegetarische Indiase catering</li>
+    <li>Veganistische opties</li>
+    <li>Halal gecertificeerde gerechten</li>
+    <li>Glutenvrije opties</li>
+    <li>Lactosevrije en Jain gerechten op verzoek</li>
+    <li><a href="https://chopras.nl/nl/indian-wedding-catering-den-haag">Indiase bruiloftscatering</a></li>
+    <li><a href="https://chopras.nl/nl/indian-buffet-den-haag">Indiaas buffet</a></li>
+    <li><a href="https://chopras.nl/nl/corporate-events-den-haag">Zakelijke catering</a></li>
+    <li><a href="https://chopras.nl/nl/indian-birthday-catering-den-haag">Catering voor verjaardagen en familiefeesten</a></li>
+</ul>
+
+<p>Van traditionele Indiase curry's tot voorgerechten, rijstgerechten en populaire favorieten: de catering brengt Indiase smaken naar uw bijzondere gelegenheid.</p>
+
+<h2>Voor Den Haag en Omgeving</h2>
+
+<p>Chopras Indian Restaurant bedient klanten in heel Den Haag, van het centrum, Scheveningen en het Statenkwartier tot Escamp, het Zuiderpark en Wateringse Veld, en ook in Rijswijk, Voorburg, Leidschendam, Nootdorp en Delft. Of u nu het restaurant bezoekt of catering voor een evenement regelt, het team helpt u graag.</p>
+
+<h2>Gerechten voor Verschillende Dieetwensen</h2>
+
+<p>Iedere gast heeft andere voorkeuren, daarom kunnen het menu en de catering worden afgestemd op verschillende dieetwensen:</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li><strong>Vegetarische gerechten:</strong> paneergerechten, dal, groentecurry's, rijst en Indiase voorgerechten van het <a href="https://chopras.nl/nl/vegetarian-menu">vegetarische menu</a>.</li>
+    <li><strong>Veganistische opties:</strong> een selectie plantaardige gerechten van het <a href="https://chopras.nl/nl/vegan-menu">veganistische menu</a>, te bespreken bij het plannen van uw maaltijd of catering.</li>
+    <li><strong>Halal eten:</strong> <a href="https://chopras.nl/nl/halal-menu">halal gecertificeerde gerechten</a> voor gasten die halal Indiaas eten zoeken in Den Haag.</li>
+    <li><strong>Glutenvrije opties:</strong> een selectie gerechten van de <a href="https://chopras.nl/nl/gluten-free-menu">glutenvrije kaart</a>, afhankelijk van bereiding en beschikbaarheid.</li>
+    <li><strong>Lactosevrije opties:</strong> veel gerechten kunnen op verzoek zonder boter, room, yoghurt of paneer worden bereid, en de veganistische gerechten bevatten helemaal geen zuivel.</li>
+    <li><strong>Jain gerechten:</strong> gerechten zonder ui, knoflook, aardappel of andere wortelgroenten, en zonder vlees of ei, kunnen op verzoek worden bereid.</li>
+</ul>
+
+<p>Bespreek uw dieetwensen en eventuele allergieën met het team voordat u bestelt, zodat de keuken er rekening mee kan houden.</p>
+
+<h2>Veelgestelde Vragen over Indo-Chinees Eten in Den Haag</h2>
+
+<h3>Verzorgt Chopras Indian Restaurant catering?</h3>
+<p>Ja. Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag verzorgt Indiase catering voor bruiloften, babyshowers, verjaardagen, familiefeesten, bedrijfsevenementen en besloten bijeenkomsten, met halal, vegetarische en veganistische opties.</p>
+
+<h3>Verzorgt Chopras Indian Restaurant catering in heel Nederland?</h3>
+<p>Ja. Chopras Indian Restaurant verzorgt catering in Den Haag en omgeving, en catering elders in Nederland is mogelijk afhankelijk van de omvang van de bestelling, de locatie en de wensen.</p>
+
+<h3>Hoeveel gasten kunnen er terecht voor een besloten feest?</h3>
+<p>De privé feestzaal van Chopras Indian Restaurant in Den Haag is geschikt voor 25 tot 50 gasten. Neem contact op met het restaurant om uw datum, menu en wensen te bespreken.</p>
+
+<h3>Zijn er vegetarische, veganistische en glutenvrije opties?</h3>
+<p>Ja. Chopras Indian Restaurant biedt vegetarische gerechten, een selectie veganistische en glutenvrije gerechten, en op verzoek lactosevrije en Jain gerechten. Geef uw dieetwensen door bij het reserveren of bestellen, zodat de keuken er rekening mee kan houden.</p>
+
+<h3>Welke Indo-Chinese gerechten serveert Chopras Indian Restaurant?</h3>
+<p>Het Indo-Chinese menu van Chopras Indian Restaurant in Den Haag bevat Chilli Paneer, Chilli Chicken, Veg Noodles, Chicken Spring Roll en Veg Spring Roll, naast Veg Fried Rice en Veg Manchow Soup. Al het vlees is halal gecertificeerd.</p>
+
+<h2>Maak uw Volgende Feest Bijzonder bij Chopras Indian Restaurant</h2>
+
+<p>Eten brengt mensen samen. Of u nu Indo-Chinese smaken wilt ontdekken, van traditionele Indiase gerechten wilt genieten, een familiediner organiseert of catering voor een evenement regelt, het juiste restaurant maakt het verschil. Chopras Indian Restaurant aan de Leyweg 986, 2545 GW Den Haag verwelkomt u voor Indiaas dineren, groepsbijeenkomsten en catering.</p>
+
+<p>Van feesten voor 25 tot 50 gasten in de privé feestzaal tot catering op locatie in Nederland, afhankelijk van de bestelling: het team zorgt ervoor dat uw gelegenheid een succes wordt. <a href="https://chopras.nl/nl/contact">Neem contact op met Chopras Indian Restaurant</a> om uw volgende diner of evenement te plannen.</p>
+
+<ul class="list-disc pl-6 mb-4">
+    <li>Website: <a href="https://chopras.nl/nl">https://www.chopras.nl/</a></li>
+    <li>Telefoon: +31 6 30645930</li>
+    <li>Adres: Leyweg 986, 2545 GW Den Haag, Nederland</li>
+</ul>
+
+<p><strong>Chopras Indian Restaurant</strong><br/>Leyweg 986<br/>2545 GW Den Haag<br/>Dinsdag tot en met zondag: 16:30 tot 22:30<br/>Telefoon: +31 6 30645930</p>
+`
+  },
+  {
     slug: "indian-corporate-catering-netherlands",
-    title: "Indian Catering for Office Meetings and Corporate Events in the Netherlands",
+    title: "Indian Catering for Office Meetings and Business Lunches in the Netherlands",
     metaTitle: "Indian Corporate Catering Netherlands | Chopras Indian Restaurant",
     metaDescription: "Indian corporate catering in the Netherlands by Chopras Indian Restaurant, Den Haag. Halal and vegetarian buffets for company events. Get a quote.",
-    h1: "Indian Catering for Office Meetings and Corporate Events in the Netherlands",
+    h1: "Indian Catering for Office Meetings and Business Lunches in the Netherlands",
     primaryKeyword: "Indian corporate catering Netherlands",
     keywords: [
       "Indian corporate catering Netherlands",
@@ -16,10 +318,10 @@ export const blogPosts: BlogPost[] = ([
       "Halal Indian catering Den Haag"
     ],
 
-    titleNl: "Indiase Catering voor Vergaderingen en Bedrijfsevenementen in Nederland",
+    titleNl: "Indiase Catering voor Vergaderingen en Zakelijke Lunches in Nederland",
     metaTitleNl: "Indiase Bedrijfscatering Nederland | Chopras Indian Restaurant",
     metaDescriptionNl: "Indiase bedrijfscatering in Nederland door Chopras Indian Restaurant, Den Haag. Halal en vegetarische buffetten voor bedrijfsevents. Vraag een offerte.",
-    h1Nl: "Indiase Catering voor Vergaderingen en Bedrijfsevenementen in Nederland",
+    h1Nl: "Indiase Catering voor Vergaderingen en Zakelijke Lunches in Nederland",
     primaryKeywordNl: "Indiase bedrijfscatering Nederland",
     excerptNl: "Indiase bedrijfscatering in Nederland door Chopras Indian Restaurant, Den Haag. Halal en vegetarische buffetten voor bedrijfsevents. Vraag een offerte.",
     language: 'en' as const,
