@@ -102,8 +102,8 @@ export default function Footer({ locale }: { locale: Locale }) {
             </div>
 
             <div className="pt-6 border-t border-white/10 text-xs text-white/60 flex items-center gap-2">
-              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
-              <span>Dine-In, Takeaway & Halal Delivery</span>
+              {/* <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" /> */}
+              <span>Dine-In, Takeaway & Delivery</span>
             </div>
           </div>
 

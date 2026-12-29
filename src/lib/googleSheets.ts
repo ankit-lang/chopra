@@ -7,7 +7,8 @@
  * - Vacancy
  */
 
-export async function appendToGoogleSheet(tabName: 'Contact' | 'Reservation' | 'Order' | 'Vacancy', data: Record<string, any>) {
+/** Returns true when the row was saved, false otherwise. Never throws. */
+export async function appendToGoogleSheet(tabName: 'Contact' | 'Reservation' | 'Order' | 'Vacancy', data: Record<string, any>): Promise<boolean> {
   const webhookUrl =
     process.env.GOOGLE_SHEETS_WEBHOOK_URL ||
     'https://script.google.com/macros/s/AKfycbzwRwOmY1oeUcLuZzFkKI82hPKId7HC-y55Y7OB36GwSVOjTpeZWJhX-YNCAprw4bORLg/exec'
@@ -27,8 +28,11 @@ export async function appendToGoogleSheet(tabName: 'Contact' | 'Reservation' | '
 
     if (!response.ok) {
       console.error(`[GoogleSheets] Failed to log to ${tabName}:`, response.statusText)
+      return false
     }
+    return true
   } catch (error) {
     console.error(`[GoogleSheets] Error posting to Google Sheets (${tabName}):`, error)
+    return false
   }
 }

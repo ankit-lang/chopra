@@ -1,20 +1,24 @@
 import { NextRequest, NextResponse } from 'next/server';
-import nodemailer from 'nodemailer';
+import { transporter } from '@/lib/email';
 import { appendToGoogleSheet } from '@/lib/googleSheets';
 import { sendGreenApiSelfMessage, formatLeadToWhatsAppMessage } from '@/lib/greenApi';
 
 const RESTAURANT_EMAIL = 'info@chopras.nl';
 const RESTAURANT_EMAILS = ['info@chopras.nl', 'choprasstreetfood@gmail.com'];
 
-const transporter = nodemailer.createTransport({
-  host: 'smtp.gmail.com',
-  port: 587,
-  secure: false,
-  auth: {
-    user: 'info@chopras.nl',
-    pass: 'qhbilfenlwtpetgz',
-  },
-} as any);
+// Emails use the shared Gmail login from src/lib/email.ts (same as the other forms).
+// An email failure never stops the WhatsApp message or the Google Sheet row, so no lead is lost.
+
+/** Sends one email. Logs and returns false on failure instead of throwing. */
+async function sendSafely(label: string, mail: Parameters<typeof transporter.sendMail>[0]): Promise<boolean> {
+  try {
+    await transporter.sendMail(mail);
+    return true;
+  } catch (err) {
+    console.error(`[feestzaal-booking] ${label} failed:`, err);
+    return false;
+  }
+}
 
 export async function POST(req: NextRequest) {
   try {
@@ -25,7 +29,7 @@ export async function POST(req: NextRequest) {
     }
 
     // ── Email to customer ──────────────────────────────────────────────
-    await transporter.sendMail({
+    await sendSafely('Customer email', {
       from: `"Chopras Indian Restaurant" <${RESTAURANT_EMAIL}>`,
       to: email,
       subject: 'Your Event Hall Request is Confirmed! – Chopras',
@@ -65,7 +69,7 @@ export async function POST(req: NextRequest) {
     });
 
     // ── Email to restaurant (admin) ────────────────────────────────────
-    await transporter.sendMail({
+    const adminEmailSent = await sendSafely('Admin email', {
       from: `"Chopras Website" <${RESTAURANT_EMAIL}>`,
       to: RESTAURANT_EMAILS,
       subject: ` New Event Hall Booking – ${name} | ${date} | ${guests} guests`,
@@ -108,6 +112,7 @@ export async function POST(req: NextRequest) {
     });
 
     // ── WhatsApp Lead Pipeline ─────────────────────────────────────────
+    let whatsappSent = false;
     try {
       const whatsappData: Record<string, any> = {
         serviceType: 'Chopras Event Hall Booking',
@@ -121,29 +126,33 @@ export async function POST(req: NextRequest) {
       if (email) whatsappData.email = email;
 
       const formattedMsg = formatLeadToWhatsAppMessage(whatsappData);
-      await sendGreenApiSelfMessage(formattedMsg);
+      const waResult = await sendGreenApiSelfMessage(formattedMsg);
+      whatsappSent = waResult.success;
     } catch (waErr) {
       console.error('[feestzaal-booking] WhatsApp Green API Fault:', waErr);
     }
 
-    try {
-      await appendToGoogleSheet('Reservation', {
-        name,
-        email,
-        phone: phone || 'N/A',
-        date,
-        guests,
-        message: message || 'None',
-        type: 'Feestzaal Event Hall Request'
-      })
-    } catch (sheetErr) {
-      console.error('[feestzaal-booking] Google Sheet logging error:', sheetErr)
+    // ── Google Sheet (always attempted, even when an email failed) ─────
+    const sheetSaved = await appendToGoogleSheet('Reservation', {
+      name,
+      email,
+      phone: phone || 'N/A',
+      date,
+      guests,
+      message: message || 'None',
+      type: 'Feestzaal Event Hall Request'
+    });
+
+    // Only report an error when the restaurant received the request nowhere
+    if (!adminEmailSent && !whatsappSent && !sheetSaved) {
+      console.error('[feestzaal-booking] Request not delivered (email, WhatsApp and Google Sheet all failed):', { name, email, phone, date, guests });
+      return NextResponse.json({ error: 'Failed to deliver request' }, { status: 500 });
     }
 
     return NextResponse.json({ success: true });
 
   } catch (err) {
-    console.error('[feestzaal-booking] Email error:', err);
-    return NextResponse.json({ error: 'Failed to send email' }, { status: 500 });
+    console.error('[feestzaal-booking] Unexpected error:', err);
+    return NextResponse.json({ error: 'Failed to process request' }, { status: 500 });
   }
 }

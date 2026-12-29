@@ -1,6 +1,7 @@
 import nodemailer from 'nodemailer'
 
-const transporter = nodemailer.createTransport({
+// Shared Gmail transporter for every form (booking, feestzaal). Change the login in one place only.
+export const transporter = nodemailer.createTransport({
   host: 'smtp.gmail.com',
   port: 587,
   secure: false,
