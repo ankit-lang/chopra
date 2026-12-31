@@ -4,6 +4,7 @@ import { appendToGoogleSheet } from '@/lib/googleSheets'
 import { sendBookingEmail } from '@/lib/email'
 import { createGoogleCalendarEvent } from '@/lib/googleCalendar'
 import { isMondayInAmsterdam } from '@/lib/openingHours'
+import { CLOSURES, isReservationClosedOn } from '@/lib/closures'
 
 export const dynamic = 'force-dynamic';
 
@@ -26,6 +27,11 @@ export async function POST(req: Request) {
         { success: false, error: 'We are closed on Mondays (Netherlands time). Reservations are unavailable on Mondays.' },
         { status: 400 }
       )
+    }
+
+    // Temporary closure for table reservations (src/lib/closures.ts)
+    if (tabName === 'Reservation' && isReservationClosedOn(reservationDate)) {
+      return NextResponse.json({ success: false, error: CLOSURES.reservations.messageEn }, { status: 400 })
     }
 
     // 1. Send confirmation & alert emails via Nodemailer

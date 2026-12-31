@@ -10,6 +10,8 @@ import { checkOpeningStatus, getAvailableDeliveryTimes, getAvailablePickupTimes,
 import { ORDERING } from '@/lib/ordering'
 import { useChristmasCartGuard } from '@/hooks/useChristmasCartGuard'
 import { isChristmasMenuActive } from '@/lib/christmas-menu'
+import { useDeliveryClosed } from '@/hooks/useDeliveryClosed'
+import { CLOSURES } from '@/lib/closures'
 
 function formatPrice(price: number): string {
   return price % 1 === 0 ? `€${price}` : `€${price.toFixed(2)}`
@@ -18,7 +20,9 @@ function formatPrice(price: number): string {
 export default function CartDrawer({ locale }: { locale: Locale }) {
   const router = useRouter()
   const { items, isOpen, closeCart, removeItem, updateQuantity, getTotalPrice, orderMode, setOrderMode } = useCartStore()
-  const showPickup = orderMode !== 'delivery'
+  // Temporary delivery closure (src/lib/closures.ts): pickup is always offered then
+  const deliveryPaused = useDeliveryClosed()
+  const showPickup = orderMode !== 'delivery' || deliveryPaused
   const showDelivery = orderMode !== 'pickup'
 
   const totalPrice = getTotalPrice()
@@ -37,7 +41,7 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
   }, [])
 
   // Delivery runs in a shorter window than pickup, so it can be closed while pickup is still open
-  const deliveryClosed = openingStatus.isClosed || getAvailableDeliveryTimes().length === 0
+  const deliveryClosed = deliveryPaused || openingStatus.isClosed || getAvailableDeliveryTimes().length === 0
   // With the 45-minute lead time, late orders can have no pickup slot left before the 22:00 last pickup
   const pickupClosed = openingStatus.isClosed || getAvailablePickupTimes().length === 0
   const readyIn = ORDERING.readyInMinutes
@@ -312,7 +316,9 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
                       {locale === 'nl' ? 'Bezorgen' : 'Delivery'}
                     </span>
                     <span className={`block text-xs mt-1 ${orderMode === 'delivery' ? 'text-white/75' : 'text-[#1A1A1A]/55'}`}>
-                      {deliveryClosed
+                      {deliveryPaused
+                        ? (locale === 'nl' ? CLOSURES.delivery.messageNl : CLOSURES.delivery.messageEn)
+                        : deliveryClosed
                         ? (locale === 'nl' ? 'Vandaag niet meer beschikbaar · 18:00 tot 21:00' : 'No longer available today · 18:00 to 21:00')
                         : (locale === 'nl' ? '18:00 tot 21:00 · €5 · min. bestelling €70' : '18:00 to 21:00 · €5 · min. order €70')}
                     </span>

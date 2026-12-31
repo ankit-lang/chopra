@@ -1,4 +1,5 @@
 import { ORDERING } from '@/lib/ordering'
+import { isDeliveryClosedToday } from '@/lib/closures'
 
 export interface OpeningStatus {
   isClosed: boolean
@@ -174,6 +175,11 @@ export function getAvailablePickupTimes(date: Date = new Date()): string[] {
 }
 
 export function getAvailableDeliveryTimes(date: Date = new Date()): string[] {
+  // Temporary delivery closure (src/lib/closures.ts): no delivery slots at all
+  if (isDeliveryClosedToday(date)) {
+    return []
+  }
+
   const status = checkOpeningStatus(date)
   if (status.isClosed) {
     return []

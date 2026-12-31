@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Image from 'next/image'
 import { isMondayInAmsterdam, getTodayAmsterdamDate } from '@/lib/openingHours'
+import { CLOSURES, isReservationClosedOn } from '@/lib/closures'
 import { RESTAURANT } from '@/lib/constants'
 
 interface ReservationFormProps {
@@ -30,6 +31,8 @@ export default function ReservationForm({ locale = 'en' }: ReservationFormProps)
   const minDate = getTodayAmsterdamDate()
   const timeOptions = ['16:30', '17:00', '17:30', '18:00', '18:30', '19:00', '19:30', '20:00', '20:30', '21:00', '21:30']
 
+  const closureMessage = isNl ? CLOSURES.reservations.messageNl : CLOSURES.reservations.messageEn
+
   function handleDateChange(val: string) {
     setDate(val)
     if (isMondayInAmsterdam(val)) {
@@ -38,7 +41,9 @@ export default function ReservationForm({ locale = 'en' }: ReservationFormProps)
           ? 'Wij zijn op maandag gesloten (Nederlandse tijd). Selecteer a.u.b. een andere datum van dinsdag t/m zondag.'
           : 'We are closed on Mondays (Netherlands time). Please select another date from Tuesday to Sunday.'
       )
-    } else if (error?.includes('closed on Mondays') || error?.includes('gesloten op maandag')) {
+    } else if (isReservationClosedOn(val)) {
+      setError(closureMessage)
+    } else if (error?.includes('closed on Mondays') || error?.includes('gesloten op maandag') || error === closureMessage) {
       setError(null)
     }
   }
@@ -50,6 +55,7 @@ export default function ReservationForm({ locale = 'en' }: ReservationFormProps)
         ? 'Wij zijn op maandag gesloten (Nederlandse tijd). Selecteer a.u.b. een andere datum van dinsdag t/m zondag.'
         : 'We are closed on Mondays (Netherlands time). Please select another date from Tuesday to Sunday.'
     }
+    if (isReservationClosedOn(date)) return closureMessage
     if (!time) return isNl ? 'Selecteer een tijd.' : 'Please select a time.'
     if (!email || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) {
       return isNl ? 'Vul een geldig e-mailadres in.' : 'Please enter a valid email.'
@@ -301,6 +307,9 @@ export default function ReservationForm({ locale = 'en' }: ReservationFormProps)
                 ⚠️ {isNl ? 'Wij zijn op maandag gesloten (Nederlandse tijd). Selecteer een andere datum.' : 'We are closed on Mondays (Netherlands time). Please select another date.'}
               </p>
             )}
+            {date && !isMondayInAmsterdam(date) && isReservationClosedOn(date) && (
+              <p className="text-red-600 text-xs mt-1 font-medium">⚠️ {closureMessage}</p>
+            )}
           </div>
 
           <div>
@@ -443,7 +452,7 @@ export default function ReservationForm({ locale = 'en' }: ReservationFormProps)
           <div>
             <button
               type="submit"
-              disabled={submitting || (!!date && isMondayInAmsterdam(date))}
+              disabled={submitting || (!!date && (isMondayInAmsterdam(date) || isReservationClosedOn(date)))}
               className="w-full bg-[#06068a] text-white rounded-lg px-4 py-3 md:py-2 text-base md:text-base font-medium hover:bg-[#0000B3] transition-colors disabled:opacity-50 mt-3"
             >
               {submitting ? (isNl ? 'Verzenden...' : 'Sending...') : (isNl ? 'Aanvraag Verzenden' : 'Submit Request')}

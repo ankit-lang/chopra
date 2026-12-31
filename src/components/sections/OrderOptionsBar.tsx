@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import { Truck, Store, ArrowDown } from 'lucide-react'
 import { ORDERING } from '@/lib/ordering'
+import { CLOSURES } from '@/lib/closures'
+import DeliveryStatusText from '@/components/sections/DeliveryStatusText'
 import type { Locale } from '@/lib/useTranslations'
 
 export default function OrderOptionsBar({ locale }: { locale: Locale }) {
@@ -24,13 +26,19 @@ export default function OrderOptionsBar({ locale }: { locale: Locale }) {
           <Truck className="mt-0.5 h-4 w-4 flex-shrink-0 text-[#06068a] md:mt-0" />
           <span className="min-w-0">
             <strong className="block font-semibold text-[#06068a] md:inline">
-              {isNl ? 'Bezorging beschikbaar' : 'Delivery available'}
+              <DeliveryStatusText
+                normal={isNl ? 'Bezorging beschikbaar' : 'Delivery available'}
+                closed={isNl ? 'Bezorging tijdelijk niet mogelijk' : 'Delivery temporarily unavailable'}
+              />
             </strong>
             <span aria-hidden="true" className="hidden text-[#1A1A1A]/80 md:inline"> · </span>
             <span className="block text-[13px] leading-snug text-[#1A1A1A]/80 md:inline md:text-sm">
-              {isNl
-                ? `Wij bezorgen vanaf €${delivery.minimumOrder} met €${delivery.fee} bezorgkosten · ${delivery.from} tot ${delivery.until} · ongeveer ${mins} min`
-                : `We deliver on orders of €${delivery.minimumOrder} or more, with a €${delivery.fee} delivery charge · ${delivery.from} to ${delivery.until} · about ${mins} min`}
+              <DeliveryStatusText
+                normal={isNl
+                  ? `Wij bezorgen vanaf €${delivery.minimumOrder} met €${delivery.fee} bezorgkosten · ${delivery.from} tot ${delivery.until} · ongeveer ${mins} min`
+                  : `We deliver on orders of €${delivery.minimumOrder} or more, with a €${delivery.fee} delivery charge · ${delivery.from} to ${delivery.until} · about ${mins} min`}
+                closed={isNl ? CLOSURES.delivery.messageNl : CLOSURES.delivery.messageEn}
+              />
             </span>
           </span>
         </Link>

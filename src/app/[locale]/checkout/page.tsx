@@ -7,6 +7,8 @@ import { MapPin, Banknote, ShieldCheck, Check, Clock } from 'lucide-react'
 import { useCartStore } from '@/store/cartStore'
 import { ORDERING } from '@/lib/ordering'
 import { useChristmasCartGuard } from '@/hooks/useChristmasCartGuard'
+import { useDeliveryClosed } from '@/hooks/useDeliveryClosed'
+import { CLOSURES } from '@/lib/closures'
 import type { Locale } from '@/lib/useTranslations'
 import { checkOpeningStatus, getAvailablePickupTimes, getAvailableDeliveryTimes, ALL_PICKUP_TIMES, ALL_DELIVERY_TIMES, type OpeningStatus } from '@/lib/openingHours'
 
@@ -24,6 +26,8 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
   useChristmasCartGuard()
 
   const [orderType, setOrderType] = useState<'pickup' | 'delivery'>('pickup')
+  // Temporary delivery closure (src/lib/closures.ts): only pickup can be ordered
+  const deliveryPaused = useDeliveryClosed()
   const deliveryFee = orderType === 'delivery' ? 5 : 0
   const finalTotal = cartTotal + deliveryFee
 
@@ -49,9 +53,18 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
   }, [])
 
   function chooseOrderType(type: 'pickup' | 'delivery') {
+    if (type === 'delivery' && deliveryPaused) return
     setOrderType(type)
     setOrderMode(type)
   }
+
+  // If delivery was preselected (cart, header dropdown or ?type=) while delivery is closed, switch to pickup
+  useEffect(() => {
+    if (deliveryPaused && orderType === 'delivery') {
+      setOrderType('pickup')
+      setOrderMode('pickup')
+    }
+  }, [deliveryPaused, orderType, setOrderMode])
 
   useEffect(() => {
     function updateStatus() {
@@ -88,6 +101,11 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
     if (currentStatus.isClosed) {
       setError(locale === 'nl' ? currentStatus.messageNl : currentStatus.messageEn)
       setOpeningStatus(currentStatus)
+      return
+    }
+
+    if (orderType === 'delivery' && deliveryPaused) {
+      setError(locale === 'nl' ? CLOSURES.delivery.messageNl : CLOSURES.delivery.messageEn)
       return
     }
 
@@ -250,12 +268,19 @@ export default function CheckoutPage({ params }: { params: { locale: Locale } })
                 </button>
                 <button
                   type="button"
+                  disabled={deliveryPaused}
                   onClick={() => chooseOrderType('delivery')}
-                  className={`flex-1 py-2 text-sm font-semibold rounded-lg transition-colors ${orderType === 'delivery' ? 'bg-white shadow-sm text-[#06068a]' : 'text-gray-500 hover:text-gray-700'}`}
+                  className={`flex-1 py-2 text-sm font-semibold rounded-lg transition-colors disabled:cursor-not-allowed disabled:opacity-50 ${orderType === 'delivery' ? 'bg-white shadow-sm text-[#06068a]' : 'text-gray-500 hover:text-gray-700'}`}
                 >
                   {locale === 'nl' ? 'Bezorgen' : 'Delivery'}
                 </button>
               </div>
+
+              {deliveryPaused && (
+                <div className="mb-6 bg-amber-50 border border-amber-300 rounded-2xl p-4 text-amber-900 text-sm">
+                  {locale === 'nl' ? CLOSURES.delivery.messageNl : CLOSURES.delivery.messageEn}
+                </div>
+              )}
 
               {orderType === 'delivery' && (
                 <div className="mb-6 bg-blue-50 border border-blue-200 rounded-2xl p-4 text-blue-900 text-sm">

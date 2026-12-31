@@ -6,19 +6,26 @@ import { useRouter } from 'next/navigation'
 import { ShoppingBag, ChevronDown, Truck, Store, Check, Clock } from 'lucide-react'
 import { useCartStore, type OrderMode } from '@/store/cartStore'
 import { ORDERING } from '@/lib/ordering'
+import { CLOSURES } from '@/lib/closures'
+import { useDeliveryClosed } from '@/hooks/useDeliveryClosed'
 import type { Locale } from '@/lib/useTranslations'
 
 function useOptions(locale: Locale) {
   const isNl = locale === 'nl'
   const to = isNl ? 'tot' : 'to'
+  // Temporary delivery closure (src/lib/closures.ts): delivery is shown but cannot be chosen
+  const deliveryClosed = useDeliveryClosed()
   return [
     {
       mode: 'delivery' as OrderMode,
       Icon: Truck,
       title: isNl ? 'Bezorgen' : 'Delivery',
-      sub: `${ORDERING.delivery.from} ${to} ${ORDERING.delivery.until} · €${ORDERING.delivery.fee}`,
-      note: isNl ? `Minimale bestelling €${ORDERING.delivery.minimumOrder}` : `Minimum order €${ORDERING.delivery.minimumOrder}`,
-      eta: isNl ? `Bezorgd in ongeveer ${ORDERING.readyInMinutes} min` : `Delivered in about ${ORDERING.readyInMinutes} min`,
+      sub: deliveryClosed
+        ? (isNl ? CLOSURES.delivery.messageNl : CLOSURES.delivery.messageEn)
+        : `${ORDERING.delivery.from} ${to} ${ORDERING.delivery.until} · €${ORDERING.delivery.fee}`,
+      note: deliveryClosed ? '' : isNl ? `Minimale bestelling €${ORDERING.delivery.minimumOrder}` : `Minimum order €${ORDERING.delivery.minimumOrder}`,
+      eta: deliveryClosed ? '' : isNl ? `Bezorgd in ongeveer ${ORDERING.readyInMinutes} min` : `Delivered in about ${ORDERING.readyInMinutes} min`,
+      disabled: deliveryClosed,
     },
     {
       mode: 'pickup' as OrderMode,
@@ -27,6 +34,7 @@ function useOptions(locale: Locale) {
       sub: `${ORDERING.pickup.from} ${to} ${ORDERING.pickup.until} · ${isNl ? 'Gratis' : 'Free'}`,
       note: '',
       eta: isNl ? `Klaar in ongeveer ${ORDERING.readyInMinutes} min` : `Ready in about ${ORDERING.readyInMinutes} min`,
+      disabled: false,
     },
   ]
 }
@@ -106,16 +114,18 @@ export default function OrderOnlineDropdown({ locale }: { locale: Locale }) {
           <p className="px-3 pb-1 pt-2 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#1A1A1A]/75">
             {locale === 'nl' ? 'Hoe wilt u bestellen?' : 'How would you like to order?'}
           </p>
-          {options.map(({ mode, Icon, title, sub, note, eta }) => {
-            const active = orderMode === mode
+          {options.map(({ mode, Icon, title, sub, note, eta, disabled }) => {
+            const active = orderMode === mode && !disabled
             return (
               <button
                 key={mode}
                 type="button"
                 role="menuitem"
+                disabled={disabled}
+                aria-disabled={disabled}
                 onClick={() => choose(mode)}
-                className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors ${
-                  active ? 'bg-[#06068a]/[0.06]' : 'hover:bg-[#F7F8FC]'
+                className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition-colors disabled:cursor-not-allowed disabled:opacity-60 ${
+                  active ? 'bg-[#06068a]/[0.06]' : 'hover:bg-[#F7F8FC] disabled:hover:bg-transparent'
                 }`}
               >
                 <span className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#06068a]/10 text-[#06068a]">
@@ -124,10 +134,12 @@ export default function OrderOnlineDropdown({ locale }: { locale: Locale }) {
                 <span className="min-w-0 flex-1">
                   <span className="block text-sm font-semibold text-[#06068a]">{title}</span>
                   <span className="block text-xs font-medium text-[#1A1A1A]/80">{sub}</span>
-                  <span className="mt-0.5 flex items-center gap-1 text-xs font-semibold text-[#06068a]">
-                    <Clock className="h-3 w-3" />
-                    {eta}
-                  </span>
+                  {eta && (
+                    <span className="mt-0.5 flex items-center gap-1 text-xs font-semibold text-[#06068a]">
+                      <Clock className="h-3 w-3" />
+                      {eta}
+                    </span>
+                  )}
                   {note && <span className="mt-0.5 block text-xs font-semibold text-[#06068a]">{note}</span>}
                 </span>
                 {active && <Check className="h-4 w-4 flex-shrink-0 text-[#06068a]" />}
@@ -160,18 +172,24 @@ export function OrderOnlineMobile({ locale, onDone }: { locale: Locale; onDone: 
         {locale === 'nl' ? 'Online bestellen' : 'Order online'}
       </p>
       <div className="grid grid-cols-2 gap-2">
-        {options.map(({ mode, Icon, title }) => (
+        {options.map(({ mode, Icon, title, disabled }) => (
           <button
             key={mode}
             type="button"
+            disabled={disabled}
             onClick={() => choose(mode)}
-            className="flex items-center justify-center gap-2 rounded-xl border border-white/20 py-3 text-sm font-medium text-white transition-all duration-150 hover:bg-white/[0.08]"
+            className="flex items-center justify-center gap-2 rounded-xl border border-white/20 py-3 text-sm font-medium text-white transition-all duration-150 hover:bg-white/[0.08] disabled:cursor-not-allowed disabled:opacity-40 disabled:hover:bg-transparent"
           >
             <Icon className="h-4 w-4 text-white/80" />
             {title}
           </button>
         ))}
       </div>
+      {options.some((o) => o.disabled) && (
+        <p className="mt-2 text-center text-xs text-white/70">
+          {locale === 'nl' ? CLOSURES.delivery.messageNl : CLOSURES.delivery.messageEn}
+        </p>
+      )}
     </div>
   )
 }
