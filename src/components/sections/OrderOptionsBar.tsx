@@ -53,11 +53,19 @@ export default function OrderOptionsBar({ locale }: { locale: Locale }) {
           <Store className="mt-0.5 h-4 w-4 flex-shrink-0 text-[#06068a] md:mt-0" />
           <span className="min-w-0">
             <strong className="block font-semibold text-[#06068a] md:inline">
-              {isNl ? 'Gratis afhalen' : 'Free pickup'}
+              <DeliveryStatusText
+                kind="pickup"
+                normal={isNl ? 'Gratis afhalen' : 'Free pickup'}
+                closed={isNl ? 'Afhalen tijdelijk niet mogelijk' : 'Pickup temporarily unavailable'}
+              />
             </strong>
             <span aria-hidden="true" className="hidden text-[#1A1A1A]/80 md:inline"> · </span>
             <span className="block text-[13px] leading-snug text-[#1A1A1A]/80 md:inline md:text-sm">
-              {isNl ? `Klaar in ongeveer ${mins} min` : `Ready in about ${mins} min`} · {pickup.from} {to} {pickup.until} · Leyweg 986
+              <DeliveryStatusText
+                kind="pickup"
+                normal={`${isNl ? `Klaar in ongeveer ${mins} min` : `Ready in about ${mins} min`} · ${pickup.from} ${to} ${pickup.until} · Leyweg 986`}
+                closed={isNl ? CLOSURES.ordering.messageNl : CLOSURES.ordering.messageEn}
+              />
             </span>
           </span>
         </Link>

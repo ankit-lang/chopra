@@ -11,6 +11,7 @@ import { ORDERING } from '@/lib/ordering'
 import { useChristmasCartGuard } from '@/hooks/useChristmasCartGuard'
 import { isChristmasMenuActive } from '@/lib/christmas-menu'
 import { useDeliveryClosed } from '@/hooks/useDeliveryClosed'
+import { usePickupClosed } from '@/hooks/usePickupClosed'
 import { CLOSURES } from '@/lib/closures'
 
 function formatPrice(price: number): string {
@@ -22,6 +23,7 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
   const { items, isOpen, closeCart, removeItem, updateQuantity, getTotalPrice, orderMode, setOrderMode } = useCartStore()
   // Temporary delivery closure (src/lib/closures.ts): pickup is always offered then
   const deliveryPaused = useDeliveryClosed()
+  const pickupPaused = usePickupClosed()
   const showPickup = orderMode !== 'delivery' || deliveryPaused
   const showDelivery = orderMode !== 'pickup'
 
@@ -43,7 +45,7 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
   // Delivery runs in a shorter window than pickup, so it can be closed while pickup is still open
   const deliveryClosed = deliveryPaused || openingStatus.isClosed || getAvailableDeliveryTimes().length === 0
   // With the 45-minute lead time, late orders can have no pickup slot left before the 22:00 last pickup
-  const pickupClosed = openingStatus.isClosed || getAvailablePickupTimes().length === 0
+  const pickupClosed = pickupPaused || openingStatus.isClosed || getAvailablePickupTimes().length === 0
   const readyIn = ORDERING.readyInMinutes
 
   function handleCheckout(type: 'pickup' | 'delivery') {
@@ -282,7 +284,9 @@ export default function CartDrawer({ locale }: { locale: Locale }) {
                       {locale === 'nl' ? 'Afhalen' : 'Pickup'}
                     </span>
                     <span className="block text-xs text-white/75 mt-1">
-                      {pickupClosed
+                      {pickupPaused
+                        ? (locale === 'nl' ? CLOSURES.pickup.messageNl : CLOSURES.pickup.messageEn)
+                        : pickupClosed
                         ? (locale === 'nl' ? 'Vandaag niet meer beschikbaar · laatste ophaaltijd 22:00' : 'No longer available today · last pickup 22:00')
                         : (locale === 'nl' ? 'Leyweg 986, Den Haag · Gratis' : 'Leyweg 986, Den Haag · Free')}
                     </span>

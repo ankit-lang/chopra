@@ -1,9 +1,9 @@
 import { ORDERING } from '@/lib/ordering'
-import { isDeliveryClosedToday } from '@/lib/closures'
+import { CLOSURES, isDeliveryClosedToday, isOnlineOrderingClosedToday, isPickupClosedToday } from '@/lib/closures'
 
 export interface OpeningStatus {
   isClosed: boolean
-  reason?: 'monday' | 'before_opening' | 'after_cutoff'
+  reason?: 'monday' | 'before_opening' | 'after_cutoff' | 'closure'
   messageEn: string
   messageNl: string
 }
@@ -72,6 +72,16 @@ export function getTodayAmsterdamDate(): string {
 }
 
 export function checkOpeningStatus(date: Date = new Date()): OpeningStatus {
+  // Temporary closure (src/lib/closures.ts): delivery and pickup both closed, so online ordering is closed all day
+  if (isOnlineOrderingClosedToday(date)) {
+    return {
+      isClosed: true,
+      reason: 'closure',
+      messageEn: CLOSURES.ordering.messageEn,
+      messageNl: CLOSURES.ordering.messageNl,
+    }
+  }
+
   // --- TEMPORARY BYPASS FOR LOCAL TESTING ---
   if (process.env.NODE_ENV === 'development') {
     return { isClosed: false, messageEn: '', messageNl: '' }
@@ -154,6 +164,11 @@ export const ALL_DELIVERY_TIMES = [
 ]
 
 export function getAvailablePickupTimes(date: Date = new Date()): string[] {
+  // Temporary pickup closure (src/lib/closures.ts): no pickup slots at all
+  if (isPickupClosedToday(date)) {
+    return []
+  }
+
   const status = checkOpeningStatus(date)
   if (status.isClosed) {
     return []

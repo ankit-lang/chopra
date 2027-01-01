@@ -10,12 +10,24 @@ export const CLOSURES = {
     messageEn: 'We do not take table reservations from 1 to 4 January. Please choose another date.',
     messageNl: 'Van 1 tot en met 4 januari nemen wij geen tafelreserveringen aan. Kies een andere datum.',
   },
-  // No delivery ON these dates. Online ordering with pickup stays open.
+  // No delivery ON these dates
   delivery: {
     from: '2027-01-01',
     to: '2027-01-04',
-    messageEn: 'Delivery is unavailable from 1 to 4 January. Pickup is available as usual.',
-    messageNl: 'Van 1 tot en met 4 januari is bezorgen niet mogelijk. Afhalen kan zoals gewoonlijk.',
+    messageEn: 'Delivery is unavailable from 1 to 4 January.',
+    messageNl: 'Van 1 tot en met 4 januari is bezorgen niet mogelijk.',
+  },
+  // No pickup ON these dates
+  pickup: {
+    from: '2027-01-02',
+    to: '2027-01-03',
+    messageEn: 'Pickup is unavailable on 2 and 3 January.',
+    messageNl: 'Op 2 en 3 januari is afhalen niet mogelijk.',
+  },
+  // Shown when delivery AND pickup are both closed: online ordering is fully closed that day
+  ordering: {
+    messageEn: 'Online ordering is closed on 2 and 3 January. You can order again from Tuesday 5 January.',
+    messageNl: 'Online bestellen is gesloten op 2 en 3 januari. Vanaf dinsdag 5 januari kunt u weer bestellen.',
   },
 }
 
@@ -43,4 +55,14 @@ export function isReservationClosedOn(dateStr: string | undefined | null): boole
 /** True when delivery is unavailable today (Amsterdam date). */
 export function isDeliveryClosedToday(now: Date = new Date()): boolean {
   return inRange(amsterdamDateString(now), CLOSURES.delivery)
+}
+
+/** True when pickup is unavailable today (Amsterdam date). */
+export function isPickupClosedToday(now: Date = new Date()): boolean {
+  return inRange(amsterdamDateString(now), CLOSURES.pickup)
+}
+
+/** True when both delivery and pickup are closed today, so no online order is possible. */
+export function isOnlineOrderingClosedToday(now: Date = new Date()): boolean {
+  return isDeliveryClosedToday(now) && isPickupClosedToday(now)
 }

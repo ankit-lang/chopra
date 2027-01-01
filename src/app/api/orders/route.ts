@@ -16,7 +16,7 @@ const transporter = nodemailer.createTransport({
 const RESTAURANT_EMAILS = ['info@chopras.nl', 'choprasstreetfood@gmail.com'] 
 
 import { checkOpeningStatus, ALL_PICKUP_TIMES } from '@/lib/openingHours'
-import { CLOSURES, isDeliveryClosedToday } from '@/lib/closures'
+import { CLOSURES, isDeliveryClosedToday, isPickupClosedToday } from '@/lib/closures'
 import { appendToGoogleSheet } from '@/lib/googleSheets'
 import { sendGreenApiSelfMessage, formatLeadToWhatsAppMessage } from '@/lib/greenApi'
 
@@ -48,6 +48,12 @@ export async function POST(request: NextRequest) {
     if (orderType === 'delivery' && isDeliveryClosedToday()) {
       return NextResponse.json(
         { success: false, error: CLOSURES.delivery.messageEn },
+        { status: 400 }
+      )
+    }
+    if (orderType !== 'delivery' && isPickupClosedToday()) {
+      return NextResponse.json(
+        { success: false, error: CLOSURES.pickup.messageEn },
         { status: 400 }
       )
     }

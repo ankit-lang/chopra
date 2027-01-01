@@ -8,6 +8,7 @@ import { useCartStore, type OrderMode } from '@/store/cartStore'
 import { ORDERING } from '@/lib/ordering'
 import { CLOSURES } from '@/lib/closures'
 import { useDeliveryClosed } from '@/hooks/useDeliveryClosed'
+import { usePickupClosed } from '@/hooks/usePickupClosed'
 import type { Locale } from '@/lib/useTranslations'
 
 function useOptions(locale: Locale) {
@@ -15,6 +16,7 @@ function useOptions(locale: Locale) {
   const to = isNl ? 'tot' : 'to'
   // Temporary delivery closure (src/lib/closures.ts): delivery is shown but cannot be chosen
   const deliveryClosed = useDeliveryClosed()
+  const pickupClosed = usePickupClosed()
   return [
     {
       mode: 'delivery' as OrderMode,
@@ -31,10 +33,12 @@ function useOptions(locale: Locale) {
       mode: 'pickup' as OrderMode,
       Icon: Store,
       title: isNl ? 'Afhalen' : 'Pickup',
-      sub: `${ORDERING.pickup.from} ${to} ${ORDERING.pickup.until} · ${isNl ? 'Gratis' : 'Free'}`,
+      sub: pickupClosed
+        ? (isNl ? CLOSURES.pickup.messageNl : CLOSURES.pickup.messageEn)
+        : `${ORDERING.pickup.from} ${to} ${ORDERING.pickup.until} · ${isNl ? 'Gratis' : 'Free'}`,
       note: '',
-      eta: isNl ? `Klaar in ongeveer ${ORDERING.readyInMinutes} min` : `Ready in about ${ORDERING.readyInMinutes} min`,
-      disabled: false,
+      eta: pickupClosed ? '' : isNl ? `Klaar in ongeveer ${ORDERING.readyInMinutes} min` : `Ready in about ${ORDERING.readyInMinutes} min`,
+      disabled: pickupClosed,
     },
   ]
 }
@@ -187,7 +191,9 @@ export function OrderOnlineMobile({ locale, onDone }: { locale: Locale; onDone: 
       </div>
       {options.some((o) => o.disabled) && (
         <p className="mt-2 text-center text-xs text-white/70">
-          {locale === 'nl' ? CLOSURES.delivery.messageNl : CLOSURES.delivery.messageEn}
+          {options.every((o) => o.disabled)
+            ? (locale === 'nl' ? CLOSURES.ordering.messageNl : CLOSURES.ordering.messageEn)
+            : options.find((o) => o.disabled)?.sub}
         </p>
       )}
     </div>
